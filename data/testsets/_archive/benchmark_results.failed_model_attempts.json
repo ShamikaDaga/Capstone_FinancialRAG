@@ -1,0 +1,18 @@
+{
+  "bm25": {
+    "q01": {
+      "answer": null,
+      "citations": [],
+      "trace": {},
+      "metrics": {},
+      "error": "RetryError[<Future at 0x17c31e9c180 state=finished raised NotFoundError>]"
+    },
+    "q02": {
+      "answer": null,
+      "citations": [],
+      "trace": {},
+      "metrics": {},
+      "error": "RetryError[<Future at 0x17bf832e050 state=finished raised NotFoundError>]"
+    }
+  }
+}

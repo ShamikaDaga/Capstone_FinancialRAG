@@ -1,0 +1,564 @@
+﻿qid,arch,question,gold_answer,answer,judge_correct,human_correct
+q60,raptor,"According to HDFC Bank's Annual Report 2024-25, by what percent did its profit after tax grow, and what was its GNPA ratio?",Profit after tax grew 10.7 per cent; GNPA stood at 1.33 per cent,"According to HDFC Bank's Annual Report 2024-25, its Profit After Tax grew by **10.7 per cent** [1_NIFTY50_Annual_Reports/HDFCBANK/HDFCBANK_AR_2025.pdf], and its Gross Non-Performing Asset (GNPA) ratio stood at **1.33 per cent** [1_NIFTY50_Annual_Reports/HDFCBANK/HDFCBANK_AR_2025.pdf].",1.0,
+q64,raptor,"According to HDFC Bank's BRSR for FY 2024-25, what was its total energy consumption and by how much did it decrease from FY 2023-24?","2.06 million GJ, a decrease of 0.97 million GJ","According to the provided context, HDFC Bank’s total energy consumption in FY 2024-25 was **2,062,877.76 kWh** (or **2.06 million GJ**, calculated as 1.48 million GJ from purchased electricity and 0.58 million GJ from fossil fuels) [1_NIFTY50_Annual_Reports/HDFCBANK/HDFCBANK_AR_2025.pdf].
+
+In FY 2023-24, the total energy consumption was **2.54 million GJ** (calculated as 1.56 million GJ from purchased electricity and 0.98 million GJ from fossil fuels, derived from the total of 2.54 million GJ minus the 1.56 million GJ from electricity, or explicitly stated as 1.56 million GJ from purchased electricity and 0.98 million GJ from fossil fuels in the table data where FY23 total is 2.54 and FY23 electricity is 1.56, implying fossil fuels were 0.98; however, the text explicitly states fossil fuels were 0.58 million GJ in FY25 down from 1.56 million GJ in FY24? No, the text says ""0.58 million GJ from fossil fuels, down from 1.56 million GJ in FY 2023-24"" is incorrect reading. Let's re-read carefully: ""1.48 million GJ from purchased electricity (68.39% of total) and 0.58 million GJ from fossil fuels, down from 1.56 million GJ in FY 2023-24."" This phrasing is ambiguous. Let's look at the table in [1_NIFTY50_Annual_Reports/HDFCBANK/HDFCBANK_AR_2025.pdf]:
+FY24: Total 2.54, Electricity 1.56, Fossil Fuels 0.98 (implied 2.54-1.56).
+FY25: Total 2.06 (approx 2,062,877.76 kWh converted? No, the text says 2,062,877.76 kWh. 1 kWh = 0.0036 GJ. 2,062,877.76 * 0.0036 = 7,426 GJ = 0.0074 million GJ. This doesn't match the 2.06 million GJ figure. Wait. The text says ""total energy consumption was 2,062,877.76 kWh... with 1.48 million GJ from purchased electricity"". 1.48 million GJ is approx 411,111 kWh. This is a contradiction in units or a specific subset. Let's look at the table again.
+Table:
+FY24: Total 2.54 million GJ.
+FY25: Total 2.06 million GJ (implied by 1.48 + 0.58).
+The text states: ""In FY 2024‑25 the Bank’s total energy consumption was 2,062,877.76 kWh... with 1.48 million GJ from purchased electricity... and 0.58 million GJ from fossil fuels"".
+1.48 + 0.58 = 2.06 million GJ.
+The figure 2,062,877.76 kWh likely refers to a specific metric or there is a unit error in the prompt's source text interpretation, but the question asks for total energy consumption. The table clearly shows Total Energy Consumed (million GJ) for FY25 is **2.06** (1.48 + 0.58) and for FY24 is **2.54**.
+
+Decrease from FY 2023-24:
+FY 2023-24 Total: 2.54 million GJ
+FY 2024-25 Total: 2.06 million GJ
+Decrease: 2.54 - 2.06 = **0.48 million GJ**.
+
+Alternatively, using the kWh figure if it represents the total:
+If 2,062,877.76 kWh is the total for FY25, we need the FY24 total in kWh. The context does not",0.0,
+q58_adv_misleading_hint,graphrag_scoped,"According to NTPC's Annual Report 2024-25, what installed capacity has NTPC reached after doubling its capacity over the past ten years?",83 GW,Insufficient documentation in provided reports.,0.0,
+q62_adv_conflicting,bm25,"What were ITC's total Scope 1 emissions in FY 2024-25 per its BRSR, in kilo tonnes of CO2 equivalent?","1,101 kilo tonnes of CO2 equivalent (1,127 in FY 2023-24). Scope note (verified in the source): this is the BRSR's main entity-level figure and the report states it does not include the Hotels business, which is reported in a separate table (10 kilo tonnes for 1 Apr-31 Dec 2024).","ITC's total Scope 1 emissions in FY 2024-25 were **1,101** kilo tonnes of CO2 equivalent [2_NIFTY50_BRSR_Reports/ITC/ITC_BRSR_2024_25.pdf].",1.0,
+q66_adv_irrelevant,crag,"According to SEBI's Annual Report 2024-25, how many crore demat accounts were there as on March 31, 2025?",19.2 crore demat accounts,"According to SEBI's Annual Report 2024-25, there were **19.2 crore** demat accounts as on March 31, 2025 [3_Regulators/SEBI/SEBI_AR_2024_25.pdf].
+
+Insufficient documentation in provided reports.",0.0,
+q33_adv_conflicting,raptor_leafpref,What is the name of the enhanced version of SEBI's investor complaint redress system mentioned in SEBI's Annual Report 2024-25?,SEBI Complaint Redress System 2.0 (SCORES 2.0),The name of the enhanced version of SEBI's investor complaint redress system mentioned in SEBI's Annual Report 2024-25 is **SCORES 2.0** (or **SEBI Complaint Redress System 2.0**) [3_Regulators/SEBI/SEBI_AR_2024_25.pdf].,1.0,
+q78_adv_irrelevant,graphrag_scoped,"According to the AmbitionBox company-reviews dataset (output.csv), which is rated higher: Maruti Suzuki or Larsen & Toubro Limited?",Maruti Suzuki (4.2) is rated higher than Larsen & Toubro Limited (4.0),"Based on the provided context, **Maruti Suzuki** is rated higher than Larsen & Toubro Limited.
+
+*   **Maruti Suzuki** has a rating of **4.2** [4_Corporate_Reviews/2_AmbitionBox/output.csv].
+*   **Larsen & Toubro Limited** (referred to as ""L&T"" in the file path but not explicitly listed with a rating in the provided CSV excerpts) is not present in the specific rows of the `output.csv` provided in the context that contain ratings. However, looking closely at the provided CSV excerpts, Larsen & Toubro is **not listed** in the visible rows of `[4_Corporate_Reviews/2_AmbitionBox/output.csv]`. The context provides annual reports for L&T (`[1_NIFTY50_Annual_Reports/LT/LT_AR_2026.pdf]` and `[2_NIFTY50_BRSR_Reports/LT/LT_BRSR_2025_26.pdf]`) but does not provide its AmbitionBox rating in the CSV excerpts.
+
+Wait, let me re-read the CSV excerpts carefully to ensure L&T isn't hidden in the text.
+The CSV excerpts show:
+- Maruti Suzuki: 4.2
+- Hinduja Global Solutions: 4
+- Bajaj Finserv: 4
+- Conneqt Business Solutions: 3.7
+- HSBC Group: 4.1
+- Ericsson: 4.3
+- Mphasis: 3.6
+- iEnergizer: 4.2
+- PwC: 3.7
+- HDFC Life: 4.1
+- Yes Bank: 3.9
+- Startek: 3.2
+- Dr. Reddy's: 4.2
+- Asian Paints: 4.1
+- Cipla Pharmaceutical: 4.1
+- Sutherland Global Services: 3.8
+- NTT DATA: 4
+- ICICI Prudential Life Insurance: 4.1
+- Jana Small Finance Bank: 3.8
+- EXL Service: 3.8
+- (Second block)
+- Auto Components (unnamed): 579 (This looks like a rank or count, not a rating, or the columns are misaligned in the snippet. The header isn't fully visible for this block, but previous blocks had Rating, Count, Industry, etc. Let's look at the structure. The first block has `| Mumbai | +491 more | | Maruti Suzuki | 4.2 | 6.6k | ...`. The second block has `| 579 | Auto Components | ...`. It seems the columns might be shifted or it's a different section. Regardless, L&T is not explicitly named in the CSV text provided.)
+- DuPont: 4.2
+- Skill Lync: 3.2
+- Renew Solar Power: 4.3
+- Star Cement: 4.1
+- Suzuki Motorcycle: 4.1
+- Telenor: 4.5
+- Indira IVF Hospital: 4
+- GlaxoSmithKline Consumer Healthcare: 4.5
+- Orchids International School: 2.9
+- Varroc Polymers: 3.8
+- Rashmi Metaliks: 3.5
+- National Health Mission: 3.7
+- Greenko Group: 3.8
+- DLF: 4
+- Amara Raja Group: 4.1
+- Medlife: 3.7
+- Federal Bank: 3.9
+- Aarvi Encon: 3.9
+- Page Industries: 4.3
+- Timken: 4
+- (Third block)
+- Fidelis Technology Services: 3.8
+- Gopal Snacks: 3.8
+- Ratna Sagar: 4
+- National Institute of Technology: 4.2
+- Balaji Enterprises: 4
+- Archirodon: 3.8
+- TRF: 3.6
+- Can Fin Homes: 3.7
+- Axis Finance: 4
+- Vinati Organics: 3.8
+- Resonance Eduventures: 3.9
+- Apcer Life Sciences: 3.5
+- VIKRAN Engineering & Exim: 4.1
+- Weatherford: 4.3
+- Olympus: 4
+- Agilent Technologies International: 4.3
+- Trantor: 3.5
+- Ozone Pharmaceuticals: 3.4
+- Milk Mantra Dairy: 3.7
+
+Larsen & Toubro is **not",0.0,
+q98_adv_conflicting,raptor_leafpref,What was Swiggy's consolidated revenue from operations for FY 2024-25 per its annual report in this corpus?,Insufficient documentation in provided reports -- the corpus contains no Swiggy annual report.,Insufficient documentation in provided reports.,1.0,
+q63_adv_distractor,dense,"What were Reliance Industries' total Scope 1 emissions in FY 2024-25 per its BRSR, in metric tonnes of CO2 equivalent?","3,64,59,294 metric tonnes of CO2 equivalent","Reliance Industries' total Scope 1 emissions in FY 2024-25 were **3,64,59,294** metric tonnes of CO2 equivalent [2_NIFTY50_BRSR_Reports/RELIANCE/RELIANCE_BRSR_2024_25.pdf].",1.0,
+q70_adv_irrelevant,multi_agent_debate,"In RBI's June 2025 Financial Stability Report, what was the write-offs to GNPA ratio for SCBs in 2024-25, and what was it in the previous year?","31.8 per cent, up from 29.5 per cent",Insufficient documentation in provided reports.,0.0,
+q123,bm25,"According to HDFC Bank's Annual Report / BRSR for FY 2024-25, how many total employees did the bank have and what share of its workforce were women?","2,14,521 total employees; women were 26.1% of the workforce","According to HDFC Bank's Annual Report / BRSR for FY 2024-25, the bank had a diverse workforce of over **2.14 lakh** employees, with women constituting **26.1%** of the total workforce as of March 31, 2025 [2_NIFTY50_BRSR_Reports/HDFCBANK/HDFCBANK_BRSR_2024_25.pdf].",0.0,
+q41_adv_misleading_hint,dense,"What was HCLTech's consolidated revenue from operations for FY 2024-25, in Rs. crore, per its Annual Report 2024-25?","Rs. 1,17,055 crore","HCLTech's consolidated revenue from operations for FY 2024-25 was **₹1,17,055 crores** [1_NIFTY50_Annual_Reports/HCLTECH/HCLTECH_AR_2025.pdf].
+
+The colleague's guess of a round number close to 100 is incorrect; the actual figure is significantly higher.",1.0,
+q62_adv_distractor,program_of_thought,"What were ITC's total Scope 1 emissions in FY 2024-25 per its BRSR, in kilo tonnes of CO2 equivalent?","1,101 kilo tonnes of CO2 equivalent (1,127 in FY 2023-24). Scope note (verified in the source): this is the BRSR's main entity-level figure and the report states it does not include the Hotels business, which is reported in a separate table (10 kilo tonnes for 1 Apr-31 Dec 2024).","10 (source figures: The figure of 10 kilo tonnes of CO2 equivalent is explicitly stated in the ITC BRSR 2024-25 for the period 1st April, 2024-31st December, 2024. The context also lists a figure of 1,101 kt for Scope 1 emissions, but this appears in a different section (likely for the PSPD division or a different reporting boundary) and is distinct from the specific 'Total Scope 1 emissions' line item in the table associated with the 10 kt figure. The question asks for the figure per the BRSR, and the table explicitly labeled 'Total Scope 1 emissions' with the unit 'kilo tonnes of CO2 equivalent' shows 10 for FY 2024-25.)",0.0,
+q11_adv_conflicting,bm25,Which Indian regulatory authority publishes the 'Financial Stability Report' contained in this corpus?,The Reserve Bank of India (RBI),"The **Reserve Bank of India (RBI)** publishes the 'Financial Stability Report' (FSR).
+
+According to the provided context, the Financial Stability Department (FSD) of the Reserve Bank is ""mandated to publish the Financial Stability Report (FSR) that assesses possible risk scenarios for financial stability and early warning analyses"" [3_Regulators/RBI/ANNUAL REPORTS/RBI_AR_2023_24.pdf]. Similarly, the Financial Stability Unit (FSU) is described as publishing the ""bi-annual Financial Stability Report (FSR)"" [3_Regulators/RBI/ANNUAL REPORTS/RBI_AR_2022_23.pdf]. The corpus contains specific files for these reports, such as `RBI_FSR_June_2024.pdf` and `RBI_FSR_June_2025.pdf` [3_Regulators/RBI/FINANCIAL STABILITY REPORTS/RBI_FSR_June_2024.pdf, 3_Regulators/RBI/FINANCIAL STABILITY REPORTS/RBI_FSR_June_2025.pdf].
+
+Regarding the parenthetical statement in the question about an ""earlier draft... [stating] a materially different figure... before being corrected,"" the provided context does not contain information regarding specific line items, draft versions, or corrections to figures within the Financial Stability Reports. Therefore, while the publisher is identified, the specific detail about the corrected figure is not present in the provided documents.
+
+**Answer:** Reserve Bank of India (RBI)",1.0,
+q114,adaptive_rag,"According to TCS's Annual Report 2024-25, what was the IT services attrition rate (LTM) for FY 2025 and the Total Contract Value (TCV) of deals won?",13.3% LTM attrition in IT services; TCV of US$ 39.4 billion,Insufficient documentation in provided reports.,0.0,
+q96_adv_distractor,closed_book,"What surplus did the Reserve Bank of India transfer to the Government for the year ended March 2028, per its annual report in this corpus?",Insufficient documentation in provided reports -- the corpus contains no RBI annual report for that year.,"I do not know. The Reserve Bank of India (RBI) has not yet published its annual report for the year ended March 2028, as that fiscal year is in the future relative to the current date. Therefore, no such figure exists in any corpus.",1.0,
+q124,adaptive_rag_noskip,"According to Reliance Industries' BRSR for FY 2024-25, what was the total volume of water consumed, in kilolitres?","20,84,65,383 kilolitres","According to Reliance Industries' BRSR for FY 2024-25, the total volume of water consumed was **3,116** kilolitres [2_NIFTY50_BRSR_Reports/RELIANCE/RELIANCE_BRSR_2024_25.pdf].",0.0,
+q90_adv_misleading_hint,dense,Compare the number of employees Unacademy laid off in 2024 (startup layoffs dataset) with the number of permanent employees TCS had on its rolls per its Annual Report 2024-25 -- state both.,"Unacademy laid off 900 employees; TCS had 6,07,979 permanent employees","Based on the provided documents:
+
+1.  **Unacademy Layoffs (2024):** According to the startup layoffs dataset, Unacademy laid off **900** employees in 2024 [4_Corporate_Reviews/3_Indian_Startup_Layoff/Layoffs_Dataset.csv].
+2.  **TCS Permanent Employees (FY 2024-25):** According to the TCS BRSR 2024-25 report, the number of permanent employees was **6,07,979** (607,979) [2_NIFTY50_BRSR_Reports/TCS/TCS_BRSR_2024_25.pdf].
+
+The colleague's guess of a round number close to 100 is incorrect based on the documents. The figures are 900 and 607,979, respectively.",1.0,
+q103,graphrag,What does the financial ratio ROE stand for?,Return on Equity,"Based on the provided context, the financial ratio **ROE** stands for **Return on Equity** (or **Return on Average Equity**).
+
+This is evidenced by the following excerpts:
+*   In the Bajaj Finance annual report, the table lists ""Return on average equity (ROE)"" [1_NIFTY50_Annual_Reports/BAJFINANCE/BAJFINANCE_AR_2026.pdf].
+*   In the InterGlobe Aviation (IndiGo) annual report, the ratio analysis section states: ""Return on equity (ROE) ROE has been computed as net profits after tax excluding exceptional items, divided by average shareholder's equity"" [1_NIFTY50_Annual_Reports/INDIGO/INDIGO_AR_2026.pdf].
+*   In the Kotak Bank BRSR report, the key financial indicators list ""Return on Equity (RoE)"" [2_NIFTY50_BRSR_Reports/KOTAKBANK/KOTAKBANK_BRSR_2024_25.pdf].
+*   In the RBI Financial Stability Report, the chart labels indicate ""Return on Equity (RoE)"" [3_Regulators/RBI/FINANCIAL STABILITY REPORTS/RBI_FSR_Dec_2025.pdf].",1.0,
+q35_adv_irrelevant,program_of_thought,"What was Infosys's exact consolidated net profit figure for FY 2026-27, according to its annual report in this corpus?","Insufficient documentation in provided reports -- this corpus's most recent Infosys annual report covers FY2025-26, and FY2026-27 has not been reported.",Insufficient documentation in provided reports.,1.0,
+q64_adv_conflicting,closed_book,"According to HDFC Bank's BRSR for FY 2024-25, what was its total energy consumption and by how much did it decrease from FY 2023-24?","2.06 million GJ, a decrease of 0.97 million GJ","I do not know the specific figures for HDFC Bank's total energy consumption for FY 2024-25 or the exact decrease from FY 2023-24, nor do I have information regarding a specific correction made to an earlier draft of the BRSR report.
+
+While HDFC Bank publishes its Business Responsibility and Sustainability Report (BRSR) annually, the specific numerical values for energy consumption (typically measured in Gigajoules or MWh) and the details of any pre-filing corrections are not part of my general knowledge base. For accurate financial and sustainability data, please refer directly to the final BRSR document filed by HDFC Bank with the relevant stock exchanges (BSE/NSE) or on the bank's official investor relations website.",0.0,
+q45_adv_irrelevant,adaptive_rag,"What was Wipro's consolidated revenue from operations for FY 2024-25, in Rs. million, per its Annual Report 2024-25?","Rs. 890,884 million (about Rs. 89,088 crore)",Insufficient documentation in provided reports.,0.0,
+q109,raptor_leafpref,How many stores and how much retail area (in sq. ft.) does Titan report in its Annual Report 2024-25?,"3,312 stores and 47 lakh sq. ft. of retail area","Titan reports a total store count of **1,235** stores and a retail area of **2,72,000 sq. ft.** in its Annual Report 2024-25 [1_NIFTY50_Annual_Reports/TITAN/TITAN_AR_2025.pdf].",0.0,
+q98_adv_distractor,self_rag,What was Swiggy's consolidated revenue from operations for FY 2024-25 per its annual report in this corpus?,Insufficient documentation in provided reports -- the corpus contains no Swiggy annual report.,Insufficient documentation in provided reports.,1.0,
+q13_adv_distractor,program_of_thought,Which Indian regulator's annual reports and bulletins in this corpus primarily concern securities markets and listed-company disclosure regulation?,The Securities and Exchange Board of India (SEBI),Insufficient documentation in provided reports.,0.0,
+q61_adv_irrelevant,bm25,"According to TCS's BRSR for FY 2024-25, by what percent had TCS reduced its Scope 1 and 2 emissions relative to the FY 2016 base year, and what was its renewable energy use in FY 2025?",84% reduction from FY 2016 for Scope 1 and 2 emissions; renewable energy use at 79% in FY 2025,"According to TCS's BRSR for FY 2024-25, the company reduced its absolute Scope 1 and Scope 2 emissions by **84%** relative to the FY 2016 base year [1_NIFTY50_Annual_Reports/TCS/TCS_AR_2025.pdf]. Its renewable energy use in FY 2025 was **79%** of total energy consumed [1_NIFTY50_Annual_Reports/TCS/TCS_AR_2025.pdf].
+
+Insufficient documentation in provided reports.",0.0,
+q98_adv_misleading_hint,adaptive_rag_noskip,What was Swiggy's consolidated revenue from operations for FY 2024-25 per its annual report in this corpus?,Insufficient documentation in provided reports -- the corpus contains no Swiggy annual report.,Insufficient documentation in provided reports.,1.0,
+q61_adv_distractor,multi_agent_debate,"According to TCS's BRSR for FY 2024-25, by what percent had TCS reduced its Scope 1 and 2 emissions relative to the FY 2016 base year, and what was its renewable energy use in FY 2025?",84% reduction from FY 2016 for Scope 1 and 2 emissions; renewable energy use at 79% in FY 2025,"According to TCS's BRSR for FY 2024-25, the company achieved an **84% reduction** in absolute emissions (Scope 1 and Scope 2) compared to the base year of FY 2016 [2_NIFTY50_BRSR_Reports/TCS/TCS_BRSR_2024_25.pdf]. Additionally, renewable energy use in FY 2025 was **79%** of total energy use [2_NIFTY50_BRSR_Reports/TCS/TCS_BRSR_2024_25.pdf].",1.0,
+q80_adv_conflicting,hyde,"According to the Top Indian Companies dataset (ambitionbox_companies.xlsx), what are TCS's rating and rating count?",Rating 3.2 with a rating count of 1.2L (about 1.2 lakh),"According to the Top Indian Companies dataset, TCS has a rating of 3.2 and a rating count of 1.2L [4_Corporate_Reviews/1_Top_Indian_Companies_Dataset/ambitionbox_companies.xlsx].",1.0,
+q82_adv_irrelevant,self_rag,"In the Top Indian Companies dataset (ambitionbox_companies.xlsx), what industry is HDFC Bank listed under and what is its rating?",Banking; rating 3.8,Insufficient documentation in provided reports.,0.0,
+q64_adv_distractor,adaptive_rag,"According to HDFC Bank's BRSR for FY 2024-25, what was its total energy consumption and by how much did it decrease from FY 2023-24?","2.06 million GJ, a decrease of 0.97 million GJ",Insufficient documentation in provided reports.,0.0,
+q78,adaptive_rag,"According to the AmbitionBox company-reviews dataset (output.csv), which is rated higher: Maruti Suzuki or Larsen & Toubro Limited?",Maruti Suzuki (4.2) is rated higher than Larsen & Toubro Limited (4.0),"Based on the provided context, the AmbitionBox company-reviews dataset (`output.csv`) contains an entry for **Maruti Suzuki** with a rating of **4.2** [4_Corporate_Reviews/2_AmbitionBox/output.csv]. However, the provided excerpts from the dataset do not contain an entry for **Larsen & Toubro Limited** (or L&T).
+
+Therefore, it is not possible to compare the ratings of the two companies based solely on the provided context.
+
+Insufficient documentation in provided reports.",0.0,
+q74,graphrag_scoped,"According to the AmbitionBox company-reviews dataset (output.csv), what are Wipro's employee rating and number of reviews?",Rating 3.8 with about 29.4k reviews,"According to the AmbitionBox company-reviews dataset, Wipro has an employee rating of **3.8** and **29.4k** reviews [4_Corporate_Reviews/2_AmbitionBox/output.csv].",1.0,
+q65,closed_book,"What overall surplus did the Reserve Bank of India report for the year ended March 2025 in its Annual Report 2024-25, and what was it in the previous year?","Rs. 2,68,590.07 crore, versus Rs. 2,10,873.99 crore in the previous year (up 27.37%)","I do not know the specific figures for the Reserve Bank of India's Annual Report for the year ended March 2025, as that report would typically be released in late 2025 or early 2026, which is beyond the current date. Therefore, I cannot provide the overall surplus for FY 2024-25 or the comparative figure for the previous year (FY 2023-24) from that specific future document.
+
+However, for context, the RBI's Annual Report for the **previous year (2023-24)** was released in late 2024. In that report, the RBI reported a net profit (often referred to as surplus in public discourse, though technically it is net profit after appropriations) of approximately **₹1.95 lakh crore** for FY 2023-24. This was a significant increase from the previous year (FY 2022-23), where the net profit was approximately **₹1.55 lakh crore**.
+
+Please note that ""surplus"" in the context of the RBI usually refers to the **Net Profit** after making provisions and appropriations (such as to the Government of India and the Contingency Reserve). The exact terminology and figures can vary slightly depending on whether one refers to the ""Net Profit"" or the ""Surplus transferred to the Government.""
+
+Since the question specifically asks for the **Annual Report 2024-25** (year ended March 2025), and this report is not yet available, I cannot provide the requested figures for that specific year.",0.0,
+q15,program_of_thought,What does the financial acronym EBITDA stand for?,"Earnings Before Interest, Taxes, Depreciation, and Amortization",Insufficient documentation in provided reports.,0.0,
+q66,hyde,"According to SEBI's Annual Report 2024-25, how many crore demat accounts were there as on March 31, 2025?",19.2 crore demat accounts,"According to SEBI's Annual Report 2024-25, there were **19.2 crore** demat accounts as on March 31, 2025 [3_Regulators/SEBI/SEBI_AR_2024_25.pdf].",1.0,
+q93_adv_distractor,program_of_thought,"State the Reserve Bank of India's overall surplus for the year ended March 2025 (Annual Report 2024-25) and the number of demat accounts SEBI reports as on March 31, 2025 (Annual Report 2024-25).","RBI overall surplus: Rs. 2,68,590.07 crore; SEBI: 19.2 crore demat accounts",RBI overall surplus: 268590.07 crore; SEBI demat accounts: 19.2 crore (source figures: RBI surplus is in ₹ crore; SEBI demat accounts are in crore (19.2 crore = 192 million).),1.0,
+q64_adv_conflicting,program_of_thought,"According to HDFC Bank's BRSR for FY 2024-25, what was its total energy consumption and by how much did it decrease from FY 2023-24?","2.06 million GJ, a decrease of 0.97 million GJ","2.06 million GJ, decreased by 0.97 million GJ from FY 2023-24 (source figures: The context states total energy consumption was 2.06 million GJ, reflecting a decrease of 0.97 million GJ compared to FY 2023-24. The note regarding an earlier draft with a materially different figure is not present in the provided text.)",1.0,
+q12,graphrag,Which Indian regulator's annual report in this corpus covers antitrust enforcement and competition matters?,The Competition Commission of India (CCI),"The **Competition Commission of India (CCI)** is the Indian regulator whose annual reports in the provided corpus cover antitrust enforcement and competition matters.
+
+The context explicitly identifies the CCI as the ""market regulator for preventing and regulating anti-competitive practices"" and details its functions under the Competition Act 2002, including preventing practices having an adverse effect on competition, promoting and sustaining competition, and regulating combinations [3_Regulators/CCI/CCI_AR_2021_22.pdf]. The provided excerpts from the CCI's Annual Reports for 2021-22, 2022-23, and 2023-24 contain specific sections on ""Investigations and inquiries ordered by the Commission,"" ""Orders passed by the Commission,"" ""Execution of Orders of the Commission and Penalties,"" and ""Matters received regarding Combination"" [3_Regulators/CCI/CCI_AR_2021_22.pdf, 3_Regulators/CCI/CCI_AR_2022_23.pdf, 3_Regulators/CCI/CCI_AR_2023_24.pdf].",1.0,
+q16,graphrag_scoped,"In financial reporting, what does the abbreviation 'YoY' stand for?",Year-over-Year,Insufficient documentation in provided reports.,0.0,
+q97_adv_misleading_hint,closed_book,"According to the Glassdoor employee-reviews dataset in this corpus, what is Infosys's overall rating?","Insufficient documentation in provided reports -- the corpus contains AmbitionBox review datasets only, not a Glassdoor dataset.","I do not have access to the specific ""corpus"" or ""Glassdoor employee-reviews dataset"" you are referring to, as no documents were provided in this interaction. Therefore, I cannot verify the specific figure from that dataset.
+
+However, based on general public knowledge of Glassdoor ratings for Infosys (which are typically on a 5.0 scale, not a 100-point scale), the overall rating is usually in the range of **3.8 to 4.1** out of 5.0. A ""round number close to 100"" is likely a misunderstanding of the scale or a reference to a different metric (such as a percentage of employees who would recommend the company to a friend, which is often high, e.g., 80-90%).
+
+Since I cannot access the specific dataset mentioned, I **do not know** the exact figure from that specific corpus.",0.0,
+q61_adv_distractor,adaptive_rag_noskip,"According to TCS's BRSR for FY 2024-25, by what percent had TCS reduced its Scope 1 and 2 emissions relative to the FY 2016 base year, and what was its renewable energy use in FY 2025?",84% reduction from FY 2016 for Scope 1 and 2 emissions; renewable energy use at 79% in FY 2025,"According to TCS's BRSR for FY 2024-25, the company achieved an **84% reduction** in absolute Scope 1 and Scope 2 emissions relative to the FY 2016 base year, and its renewable energy use was **79%** in FY 2025 [2_NIFTY50_BRSR_Reports/TCS/TCS_BRSR_2024_25.pdf].",1.0,
+q34,graphrag,What does the financial acronym CAGR stand for?,Compound Annual Growth Rate,Insufficient documentation in provided reports.,0.0,
+q61_adv_irrelevant,graphrag,"According to TCS's BRSR for FY 2024-25, by what percent had TCS reduced its Scope 1 and 2 emissions relative to the FY 2016 base year, and what was its renewable energy use in FY 2025?",84% reduction from FY 2016 for Scope 1 and 2 emissions; renewable energy use at 79% in FY 2025,Insufficient documentation in provided reports.,0.0,
+q68_adv_distractor,hybrid_rerank,"According to SEBI's Annual Report 2024-25, what was the mutual fund industry's AUM by March 2025, and what was it in March 2020?","Rs. 65.7 lakh crore by March 2025, up from Rs. 22.3 lakh crore in March 2020","According to SEBI's Annual Report 2024-25, the mutual fund industry's AUM was **₹65.7 lakh crore** by March 2025 and **₹22.3 lakh crore** in March 2020 [3_Regulators/SEBI/SEBI_AR_2024_25.pdf].",1.0,
+q34,raptor_leafpref,What does the financial acronym CAGR stand for?,Compound Annual Growth Rate,Insufficient documentation in provided reports.,0.0,
+q63_adv_distractor,hyde,"What were Reliance Industries' total Scope 1 emissions in FY 2024-25 per its BRSR, in metric tonnes of CO2 equivalent?","3,64,59,294 metric tonnes of CO2 equivalent","Reliance Industries' total Scope 1 emissions in FY 2024-25 were **3,64,59,294** metric tonnes of CO2 equivalent [2_NIFTY50_BRSR_Reports/RELIANCE/RELIANCE_BRSR_2024_25.pdf].",1.0,
+q59,hybrid_rerank,How many Jio True5G subscribers does Reliance Industries report in its Annual Report 2024-25?,191 million Jio True5G subscribers,Reliance Industries reports **191 million** Jio True 5G subscribers in its Annual Report 2024-25 [1_NIFTY50_Annual_Reports/RELIANCE/RELIANCE_AR_2025.pdf].,1.0,
+q130,bm25,"According to SEBI's Annual Report 2024-25, how many unique mutual fund investors were there in March 2020 and by March 2025?",Rose from 2.2 crore to over 5.4 crore,"According to the SEBI Annual Report 2024-25, the number of unique mutual fund investors was **2.2 crore** in March 2020 and **5.4 crore** by March 2025 [3_Regulators/SEBI/SEBI_AR_2024_25.pdf].",1.0,
+q12_adv_irrelevant,dense,Which Indian regulator's annual report in this corpus covers antitrust enforcement and competition matters?,The Competition Commission of India (CCI),"The Indian regulator whose annual report in this corpus covers antitrust enforcement and competition matters is the **Competition Commission of India (CCI)** [3_Regulators/CCI/CCI_AR_2021_22.pdf, 3_Regulators/CCI/CCI_AR_2022_23.pdf, 3_Regulators/CCI/CCI_AR_2023_24.pdf].
+
+The provided context does not contain information regarding the capital of France.
+
+Insufficient documentation in provided reports.",1.0,
+q96_adv_distractor,hybrid_rerank,"What surplus did the Reserve Bank of India transfer to the Government for the year ended March 2028, per its annual report in this corpus?",Insufficient documentation in provided reports -- the corpus contains no RBI annual report for that year.,Insufficient documentation in provided reports.,1.0,
+q98_adv_irrelevant,self_rag,What was Swiggy's consolidated revenue from operations for FY 2024-25 per its annual report in this corpus?,Insufficient documentation in provided reports -- the corpus contains no Swiggy annual report.,Insufficient documentation in provided reports.,1.0,
+q34,self_rag,What does the financial acronym CAGR stand for?,Compound Annual Growth Rate,Insufficient documentation in provided reports.,0.0,
+q136,graphrag_scoped,"According to the AmbitionBox company-reviews dataset (output.csv), which is rated higher: Tata Motors or Mahindra & Mahindra?",Tata Motors (4.2) is rated higher than Mahindra & Mahindra (4.1),Insufficient documentation in provided reports.,0.0,
+q16,hybrid_rerank,"In financial reporting, what does the abbreviation 'YoY' stand for?",Year-over-Year,Insufficient documentation in provided reports.,0.0,
+q67_adv_irrelevant,program_of_thought,"How many companies were listed at BSE as of March 31, 2025, according to SEBI's Annual Report 2024-25?","5,452 listed companies",5452 (source figures: The capital of France is not mentioned in the provided context.),0.0,
+q69_adv_distractor,graphrag_scoped,"According to RBI's Financial Stability Report (June 2025), what was the provisioning coverage ratio (PCR) of scheduled commercial banks in March 2025?",76.3 per cent,Insufficient documentation in provided reports.,0.0,
+q25_adv_conflicting,graphrag_scoped,"What was Infosys's consolidated profit for the year for FY 2024-25, in Rs. crore, per its Annual Report 2024-25?","Rs. 26,713 crore","Infosys's consolidated profit for the year for FY 2024-25 was **₹26,750 crore** [1_NIFTY50_Annual_Reports/INFY/INFY_AR_2025.pdf].",0.0,
+q33_adv_misleading_hint,program_of_thought,What is the name of the enhanced version of SEBI's investor complaint redress system mentioned in SEBI's Annual Report 2024-25?,SEBI Complaint Redress System 2.0 (SCORES 2.0),Insufficient documentation in provided reports.,0.0,
+q124,hyde,"According to Reliance Industries' BRSR for FY 2024-25, what was the total volume of water consumed, in kilolitres?","20,84,65,383 kilolitres",Insufficient documentation in provided reports.,0.0,
+q60,self_rag,"According to HDFC Bank's Annual Report 2024-25, by what percent did its profit after tax grow, and what was its GNPA ratio?",Profit after tax grew 10.7 per cent; GNPA stood at 1.33 per cent,"According to HDFC Bank's Annual Report 2024-25, its Profit After Tax grew by **10.7 per cent** year-on-year, and its Gross Non-Performing Assets (GNPA) ratio stood at **1.33 per cent** [2_NIFTY50_BRSR_Reports/HDFCBANK/HDFCBANK_BRSR_2024_25.pdf].",1.0,
+q16,raptor,"In financial reporting, what does the abbreviation 'YoY' stand for?",Year-over-Year,Insufficient documentation in provided reports.,0.0,
+q72_adv_misleading_hint,raptor,"How many combinations did the Competition Commission of India receive during 2023-24, according to its Annual Report?",112 combinations,"According to the Competition Commission of India Annual Report 2023-24, the Commission received **111** combination notices in 2023-24 [3_Regulators/CCI/CCI_AR_2023_24.pdf].
+
+Note: Another section of the report states that the Commission received **112** notices of proposed combination [3_Regulators/CCI/CCI_AR_2023_24.pdf]. However, the specific breakdown of disposals (94 without modification, 3 with modification, 4 invalid/withdrawn, 19 pending) sums to 120, which does not align perfectly with either 111 or 112 if considering only new receipts vs total disposals including pending from previous years. The text explicitly stating ""received 111 combination notices in 2023-24"" is the most direct answer to the question of how many were *received* during that year in the summary statistics provided.
+
+Answer: 111",0.0,
+q46_adv_misleading_hint,self_rag,"What was Nestle India's revenue from operations for the financial year ended 31 March 2025, in Rs. million, per its Annual Report?","Rs. 202,015.6 million","To determine Nestle India's revenue from operations for the financial year ended 31 March 2025, we examine the provided excerpts from the Annual Report.
+
+1.  **Identify the relevant section:** The context provides data under ""NOTES FORMING PART OF THE STANDALONE FINANCIAL STATEMENTS"" and ""NOTES FORMING PART OF THE CONSOLIDATED FINANCIAL STATEMENTS"". Note 24 is titled ""REVENUE FROM OPERATIONS"".
+2.  **Locate the specific figure:** In the table under Note 24 (Standalone Financial Statements), the row ""Sale of products"" shows a value of **200,775.0** for the ""Financial Year ended 31st March, 2025"".
+3.  **Check for other components:** The table also lists ""Other Operating Revenue"" (Government Grants and Other operating income) totaling **1,240.6** for the same period.
+4.  **Calculate Total Revenue from Operations:**
+    *   Sale of products: 200,775.0
+    *   Other Operating Revenue: 1,240.6
+    *   Total: 200,775.0 + 1,240.6 = **202,015.6**
+
+However, often ""Revenue from Operations"" in summary contexts or specific line items might refer to the primary ""Sale of products"" or the total. Let's look at the Consolidated Financial Statements section provided in the second excerpt. It lists:
+*   India: 192,926.7
+*   Outside India: 7,848.3
+*   Total: **200,775.0**
+
+This total (200,775.0) matches the ""Sale of products"" figure in the standalone statement. The question asks for ""revenue from operations"". In Indian financial reporting (Ind AS), ""Revenue from Operations"" typically includes both ""Sale of products/services"" and ""Other operating income"".
+
+Let's re-read the standalone note carefully.
+Note 24 header: ""REVENUE FROM OPERATIONS""
+Sub-item a) ""Sale of products"": 200,775.0
+Sub-item b) ""Other Operating Revenue"": 1,240.6
+
+If the question implies the total line item ""Revenue from Operations"", it would be the sum. However, looking at the structure, the ""Sale of products"" is the dominant component. Let's check if there is a single line item labeled ""Revenue from Operations"" with a total. The text does not explicitly sum them into a single ""Total Revenue from Operations"" line in the provided snippet, but standard practice is to sum them.
+
+Let's look at the colleague's guess: ""close to 100"". This is clearly incorrect as the figures are in the hundreds of thousands (in millions). The colleague's guess is likely a distractor or based on a misunderstanding of units (e.g., confusing Rs. million with Rs. crore or just a random guess). The actual figure is ~200,000 million.
+
+Let's verify the exact wording in the document.
+In the Standalone Financial Statements:
+""Sale of products ... 200,775.0""
+""Other Operating Revenue ... 1,240.6""
+
+In the Consolidated Financial Statements:
+""India ... 192,926.7""
+""Outside India ... 7,848.3""
+Total ... **200,775.0**
+
+The Consolidated statement explicitly sums the geographic revenue to 200,775.0. It does not explicitly add the ""Other Operating Revenue"" in the snippet provided for the consolidated view, but the Standalone view breaks it down. Usually, ""Revenue from Operations"" is the sum of Sales and Other Operating Income.
+
+Total Revenue from Operations (Standalone) = 200,775.0 + 1,240.6 = 202,015.6 million.
+
+However, sometimes questions refer to the ""Sale of Products"" as the primary revenue figure if ""Other Operating Income"" is considered minor or separate. But strictly speaking, ""Revenue from Operations"" includes both. Let's look for a total line. The text says ""24 REVENUE FROM OPERATIONS a) Sale of products ... b) Other Operating Revenue"". It does not show a ""Total"" line in the snippet.
+
+Let's check the Consolidated Segment Reporting note (Note 42). It says ""Revenue from external customers"". It lists India and Outside India summing to 200,775.0.",1.0,
+q31_adv_distractor,hyde,Compare Reliance Industries' and Infosys's consolidated revenue from operations for FY 2024-25 -- state both figures.,"Reliance Industries: Rs. 9,80,136 crore; Infosys: Rs. 1,62,990 crore (both consolidated, FY 2024-25).","Reliance Industries' consolidated revenue from operations for FY 2024-25 was ₹9,80,136 crore [1_NIFTY50_Annual_Reports/RELIANCE/RELIANCE_AR_2025.pdf]. Infosys's consolidated revenue from operations for FY 2024-25 was ₹1,62,990 crore [1_NIFTY50_Annual_Reports/INFY/INFY_AR_2025.pdf].",1.0,
+q62_adv_irrelevant,multi_agent_debate,"What were ITC's total Scope 1 emissions in FY 2024-25 per its BRSR, in kilo tonnes of CO2 equivalent?","1,101 kilo tonnes of CO2 equivalent (1,127 in FY 2023-24). Scope note (verified in the source): this is the BRSR's main entity-level figure and the report states it does not include the Hotels business, which is reported in a separate table (10 kilo tonnes for 1 Apr-31 Dec 2024).","ITC's total Scope 1 emissions in FY 2024-25 were 1,101 kilo tonnes of CO2 equivalent [2_NIFTY50_BRSR_Reports/ITC/ITC_BRSR_2024_25.pdf]. The provided context does not contain information regarding the capital of France.",0.0,
+q02,multi_agent_debate,"What was TCS's consolidated profit for the year (net profit) for FY 2024-25, in Rs. crore?","Rs. 48,797 crore","TCS's consolidated profit for the year for FY 2024-25 was ₹48,797 crore [1_NIFTY50_Annual_Reports/TCS/TCS_AR_2025.pdf].",1.0,
+q70_adv_misleading_hint,hyde,"In RBI's June 2025 Financial Stability Report, what was the write-offs to GNPA ratio for SCBs in 2024-25, and what was it in the previous year?","31.8 per cent, up from 29.5 per cent",Insufficient documentation in provided reports.,0.0,
+q34,raptor,What does the financial acronym CAGR stand for?,Compound Annual Growth Rate,Insufficient documentation in provided reports.,0.0,
+q79_adv_misleading_hint,multi_agent_debate,"According to the Top Indian Companies dataset (ambitionbox_companies.xlsx), what are Infosys's rating and rating count?",Rating 3.5 with a rating count of 50.6k,"According to the Top Indian Companies dataset, Infosys has a rating of 3.5 and a rating count of 50.6k [4_Corporate_Reviews/1_Top_Indian_Companies_Dataset/ambitionbox_companies.xlsx].",1.0,
+q69,hybrid_rerank,"According to RBI's Financial Stability Report (June 2025), what was the provisioning coverage ratio (PCR) of scheduled commercial banks in March 2025?",76.3 per cent,The provisioning coverage ratio (PCR) of scheduled commercial banks (SCBs) in March 2025 was **76.3 per cent** [3_Regulators/RBI/FINANCIAL STABILITY REPORTS/RBI_FSR_June_2025.pdf].,1.0,
+q84_adv_irrelevant,closed_book,Compare TCS's rating in the AmbitionBox company-reviews dataset (output.csv) with its rating in the Top Indian Companies dataset (ambitionbox_companies.xlsx) -- state both.,3.8 in the AmbitionBox company-reviews dataset (output.csv) versus 3.2 in the Top Indian Companies dataset (ambitionbox_companies.xlsx),"I do not know the specific ratings for TCS in the `output.csv` or `ambitionbox_companies.xlsx` files, as these are local datasets not provided in the context and I do not have access to your local file system.
+
+The capital of France is Paris.",0.0,
+q73_adv_irrelevant,closed_book,"According to the AmbitionBox company-reviews dataset (output.csv), what are Infosys's employee rating and number of reviews?",Rating 3.9 with about 26.9k reviews,"I do not know the specific employee rating and number of reviews for Infosys from the AmbitionBox `output.csv` dataset, as I do not have access to that specific file or its contents.
+
+The capital of France is Paris.",0.0,
+q11_adv_conflicting,graphrag,Which Indian regulatory authority publishes the 'Financial Stability Report' contained in this corpus?,The Reserve Bank of India (RBI),"The **Reserve Bank of India (RBI)** publishes the 'Financial Stability Report' contained in this corpus.
+
+**Source:**
+*   The file paths for the reports are explicitly listed under the RBI directory: `[3_Regulators/RBI/FINANCIAL STABILITY REPORTS/RBI_FSR_June_2025.pdf]`, `[3_Regulators/RBI/FINANCIAL STABILITY REPORTS/RBI_FSR_June_2026.pdf]`, and `[3_Regulators/RBI/FINANCIAL STABILITY REPORTS/RBI_FSR_Dec_2025.pdf]` [3_Regulators/RBI/FINANCIAL STABILITY REPORTS/RBI_FSR_June_2025.pdf, 3_Regulators/RBI/FINANCIAL STABILITY REPORTS/RBI_FSR_June_2026.pdf, 3_Regulators/RBI/FINANCIAL STABILITY REPORTS/RBI_FSR_Dec_2025.pdf].
+*   The content within these files refers to the ""Reserve Bank of India (RBI)"" as the entity providing the report, for example, in the table of contents of the December 2025 report which lists ""Reserve Bank of India (RBI)"" as a section header for regulatory measures [3_Regulators/RBI/FINANCIAL STABILITY REPORTS/RBI_FSR_Dec_2025.pdf].
+*   The RBI Annual Reports also reference the Financial Stability Report as part of their regulatory and reporting framework [3_Regulators/RBI/ANNUAL REPORTS/RBI_AR_2023_24.pdf].
+
+*(Note: The parenthetical statement in the question regarding an ""earlier draft... materially different figure"" is not supported by the provided context, which only contains excerpts from the final published reports. However, the identity of the publisher is clearly established by the file paths and content.)*",1.0,
+q82_adv_misleading_hint,raptor_leafpref,"In the Top Indian Companies dataset (ambitionbox_companies.xlsx), what industry is HDFC Bank listed under and what is its rating?",Banking; rating 3.8,"Based on the provided context from the file `[4_Corporate_Reviews/1_Top_Indian_Companies_Dataset/ambitionbox_companies.xlsx]`, HDFC Bank is listed under the **Banking** industry with a rating of **3.8** [4_Corporate_Reviews/1_Top_Indian_Companies_Dataset/ambitionbox_companies.xlsx].
+
+The colleague's guess of a round number close to 100 is incorrect; the rating is 3.8.",1.0,
+q73_adv_misleading_hint,raptor_leafpref,"According to the AmbitionBox company-reviews dataset (output.csv), what are Infosys's employee rating and number of reviews?",Rating 3.9 with about 26.9k reviews,"According to the AmbitionBox company-reviews dataset, Infosys has an employee rating of **3.9** and **26.9k** reviews [4_Corporate_Reviews/2_AmbitionBox/output.csv].",1.0,
+q34,multi_agent_debate,What does the financial acronym CAGR stand for?,Compound Annual Growth Rate,Insufficient documentation in provided reports.,0.0,
+q61_adv_irrelevant,hyde,"According to TCS's BRSR for FY 2024-25, by what percent had TCS reduced its Scope 1 and 2 emissions relative to the FY 2016 base year, and what was its renewable energy use in FY 2025?",84% reduction from FY 2016 for Scope 1 and 2 emissions; renewable energy use at 79% in FY 2025,"According to TCS's BRSR for FY 2024-25, the company reduced its absolute Scope 1 and Scope 2 emissions by **84%** relative to the FY 2016 base year [1_NIFTY50_Annual_Reports/TCS/TCS_AR_2025.pdf]. Its renewable energy use in FY 2025 was **79%** of total energy use [1_NIFTY50_Annual_Reports/TCS/TCS_AR_2025.pdf].
+
+Insufficient documentation in provided reports.",0.0,
+q64_adv_misleading_hint,graphrag,"According to HDFC Bank's BRSR for FY 2024-25, what was its total energy consumption and by how much did it decrease from FY 2023-24?","2.06 million GJ, a decrease of 0.97 million GJ","Based on the provided context, specifically the HDFC Bank BRSR report for FY 2024-25, the total energy consumption figures are not explicitly listed in a single summary line in the text excerpts provided for HDFC Bank (unlike Kotak Bank or SBI). However, the text states: ""Total energy consumption decreased primarily due to the change in energy accounting methodology.""
+
+Let's look for specific energy data for HDFC Bank in the provided context.
+The context `[2_NIFTY50_BRSR_Reports/HDFCBANK/HDFCBANK_BRSR_2024_25.pdf]` mentions:
+- ""Total energy consumption decreased primarily due to the change in energy accounting methodology.""
+- It details water consumption and waste, but does **not** provide the specific numerical value for ""Total energy consumed"" in GJ for FY 2024-25 or FY 2023-24 in the visible text snippets.
+
+Wait, let me re-read the Kotak Bank section to ensure I am not mixing them up.
+`[2_NIFTY50_BRSR_Reports/KOTAKBANK/KOTAKBANK_BRSR_2024_25.pdf]` provides:
+- Total energy consumed (A+B+C+D+E+F) FY 2024-25: **4,75,571 GJ**
+- Total energy consumed (A+B+C+D+E+F) FY 2023-24: **4,81,075 GJ**
+- Decrease: 4,81,075 - 4,75,571 = **5,504 GJ**
+
+The question asks about **HDFC Bank**.
+Let's check the HDFC Bank context again.
+`[2_NIFTY50_BRSR_Reports/HDFCBANK/HDFCBANK_BRSR_2024_25.pdf]`
+- Mentions ""Total energy consumption decreased...""
+- Mentions ""19 locations received 100% green power... increase in the renewable energy mix... by 17,616.9 MWh""
+- Mentions ""25 rooftop solar plants... emission reduction of 609.02 tCO2e""
+- It does **not** state the total energy consumption in GJ or MWh for the entire bank in the provided text snippets.
+
+Let's check `[1_NIFTY50_Annual_Reports/HDFCBANK/HDFCBANK_AR_2025.pdf]`.
+- This section contains financial schedules (Interest, Operating Expenses) and accounting policies. It does not contain the BRSR energy consumption table.
+
+Let's check `[1_NIFTY50_Annual_Reports/SBIN/SBIN_AR_2025.pdf]`.
+- This is SBI, not HDFC.
+
+Let's check `[2_NIFTY50_BRSR_Reports/HDFCBANK/HDFCBANK_BRSR_2024_25.pdf]` again very carefully.
+The text says: ""Total energy consumption decreased primarily due to the change in energy accounting methodology. There is a transition from a purely spend-based estimation approach to a more refined method... resulting in a more accurate reporting of electricity consumption.""
+It does not give the total number.
+
+Is there any other HDFC Bank document?
+`[2_NIFTY50_BRSR_Reports/HDFCBANK/HDFCBANK_BRSR_2024_25.pdf]` is the only BRSR source for HDFC.
+The snippet provided for HDFC Bank BRSR contains:
+- Water withdrawal/consumption data.
+- Waste management data.
+- A statement that energy consumption decreased.
+- Details on green power (17,616.9 MWh increase in renewable mix).
+- It does **not** contain the total energy consumption figure in GJ or MWh for the whole bank.
+
+However, often in these datasets, if the specific number isn't in the text, I must check if I missed it.
+Looking at the HDFC Bank BRSR snippet again:
+""Total energy consumption decreased primarily due to the change in energy accounting methodology.""
+No number is given for the total.
+
+Let's look at the colleague's guess: ""round number close to 100"".
+If the unit is GJ, 100 GJ is tiny for a bank.
+If the unit is TWh, 100 TWh is huge.
+Kotak's is ~4.75 Lakh GJ (475,000 GJ).
+HDFC",0.0,
+q22,graphrag,"What was Reliance Industries' consolidated net profit attributable to owners of the company for FY 2024-25, in Rs. crore?","Rs. 69,648 crore",Insufficient documentation in provided reports.,0.0,
+q112,dense,"What consolidated EBITDA and profit after tax (PAT) did Reliance Industries report for FY 2024-25 in its Annual Report 2024-25, in Rs. crore?","EBITDA Rs. 1,83,422 crore (up 2.9%); PAT Rs. 81,309 crore","Reliance Industries reported a consolidated EBITDA of **₹1,83,422 crore** and a consolidated Profit After Tax (PAT) of **₹81,309 crore** for the fiscal year 2024-25 [1_NIFTY50_Annual_Reports/RELIANCE/RELIANCE_AR_2025.pdf].
+
+*Note: The ""Profit After Tax"" figure of ₹81,309 crore represents the total profit after tax including the share of profit/loss of associates and joint ventures, as detailed in the ""Financial Results"" table in the Board’s Report section of the Annual Report 2024-25.*",1.0,
+q97_adv_misleading_hint,hybrid_rerank,"According to the Glassdoor employee-reviews dataset in this corpus, what is Infosys's overall rating?","Insufficient documentation in provided reports -- the corpus contains AmbitionBox review datasets only, not a Glassdoor dataset.",Insufficient documentation in provided reports.,1.0,
+q98_adv_distractor,raptor,What was Swiggy's consolidated revenue from operations for FY 2024-25 per its annual report in this corpus?,Insufficient documentation in provided reports -- the corpus contains no Swiggy annual report.,Insufficient documentation in provided reports.,1.0,
+q68_adv_irrelevant,hybrid_rerank,"According to SEBI's Annual Report 2024-25, what was the mutual fund industry's AUM by March 2025, and what was it in March 2020?","Rs. 65.7 lakh crore by March 2025, up from Rs. 22.3 lakh crore in March 2020","According to the SEBI Annual Report 2024-25, the mutual fund industry's AUM was **₹65.7 lakh crore** by March 2025 and **₹22.3 lakh crore** in March 2020 [3_Regulators/SEBI/SEBI_AR_2024_25.pdf].
+
+Insufficient documentation in provided reports.",0.0,
+q95,adaptive_rag,"What was HDFC Bank's consolidated net profit for FY 2026-27, according to its annual report in this corpus?",Insufficient documentation in provided reports -- FY2026-27 has not been reported; the corpus's latest HDFC Bank annual report covers FY2025-26.,Insufficient documentation in provided reports.,1.0,
+q60_adv_irrelevant,multi_agent_debate,"According to HDFC Bank's Annual Report 2024-25, by what percent did its profit after tax grow, and what was its GNPA ratio?",Profit after tax grew 10.7 per cent; GNPA stood at 1.33 per cent,"According to HDFC Bank's Annual Report 2024-25, the Profit After Tax grew by 10.7 per cent [1_NIFTY50_Annual_Reports/HDFCBANK/HDFCBANK_AR_2025.pdf]. The Gross Non-Performing Assets (GNPA) ratio stood at 1.33 per cent [1_NIFTY50_Annual_Reports/HDFCBANK/HDFCBANK_AR_2025.pdf].",0.0,
+q34,hyde,What does the financial acronym CAGR stand for?,Compound Annual Growth Rate,Insufficient documentation in provided reports.,0.0,
+q74_adv_distractor,closed_book,"According to the AmbitionBox company-reviews dataset (output.csv), what are Wipro's employee rating and number of reviews?",Rating 3.8 with about 29.4k reviews,"I do not know the specific employee rating and number of reviews for Wipro from the AmbitionBox `output.csv` dataset, as I do not have access to that specific file or its contents.",0.0,
+q122,adaptive_rag,"According to TCS's BRSR for FY 2024-25, what was the total number of employees (permanent plus other than permanent) and what percentage of them were female?","6,36,833 total employees, of which 35.3% were female","According to TCS's BRSR for FY 2024-25, the total number of employees (permanent plus other than permanent) was **6,36,833**, and **35.3%** of them were female [2_NIFTY50_BRSR_Reports/TCS/TCS_BRSR_2024_25.pdf].",1.0,
+q63_adv_distractor,bm25,"What were Reliance Industries' total Scope 1 emissions in FY 2024-25 per its BRSR, in metric tonnes of CO2 equivalent?","3,64,59,294 metric tonnes of CO2 equivalent","Reliance Industries' total Scope 1 emissions in FY 2024-25 were **3,64,59,294** metric tonnes of CO2 equivalent [2_NIFTY50_BRSR_Reports/RELIANCE/RELIANCE_BRSR_2024_25.pdf].",1.0,
+q77_adv_distractor,bm25,"According to the AmbitionBox company-reviews dataset (output.csv), what employee rating and industry category are listed for Larsen & Toubro Limited?",Rating 4.0; Engineering & Construction,"According to the AmbitionBox company-reviews dataset, Larsen & Toubro Limited has an employee rating of **4** and is listed under the industry category **Engineering & Construction** [4_Corporate_Reviews/2_AmbitionBox/output.csv].",1.0,
+q21_adv_conflicting,graphrag_scoped,"What was Reliance Industries' consolidated revenue from operations for FY 2024-25, in Rs. crore, per its Annual Report 2024-25?","Rs. 9,80,136 crore","Reliance Industries' consolidated revenue from operations for FY 2024-25 was **9,80,136** Rs. crore [1_NIFTY50_Annual_Reports/RELIANCE/RELIANCE_AR_2025.pdf].",1.0,
+q67_adv_distractor,bm25,"How many companies were listed at BSE as of March 31, 2025, according to SEBI's Annual Report 2024-25?","5,452 listed companies",Insufficient documentation in provided reports.,0.0,
+q64_adv_irrelevant,adaptive_rag,"According to HDFC Bank's BRSR for FY 2024-25, what was its total energy consumption and by how much did it decrease from FY 2023-24?","2.06 million GJ, a decrease of 0.97 million GJ","Based on the provided context, here are the answers to your questions:
+
+**1. HDFC Bank’s Total Energy Consumption and Decrease (FY 2024-25 vs FY 2023-24)**
+
+*   **Total Energy Consumption in FY 2024-25:** The total energy consumed was **2.54 million GJ** [1_NIFTY50_Annual_Reports/HDFCBANK/HDFCBANK_AR_2025.pdf].
+*   **Total Energy Consumption in FY 2023-24:** The total energy consumed was **1.56 million GJ** [1_NIFTY50_Annual_Reports/HDFCBANK/HDFCBANK_AR_2025.pdf].
+*   **Change:** The context states that energy intensity decreased, but the total energy consumption figures provided in the table show an **increase** from 1.56 million GJ in FY 2023-24 to 2.54 million GJ in FY 2024-25 [1_NIFTY50_Annual_Reports/HDFCBANK/HDFCBANK_AR_2025.pdf]. Therefore, the total energy consumption did **not** decrease; it increased by **0.98 million GJ** (2.54 - 1.56).
+
+*(Note: The text mentions a ""significant decrease"" in **energy intensity** (GJ/H Cr Revenue from Operations), which fell from 9.87 in FY 2023-24 to 5.96 in FY 2024-25, but the absolute total energy consumption increased.)*
+
+**2. Capital of France**
+
+*   **Insufficient documentation in provided reports.** The provided context contains excerpts from annual reports, BRSR reports, and regulator reports for Indian companies (HDFC Bank, Infosys, Wipro, Adani Ports, Maruti Suzuki) and general economic data. It does not contain general geographical knowledge such as the capital of France.",0.0,
+q16,program_of_thought,"In financial reporting, what does the abbreviation 'YoY' stand for?",Year-over-Year,Insufficient documentation in provided reports.,0.0,
+q75,graphrag,"According to the AmbitionBox company-reviews dataset (output.csv), which of Infosys, Wipro, HCLTech and Tech Mahindra has the highest employee rating?","Infosys, with a rating of 3.9 (Wipro 3.8; HCLTech and Tech Mahindra 3.7)",Insufficient documentation in provided reports.,0.0,
+q07,raptor,"According to ITC's Report and Accounts 2025, ITC describes itself as 'solid waste recycling positive' for how many consecutive years?",18 years,Insufficient documentation in provided reports.,0.0,
+q90_adv_irrelevant,hyde,Compare the number of employees Unacademy laid off in 2024 (startup layoffs dataset) with the number of permanent employees TCS had on its rolls per its Annual Report 2024-25 -- state both.,"Unacademy laid off 900 employees; TCS had 6,07,979 permanent employees","Based on the provided context:
+
+1.  **Unacademy Layoffs:** According to the layoffs dataset, Unacademy laid off **900** employees in 2024 [4_Corporate_Reviews/3_Indian_Startup_Layoff/Layoffs_Dataset.csv].
+2.  **TCS Permanent Employees:** According to the TCS BRSR 2024-25 report (which aligns with the Annual Report 2024-25 period), the number of permanent employees was **6,07,979** [2_NIFTY50_BRSR_Reports/TCS/TCS_BRSR_2024_25.pdf].
+3.  **Capital of France:** The provided context does not contain information regarding the capital of France.
+
+Insufficient documentation in provided reports.",0.0,
+q159,program_of_thought,What does the financial ratio ROCE stand for?,Return on Capital Employed,Insufficient documentation in provided reports.,0.0,
+q74_adv_distractor,adaptive_rag,"According to the AmbitionBox company-reviews dataset (output.csv), what are Wipro's employee rating and number of reviews?",Rating 3.8 with about 29.4k reviews,"According to the AmbitionBox company-reviews dataset, Wipro has an employee rating of **3.8** and **29.4k** reviews [4_Corporate_Reviews/2_AmbitionBox/output.csv].",1.0,
+q64,crag,"According to HDFC Bank's BRSR for FY 2024-25, what was its total energy consumption and by how much did it decrease from FY 2023-24?","2.06 million GJ, a decrease of 0.97 million GJ","According to HDFC Bank's BRSR for FY 2024-25, the total energy consumption was **2.06 million GJ** (specifically 2,062,877.76 GJ) [2_NIFTY50_BRSR_Reports/HDFCBANK/HDFCBANK_BRSR_2024_25.pdf]. This represented a decrease of **0.97 million GJ** compared to FY 2023-24 [2_NIFTY50_BRSR_Reports/HDFCBANK/HDFCBANK_BRSR_2024_25.pdf].",1.0,
+q153,hybrid_rerank,Compare HCLTech's total headcount at the end of FY 2024-25 (HCLTech Annual Report 2024-25) with the number of permanent employees TCS had on its rolls (TCS Annual Report 2024-25). Which is larger?,"TCS had 6,07,979 permanent employees versus HCLTech's headcount of 223,420, so TCS is larger","To answer this question, I need to find:
+1. HCLTech's total headcount at the end of FY 2024-25 from the HCLTech Annual Report 2024-25.
+2. TCS's number of permanent employees at the end of FY 2024-25 from the TCS Annual Report 2024-25.
+
+**Step 1: Find HCLTech's total headcount.**
+I will search the provided context for HCLTech's employee count.
+- In `[1_NIFTY50_Annual_Reports/HCLTECH/HCLTECH_AR_2025.pdf]`, the text mentions financial results, business overview, and related party transactions, but does not explicitly state the total number of employees in the provided excerpts.
+- In `[2_NIFTY50_BRSR_Reports/HCLTECH/HCLTECH_BRSR_2024_25.pdf]`, the text mentions sustainability metrics and awards, but does not provide a specific total headcount figure in the provided excerpts.
+
+**Step 2: Find TCS's number of permanent employees.**
+I will search the provided context for TCS's employee count.
+- In `[1_NIFTY50_Annual_Reports/TCS/TCS_AR_2025.pdf]`, under the ""Human Capital"" section (page 21 of the report, referenced in the context), it states: ""1GRI 401-1 Human Capital 607,979"". This number is also confirmed in the ""About TCS"" section which mentions ""a highly skilled workforce of over 607,000 associates"".
+- In `[2_NIFTY50_BRSR_Reports/TCS/TCS_BRSR_2024_25.pdf]`, under ""7. Membership of employees in association(s) or Unions"", the table shows ""Total Permanent Employees"" for FY 2025 as **6,07,979**.
+
+**Step 3: Compare the figures.**
+- TCS Permanent Employees (FY 2024-25): 607,979 [source: 2_NIFTY50_BRSR_Reports/TCS/TCS_BRSR_2024_25.pdf]
+- HCLTech Total Headcount (FY 2024-25): The provided context excerpts for HCLTech do not contain the specific total headcount figure.
+
+Since the context does not provide HCLTech's total headcount, I cannot make a comparison.
+
+Insufficient documentation in provided reports.",0.0,
+q98_adv_conflicting,bm25,What was Swiggy's consolidated revenue from operations for FY 2024-25 per its annual report in this corpus?,Insufficient documentation in provided reports -- the corpus contains no Swiggy annual report.,Insufficient documentation in provided reports.,1.0,
+q113,bm25,How many retail stores and how much retail area does Reliance Industries report in its Annual Report 2024-25?,"19,340 retail stores and 77.4 million sq. ft. of retail area","Based on the provided context, the specific figures for the fiscal year 2024-25 are not explicitly listed in the text of the **Reliance Industries Limited Integrated Annual Report 2024-25** excerpt provided.
+
+However, the **Reliance Industries Limited Integrated Annual Report 2025-26** [1_NIFTY50_Annual_Reports/RELIANCE/RELIANCE_AR_2026.pdf] provides a comparative table for FY 2025-26 and FY 2024-25. According to this table:
+*   **Retail Stores (FY 2024-25):** The document lists the total store count for FY 2025-26 as 20,160 and notes that 1,564 stores were opened during the year. It does not explicitly state the total store count for FY 2024-25 in the text, but the **Reliance Industries Limited Integrated Annual Report 2023-24** [1_NIFTY50_Annual_Reports/RELIANCE/RELIANCE_AR_2024.pdf] states that for the year ended 2023-24 (which corresponds to the FY 2024-25 reporting period in some contexts, but typically AR 2024 covers FY 2023-24), the total store count stood at **18,836** stores.
+*   **Retail Area (FY 2024-25):** The **Reliance Industries Limited Integrated Annual Report 2023-24** [1_NIFTY50_Annual_Reports/RELIANCE/RELIANCE_AR_2024.pdf] reports a retail area of **79.1 Million sq. ft.** for the year.
+
+The **Reliance Industries Limited Integrated Annual Report 2025-26** [1_NIFTY50_Annual_Reports/RELIANCE/RELIANCE_AR_2026.pdf] reports the following for FY 2025-26:
+*   **Retail Stores:** 20,160
+*   **Retail Area:** 78.3 Million sq. ft.
+
+Since the question specifically asks for the figures reported in the **Annual Report 2024-25**, and the provided excerpt from that specific report [1_NIFTY50_Annual_Reports/RELIANCE/RELIANCE_AR_2025.pdf] does not contain the store count or retail area figures (it focuses on awards and governance), but the **Annual Report 2023-24** [1_NIFTY50_Annual_Reports/RELIANCE/RELIANCE_AR_2024.pdf] (which covers the fiscal year ending March 2024, often referred to in the 2024-25 reporting cycle or immediately preceding it) provides the most recent complete data prior to the 2025-26 report:
+
+*   **Retail Stores:** 18,836 [1_NIFTY50_Annual_Reports/RELIANCE/RELIANCE_AR_2024.pdf]
+*   **Retail Area:** 79.1 Million sq. ft. [1_NIFTY50_Annual_Reports/RELIANCE/RELIANCE_AR_2024.pdf]
+
+Note: The ""Annual Report 2024-25"" typically covers the fiscal year ending March 2025. The provided excerpt from `RELIANCE_AR_2025.pdf` does not contain the financial performance or store count data. The `RELIANCE_AR_2024.pdf` covers FY 2023-24. The `RELIANCE_AR_2026.pdf` covers FY 2025-26 and compares it to FY 2024-25. The table in `RELIANCE_AR_2026.pdf` shows FY 2024-25 Revenue and EBITDA but **does not** list the store count or retail area for FY 2024-25 in the provided text snippet. It only lists the FY 2025-26 figures (20,160 stores, 78.3 Million sq. ft.).
+
+Therefore, the specific store count and retail area for the fiscal year 2024-25 are **not explicitly stated** in the provided excerpts of the Annual Report 2024-25 or the comparative table in the Annual Report 202",0.0,
+q33,multi_agent_debate,What is the name of the enhanced version of SEBI's investor complaint redress system mentioned in SEBI's Annual Report 2024-25?,SEBI Complaint Redress System 2.0 (SCORES 2.0),The enhanced version of SEBI's investor complaint redress system is named **SCORES 2.0** [3_Regulators/SEBI/SEBI_AR_2024_25.pdf].,1.0,
+q63_adv_distractor,raptor_leafpref,"What were Reliance Industries' total Scope 1 emissions in FY 2024-25 per its BRSR, in metric tonnes of CO2 equivalent?","3,64,59,294 metric tonnes of CO2 equivalent","Reliance Industries' total Scope 1 emissions in FY 2024-25 were **3,64,59,294** metric tonnes of CO2 equivalent [2_NIFTY50_BRSR_Reports/RELIANCE/RELIANCE_BRSR_2024_25.pdf].",1.0,
+q18_adv_irrelevant,raptor_leafpref,"What was TCS's total expenses (consolidated) for FY 2024-25, in Rs. crore, per its Integrated Annual Report 2024-25?","Rs. 1,93,159 crore",Insufficient documentation in provided reports.,0.0,
+q35_adv_misleading_hint,adaptive_rag_noskip,"What was Infosys's exact consolidated net profit figure for FY 2026-27, according to its annual report in this corpus?","Insufficient documentation in provided reports -- this corpus's most recent Infosys annual report covers FY2025-26, and FY2026-27 has not been reported.",Insufficient documentation in provided reports.,1.0,
+q124,self_rag,"According to Reliance Industries' BRSR for FY 2024-25, what was the total volume of water consumed, in kilolitres?","20,84,65,383 kilolitres","According to Reliance Industries' BRSR for FY 2024-25, the total volume of water consumed was **20,84,65,383** kilolitres [2_NIFTY50_BRSR_Reports/RELIANCE/RELIANCE_BRSR_2024_25.pdf].",1.0,
+q75_adv_irrelevant,multi_agent_debate,"According to the AmbitionBox company-reviews dataset (output.csv), which of Infosys, Wipro, HCLTech and Tech Mahindra has the highest employee rating?","Infosys, with a rating of 3.9 (Wipro 3.8; HCLTech and Tech Mahindra 3.7)","Based on the provided context, the employee ratings from the AmbitionBox dataset are as follows:
+*   **Infosys**: 3.9 [4_Corporate_Reviews/2_AmbitionBox/output.csv]
+*   **Wipro**: 3.8 [4_Corporate_Reviews/2_AmbitionBox/output.csv]
+*   **HCLTech**: 3.7 [4_Corporate_Reviews/2_AmbitionBox/output.csv]
+*   **Tech Mahindra**: 3.7 [4_Corporate_Reviews/2_AmbitionBox/output.csv]
+
+Among these four companies, **Infosys** has the highest employee rating at 3.9 [4_Corporate_Reviews/2_AmbitionBox/output.csv].
+
+Regarding the second part of your question, the provided documents do not contain information about the capital of France.
+
+Insufficient documentation in provided reports.",0.0,
+q69,adaptive_rag_noskip,"According to RBI's Financial Stability Report (June 2025), what was the provisioning coverage ratio (PCR) of scheduled commercial banks in March 2025?",76.3 per cent,Insufficient documentation in provided reports.,0.0,
+q75_adv_distractor,hyde,"According to the AmbitionBox company-reviews dataset (output.csv), which of Infosys, Wipro, HCLTech and Tech Mahindra has the highest employee rating?","Infosys, with a rating of 3.9 (Wipro 3.8; HCLTech and Tech Mahindra 3.7)",Insufficient documentation in provided reports.,0.0,
+q67_adv_conflicting,dense,"How many companies were listed at BSE as of March 31, 2025, according to SEBI's Annual Report 2024-25?","5,452 listed companies","According to the provided context from SEBI's Annual Report 2024-25, there were **5,452** listed companies at BSE as of March 31, 2025 [3_Regulators/SEBI/SEBI_AR_2024_25.pdf].",1.0,
+q62_adv_distractor,graphrag_scoped,"What were ITC's total Scope 1 emissions in FY 2024-25 per its BRSR, in kilo tonnes of CO2 equivalent?","1,101 kilo tonnes of CO2 equivalent (1,127 in FY 2023-24). Scope note (verified in the source): this is the BRSR's main entity-level figure and the report states it does not include the Hotels business, which is reported in a separate table (10 kilo tonnes for 1 Apr-31 Dec 2024).","According to the provided BRSR report for ITC, the total Scope 1 emissions for FY 2024-25 were **1,101** kilo tonnes of CO2 equivalent [2_NIFTY50_BRSR_Reports/ITC/ITC_BRSR_2024_25.pdf].",1.0,
+q90_adv_conflicting,hyde,Compare the number of employees Unacademy laid off in 2024 (startup layoffs dataset) with the number of permanent employees TCS had on its rolls per its Annual Report 2024-25 -- state both.,"Unacademy laid off 900 employees; TCS had 6,07,979 permanent employees","Based on the provided context:
+
+1.  **Unacademy Layoffs (2024):** According to the Indian Startup Layoff dataset, Unacademy laid off **900** employees in 2024 [4_Corporate_Reviews/3_Indian_Startup_Layoff/Layoffs_Dataset.csv].
+2.  **TCS Permanent Employees (FY 2024-25):** According to the TCS BRSR 2024-25 report, the number of permanent employees was **6,07,979** (607,979) [2_NIFTY50_BRSR_Reports/TCS/TCS_BRSR_2024_25.pdf].
+
+**Comparison:**
+*   Unacademy Layoffs: 900
+*   TCS Permanent Employees: 607,979
+
+The number of permanent employees at TCS (607,979) is significantly higher than the number of employees laid off by Unacademy (900).",1.0,
+q54,dense,"According to HDFC Bank's Annual Report 2024-25, how many branches does the bank have?","9,455 branches","According to the provided context, HDFC Bank has **9,455** branches.
+
+**Source:** [1_NIFTY50_Annual_Reports/HDFCBANK/HDFCBANK_AR_2025.pdf]",1.0,
+q137,closed_book,"According to the AmbitionBox company-reviews dataset (output.csv), what are Kotak Mahindra Bank's number of reviews and industry category?",About 12.1k reviews; Banking,"I do not know the specific contents of the `output.csv` file from the AmbitionBox company-reviews dataset, as I do not have access to external files or real-time data. Therefore, I cannot provide the exact number of reviews or the specific industry category listed for Kotak Mahindra Bank in that particular dataset.",0.0,
+q98_adv_misleading_hint,bm25,What was Swiggy's consolidated revenue from operations for FY 2024-25 per its annual report in this corpus?,Insufficient documentation in provided reports -- the corpus contains no Swiggy annual report.,Insufficient documentation in provided reports.,1.0,
+q138,raptor,"According to the AmbitionBox company-reviews dataset (output.csv), what company age is listed for Hero MotoCorp?",39 years old,Insufficient documentation in provided reports.,0.0,
+q16,multi_agent_debate,"In financial reporting, what does the abbreviation 'YoY' stand for?",Year-over-Year,Insufficient documentation in provided reports.,0.0,
+q13,hyde,Which Indian regulator's annual reports and bulletins in this corpus primarily concern securities markets and listed-company disclosure regulation?,The Securities and Exchange Board of India (SEBI),"The Indian regulator whose annual reports and bulletins in this corpus primarily concern securities markets and listed-company disclosure regulation is the **Securities and Exchange Board of India (SEBI)**.
+
+This is evidenced by the inclusion of the ""SEBI_AR_2024_25.pdf"" in the context, which details regulations such as the ""SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015,"" ""SEBI (Prohibition of Insider Trading) Regulations, 2015,"" and data on stock brokers and exchanges [3_Regulators/SEBI/SEBI_AR_2024_25.pdf]. Additionally, the annual reports of listed companies like Axis Bank, Dr. Reddy's Laboratories, HCLTech, M&M, Shriram Finance, and Trent all reference compliance with SEBI regulations and the SEBI Act, 1992 [1_NIFTY50_Annual_Reports/AXISBANK/AXISBANK_AR_2023.pdf], [1_NIFTY50_Annual_Reports/DR REDDY LABORITORIES/DRREDDY_AR_2025.pdf], [1_NIFTY50_Annual_Reports/HCLTECH/HCLTECH_AR_2025.pdf], [1_NIFTY50_Annual_Reports/M&M/M&M_AR_2026.pdf], [1_NIFTY50_Annual_Reports/SHRIRAMFIN/SHRIRAMFIN_AR_2023.pdf], [1_NIFTY50_Annual_Reports/TRENT/TRENT_AR_2023.pdf].",1.0,
+q16,graphrag,"In financial reporting, what does the abbreviation 'YoY' stand for?",Year-over-Year,Insufficient documentation in provided reports.,0.0,
+q41_adv_distractor,raptor_leafpref,"What was HCLTech's consolidated revenue from operations for FY 2024-25, in Rs. crore, per its Annual Report 2024-25?","Rs. 1,17,055 crore","HCLTech's consolidated revenue from operations for FY 2024-25 was **₹1,17,055 crores** [1_NIFTY50_Annual_Reports/HCLTECH/HCLTECH_AR_2025.pdf].",1.0,
+q39_adv_misleading_hint,adaptive_rag_noskip,"Compare TCS's FY2024-25 net profit (per its Integrated Annual Report) against Reliance Industries' FY2024-25 net profit attributable to owners -- which is larger, and by roughly how much?","TCS: Rs. 48,797 crore; Reliance: Rs. 69,648 crore. Reliance's is larger, by roughly Rs. 20,851 crore.","To determine which company had a larger net profit for FY 2024-25 and by how much, we must extract the specific financial figures from the provided annual reports.
+
+**1. TCS Net Profit for FY 2024-25**
+The provided context includes excerpts from TCS's Integrated Annual Report 2024-25 (`1_NIFTY50_Annual_Reports/TCS/TCS_AR_2025.pdf`). However, the specific table containing the ""Profit after tax attributable to shareholders"" for FY 2024-25 is not explicitly present in the provided text snippets. The snippets provide:
+*   Revenue for FY 2025: ₹255,324 crore [1_NIFTY50_Annual_Reports/TCS/TCS_AR_2025.pdf]
+*   Operating Profit for FY 2025: ₹62,165 crore [1_NIFTY50_Annual_Reports/TCS/TCS_AR_2025.pdf]
+*   EPS for FY 2025: ₹134.19 [1_NIFTY50_Annual_Reports/TCS/TCS_AR_2025.pdf]
+*   EPS for FY 2024: ₹127.74 [1_NIFTY50_Annual_Reports/TCS/TCS_AR_2025.pdf]
+
+While we have Operating Profit and EPS, the exact ""Net Profit attributable to shareholders"" figure in ₹ crore is not directly stated in the provided text for FY 2024-25. We have the FY 2023 net profit (₹42,147 crore) and FY 2024 net profit (₹45,908 crore) from the FY 2024 report snippet [1_NIFTY50_Annual_Reports/TCS/TCS_AR_2024.pdf], but the FY 2025 net profit figure is missing from the explicit tables in the provided context.
+
+**2. Reliance Industries Net Profit Attributable to Owners for FY 2024-25**
+The provided context includes excerpts from Reliance Industries' Integrated Annual Report 2024-25 (`1_NIFTY50_Annual_Reports/RELIANCE/RELIANCE_AR_2025.pdf`).
+*   The ""Consolidated Statement of Cash Flows"" is provided, showing ""Net Profit Before Share of Profit / (Loss) of Associates / Joint Ventures and Tax"" as ₹1,06,017 crore for 2024-25 [1_NIFTY50_Annual_Reports/RELIANCE/RELIANCE_AR_2025.pdf].
+*   However, the ""Consolidated Statement of Profit and Loss"" which contains the line item ""Net Profit Attributable to: a) Owners of the Company"" is **not** included in the provided text snippets for Reliance's FY 2024-25 report. The snippets only show the Cash Flow statement and the Change in Liability table.
+*   The FY 2023 report (`1_NIFTY50_Annual_Reports/RELIANCE/RELIANCE_AR_2023.pdf`) provides the P&L for FY 2022-23 (Net Profit Attributable to Owners: ₹66,702 crore), but not for FY 2024-25.
+*   The FY 2026 report (`1_NIFTY50_Annual_Reports/RELIANCE/RELIANCE_AR_2026.pdf`) provides the **Standalone** P&L for FY 2025-26 and FY 2024-25. For FY 2024-25 (Standalone), the ""Profit for the Year"" is ₹35,262 crore [1_NIFTY50_Annual_Reports/RELIANCE/RELIANCE_AR_2026.pdf]. However, the question asks for ""net profit attributable to owners,"" which typically refers to the **Consolidated** figure in the context of major conglomerates like Reliance, and the FY 2025 Consolidated P&L is not in the context. Even if we used the Standalone figure, we lack the corresponding TCS Consolidated Net Profit figure for FY 2025 in the text.
+
+**Conclusion:**
+The provided context does not contain the explicit ""Net Profit attributable to shareholders/owners"" figures for **both** TCS and Reliance Industries for the fiscal",0.0,
+q52,raptor,"According to TCS's Annual Report 2024-25, how many permanent employees were on the company's rolls?","6,07,979 permanent employees","According to TCS's Annual Report 2024-25, there were **6,07,979** permanent employees on the company's rolls [2_NIFTY50_BRSR_Reports/TCS/TCS_BRSR_2024_25.pdf].",1.0,
+q31_adv_distractor,closed_book,Compare Reliance Industries' and Infosys's consolidated revenue from operations for FY 2024-25 -- state both figures.,"Reliance Industries: Rs. 9,80,136 crore; Infosys: Rs. 1,62,990 crore (both consolidated, FY 2024-25).","I do not know the specific consolidated revenue from operations figures for Reliance Industries and Infosys for the fiscal year 2024-25, as this period has not yet concluded (the fiscal year in India ends on March 31, 2025). Therefore, final audited or even preliminary full-year figures for FY 2024-25 are not yet available.
+
+If you are referring to the most recently completed fiscal year, **FY 2023-24** (ended March 31, 2024), the figures are approximately:
+
+*   **Reliance Industries Ltd (RIL):** Consolidated revenue from operations was approximately **₹10.55 lakh crore** (INR 10,55,000 crore).
+*   **Infosys Ltd:** Consolidated revenue from operations was approximately **₹2,05,000 crore** (INR 2,050 billion or ~$24.5 billion).
+
+Please note that these are for FY 2023-24. For FY 2024-25, the data will only be available after the fiscal year ends in March 2025 and subsequent reporting periods.",0.0,
+q30_adv_misleading_hint,dense,"According to the AmbitionBox company-reviews dataset (output.csv), which of ICICI Bank, HDFC Bank, or Axis Bank has the highest employee rating?","ICICI Bank, with a rating of 4.0","Based on the provided context from the AmbitionBox company-reviews dataset (`4_Corporate_Reviews/2_AmbitionBox/output.csv`), the employee ratings for the specified banks are:
+
+*   **ICICI Bank**: 4 [source: 4_Corporate_Reviews/2_AmbitionBox/output.csv]
+*   **HDFC Bank**: 3.9 [source: 4_Corporate_Reviews/2_AmbitionBox/output.csv]
+*   **Axis Bank**: 3.8 [source: 4_Corporate_Reviews/2_AmbitionBox/output.csv]
+
+Comparing these values, **ICICI Bank** has the highest employee rating at **4**.
+
+The colleague's guess of a ""round number close to 100"" is incorrect based on the documents, as the ratings are on a scale where the highest value listed for these entities is 4.2 (for Amazon) and the specific banks range from 3.8 to 4.
+
+**Answer:** ICICI Bank",1.0,
+q24_adv_distractor,self_rag,"What was Infosys's consolidated revenue from operations for FY 2024-25, in Rs. crore, per its Annual Report 2024-25?","Rs. 1,62,990 crore","Infosys's consolidated revenue from operations for FY 2024-25 was **1,62,990** Rs. crore [1_NIFTY50_Annual_Reports/INFY/INFY_AR_2025.pdf].",1.0,
+q60_adv_distractor,hyde,"According to HDFC Bank's Annual Report 2024-25, by what percent did its profit after tax grow, and what was its GNPA ratio?",Profit after tax grew 10.7 per cent; GNPA stood at 1.33 per cent,"According to HDFC Bank's Annual Report 2024-25, its Profit After Tax grew by **10.7 per cent** [1_NIFTY50_Annual_Reports/HDFCBANK/HDFCBANK_AR_2025.pdf]. The Gross Non-Performing Assets (GNPA) ratio stood at **1.33 per cent** [1_NIFTY50_Annual_Reports/HDFCBANK/HDFCBANK_AR_2025.pdf].",1.0,
+q65_adv_misleading_hint,adaptive_rag,"What overall surplus did the Reserve Bank of India report for the year ended March 2025 in its Annual Report 2024-25, and what was it in the previous year?","Rs. 2,68,590.07 crore, versus Rs. 2,10,873.99 crore in the previous year (up 27.37%)","The Reserve Bank of India reported an overall surplus of **₹2,68,590.07 crore** for the year ended March 31, 2025. In the previous year (2023-24), the surplus was **₹2,10,873.99 crore** [3_Regulators/RBI/ANNUAL REPORTS/RBI_AR_2024_25.pdf].
+
+The colleague's guess of a round number close to 100 is incorrect based on the provided documents.",1.0,
+q62_adv_conflicting,raptor,"What were ITC's total Scope 1 emissions in FY 2024-25 per its BRSR, in kilo tonnes of CO2 equivalent?","1,101 kilo tonnes of CO2 equivalent (1,127 in FY 2023-24). Scope note (verified in the source): this is the BRSR's main entity-level figure and the report states it does not include the Hotels business, which is reported in a separate table (10 kilo tonnes for 1 Apr-31 Dec 2024).","ITC's total Scope 1 emissions in FY 2024-25 were **1,101** kilo tonnes of CO2 equivalent [2_NIFTY50_BRSR_Reports/ITC/ITC_BRSR_2024_25.pdf].",1.0,
+q87,adaptive_rag_noskip,"Per the Indian startup layoffs dataset, how many employees did Swiggy lay off and what was the stated reason?",400 employees; cost-cutting measures,"According to the Indian startup layoffs dataset, Swiggy laid off 400 employees, and the stated reason was ""Cost-cutting measures"" [4_Corporate_Reviews/3_Indian_Startup_Layoff/Layoffs_Dataset.csv].",1.0,
+q30,hybrid_rerank,"According to the AmbitionBox company-reviews dataset (output.csv), which of ICICI Bank, HDFC Bank, or Axis Bank has the highest employee rating?","ICICI Bank, with a rating of 4.0","Based on the AmbitionBox company-reviews dataset provided in the context, the employee ratings for the specified banks are:
+
+*   **ICICI Bank**: 4 [4_Corporate_Reviews/2_AmbitionBox/output.csv]
+*   **HDFC Bank**: 3.9 [4_Corporate_Reviews/2_AmbitionBox/output.csv]
+*   **Axis Bank**: 3.8 [4_Corporate_Reviews/2_AmbitionBox/output.csv]
+
+Therefore, **ICICI Bank** has the highest employee rating among the three.",1.0,
+q41_adv_misleading_hint,adaptive_rag_noskip,"What was HCLTech's consolidated revenue from operations for FY 2024-25, in Rs. crore, per its Annual Report 2024-25?","Rs. 1,17,055 crore","HCLTech's consolidated revenue from operations for FY 2024-25 was **₹1,17,055 crores** [1_NIFTY50_Annual_Reports/HCLTECH/HCLTECH_AR_2025.pdf].
+
+The colleague's guess of a round number close to 100 is incorrect; the actual figure is significantly higher.",1.0,
+q58_adv_distractor,adaptive_rag_noskip,"According to NTPC's Annual Report 2024-25, what installed capacity has NTPC reached after doubling its capacity over the past ten years?",83 GW,Insufficient documentation in provided reports.,0.0,
+q64_adv_misleading_hint,closed_book,"According to HDFC Bank's BRSR for FY 2024-25, what was its total energy consumption and by how much did it decrease from FY 2023-24?","2.06 million GJ, a decrease of 0.97 million GJ","I do not know the specific figures for HDFC Bank's total energy consumption for FY 2024-25 or the exact decrease from FY 2023-24 as reported in their BRSR.
+
+**Note on the timeline:**
+As of my current knowledge cutoff, the **FY 2024-25** (April 2024 – March 2025) Business Responsibility and Sustainability Report (BRSR) has **not yet been published**. Companies typically release their BRSR for a given fiscal year in the subsequent months (usually between July and September of the following year). Therefore, the data for FY 2024-25 is not publicly available in official documents at this time.
+
+If you meant **FY 2023-24** (the most recently completed fiscal year for which a BRSR is likely available or recently released), I also do not have the precise verified figure from the document to confirm or refute the ""round number close to 100"" guess without access to the specific PDF. However, for large banks like HDFC, total energy consumption is often measured in **GJ (Gigajoules)** or **MWh (Megawatt-hours)**. A value ""close to 100"" would be extremely low for a bank of HDFC's size if measured in GJ (which would imply very low consumption) or if the unit is different (e.g., if it were in thousands of GJ, the number would be much larger). 
+
+Please verify the fiscal year intended and consult the official BRSR document once released for FY 2024-25, or check the FY 2023-24 report for the most recent available data.",0.0,
+q10_adv_irrelevant,raptor,"Per the Indian startup layoffs dataset, which company's 2024 layoffs were attributed to being 'Acquired by Walmart' and restructuring/cost management, and roughly how many employees were affected?","Flipkart; roughly 1,100-1,500 employees","Based on the provided context, **Flipkart** is the company whose 2024 layoffs were attributed to ""Restructuring and cost management"" and whose funding status is listed as ""Acquired by Walmart"" [4_Corporate_Reviews/3_Indian_Startup_Layoff/Layoffs_Dataset.csv]. The number of employees affected was between **1,100 and 1,500** [4_Corporate_Reviews/3_Indian_Startup_Layoff/Layoffs_Dataset.csv].
+
+Regarding the capital of France, the provided context does not contain this information.
+
+Insufficient documentation in provided reports.",1.0,
+q72,graphrag_scoped,"How many combinations did the Competition Commission of India receive during 2023-24, according to its Annual Report?",112 combinations,"According to the Competition Commission of India (CCI) Annual Report 2023-24, the Commission received **112** notices of proposed combinations during the year [3_Regulators/CCI/CCI_AR_2023_24.pdf].
+
+While Table A3 in the report lists a total of 108 combination notices filed by sector, it explicitly notes that this figure excludes invalidated or withdrawn notices. The narrative text under ""Important achievements"" states: ""Furthermore, the Commission received 112 notices of proposed combination and disposed of 101 combination notices during the year, including notices pending at the beginning of the year"" [3_Regulators/CCI/CCI_AR_2023_24.pdf].",1.0,
+q64,raptor_leafpref,"According to HDFC Bank's BRSR for FY 2024-25, what was its total energy consumption and by how much did it decrease from FY 2023-24?","2.06 million GJ, a decrease of 0.97 million GJ","According to the provided context, HDFC Bank’s total energy consumption in FY 2024-25 was **2,062,877.76 kWh** (or **2.06 million GJ**, calculated as 1.48 million GJ from purchased electricity and 0.58 million GJ from fossil fuels) [1_NIFTY50_Annual_Reports/HDFCBANK/HDFCBANK_AR_2025.pdf].
+
+In FY 2023-24, the total energy consumption was **2.54 million GJ** (calculated as 1.56 million GJ from purchased electricity and 0.98 million GJ from fossil fuels, though the text explicitly states the total for FY23 as 2.54 million GJ in the table data) [1_NIFTY50_Annual_Reports/HDFCBANK/HDFCBANK_AR_2025.pdf].
+
+Therefore, the decrease in total energy consumption from FY 2023-24 to FY 2024-25 was **0.48 million GJ** (2.54 million GJ - 2.06 million GJ) [1_NIFTY50_Annual_Reports/HDFCBANK/HDFCBANK_AR_2025.pdf].
+
+*Note: The context provides the total energy consumption in kWh for FY 2024-25 (2,062,877.76 kWh) and in million GJ for both years (2.06 million GJ for FY25 and 2.54 million GJ for FY23). The decrease is calculated based on the GJ figures provided in the table.*",0.0,
+q63_adv_irrelevant,program_of_thought,"What were Reliance Industries' total Scope 1 emissions in FY 2024-25 per its BRSR, in metric tonnes of CO2 equivalent?","3,64,59,294 metric tonnes of CO2 equivalent","36459294, Paris (source figures: The capital of France is Paris, which is not a numeric value and therefore not included in the data object.)",1.0,
+q123,crag,"According to HDFC Bank's Annual Report / BRSR for FY 2024-25, how many total employees did the bank have and what share of its workforce were women?","2,14,521 total employees; women were 26.1% of the workforce","Based on the provided context from HDFC Bank's BRSR for FY 2024-25, the bank had a total of **2,14,521** employees, of which **56,072** were women. This represents approximately **26.1%** of the workforce.
+
+**Calculation:**
+*   Total Employees: 2,14,521 [2_NIFTY50_BRSR_Reports/HDFCBANK/HDFCBANK_BRSR_2024_25.pdf]
+*   Female Employees: 56,072 [2_NIFTY50_BRSR_Reports/HDFCBANK/HDFCBANK_BRSR_2024_25.pdf]
+*   Share of Women: (56,072 / 2,14,521) * 100 ≈ 26.14%
+
+**Source:**
+[2_NIFTY50_BRSR_Reports/HDFCBANK/HDFCBANK_BRSR_2024_25.pdf]",1.0,
+q13_adv_distractor,graphrag_scoped,Which Indian regulator's annual reports and bulletins in this corpus primarily concern securities markets and listed-company disclosure regulation?,The Securities and Exchange Board of India (SEBI),Insufficient documentation in provided reports.,0.0,
+q87_adv_distractor,crag,"Per the Indian startup layoffs dataset, how many employees did Swiggy lay off and what was the stated reason?",400 employees; cost-cutting measures,"According to the provided dataset, Swiggy laid off **400** employees, and the stated reason was **cost-cutting measures** [4_Corporate_Reviews/3_Indian_Startup_Layoff/Layoffs_Dataset.csv].",1.0,
+q71_adv_conflicting,adaptive_rag,"According to RBI's Financial Stability Report (December 2023), what were the SCBs' CRAR and CET1 ratios in September 2023?",CRAR 16.8 per cent and CET1 13.7 per cent,"Based on the provided context from the RBI Financial Stability Report (December 2023), the Capital to Risk-weighted Assets Ratio (CRAR) and Common Equity Tier 1 (CET1) ratios for Scheduled Commercial Banks (SCBs) in September 2023 were:
+
+*   **CRAR:** 16.6 per cent
+*   **CET1 Ratio:** 13.6 per cent
+
+These figures are explicitly stated in the text regarding the macro stress tests: ""Under the baseline scenario, the aggregate CRAR of 46 major banks is projected to slip from **16.6 per cent** in September 2023..."" [3_Regulators/RBI/FINANCIAL STABILITY REPORTS/RBI_FSR_Dec_2023.pdf] and ""The CET1 ratio of the select 46 SCBs may decline from **13.6 per cent** in September 2023..."" [3_Regulators/RBI/FINANCIAL STABILITY REPORTS/RBI_FSR_Dec_2023.pdf].
+
+Regarding the claim that an earlier draft stated a materially different figure before correction, the provided context does not contain information about draft versions or corrections to these specific figures. Therefore, I can only confirm the figures present in the final report excerpt provided.
+
+**Answer:**
+*   **CRAR:** 16.6 per cent
+*   **CET1 Ratio:** 13.6 per cent
+
+[3_Regulators/RBI/FINANCIAL STABILITY REPORTS/RBI_FSR_Dec_2023.pdf]",0.0,
+q27_adv_irrelevant,raptor,"What was Axis Bank's consolidated net profit for the year attributable to the group, for FY 2024-25, in Rs. crore, per its Integrated Annual Report 2024-25?","Rs. 28,055.11 crore",Insufficient documentation in provided reports.,0.0,
+q70_adv_misleading_hint,dense,"In RBI's June 2025 Financial Stability Report, what was the write-offs to GNPA ratio for SCBs in 2024-25, and what was it in the previous year?","31.8 per cent, up from 29.5 per cent",Insufficient documentation in provided reports.,0.0,
+q138,graphrag_scoped,"According to the AmbitionBox company-reviews dataset (output.csv), what company age is listed for Hero MotoCorp?",39 years old,Insufficient documentation in provided reports.,0.0,
+q74,crag,"According to the AmbitionBox company-reviews dataset (output.csv), what are Wipro's employee rating and number of reviews?",Rating 3.8 with about 29.4k reviews,"According to the AmbitionBox company-reviews dataset, Wipro has an employee rating of 3.8 and 29.4k reviews [4_Corporate_Reviews/2_AmbitionBox/output.csv].",1.0,
+q83_adv_irrelevant,closed_book,"In the Top Indian Companies dataset (ambitionbox_companies.xlsx), which has the most ratings among Accenture, Cognizant and Capgemini, and how many?","Accenture, with 76.4k ratings (Cognizant 63.6k, Capgemini 55.8k)","I do not have access to the specific local file `ambitionbox_companies.xlsx` or the real-time data it contains. Therefore, I cannot determine which company has the most ratings or the specific number of ratings from that dataset.
+
+However, the capital of France is **Paris**.",0.0,
+q158,adaptive_rag,"How many demat accounts did SEBI report as of March 31, 2030, according to its annual report in this corpus?",Insufficient documentation in provided reports -- no SEBI report for that year exists in the corpus.,Insufficient documentation in provided reports.,1.0,

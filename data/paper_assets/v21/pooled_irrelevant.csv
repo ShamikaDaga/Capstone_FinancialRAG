@@ -1,0 +1,16 @@
+arch,n,v20,v21,diff_pp,lo,hi,p,p_holm,metric,group
+pooled,979,13.687,58.018,44.331,37.28,51.279,0.0,0.0,clean,affected systems pooled
+pooled,890,14.157,63.034,48.876,41.011,56.517,0.0,0.0,clean,"affected systems pooled excluding self_rag (POST HOC: self_rag's IsSup critic vetoes the labelled side answer, see report)"
+pooled,178,9.551,9.551,0.0,0.0,0.0,2.0,1.0,clean,unaffected controls pooled (noise floor)
+pooled,979,13.687,14.505,0.817,-2.349,3.882,0.625,0.625,clean_prereg,affected systems pooled
+pooled,890,14.157,15.281,1.124,-2.247,4.494,0.534,0.534,clean_prereg,"affected systems pooled excluding self_rag (POST HOC: self_rag's IsSup critic vetoes the labelled side answer, see report)"
+pooled,178,9.551,9.551,0.0,0.0,0.0,2.0,1.0,clean_prereg,unaffected controls pooled (noise floor)
+pooled,979,61.9,58.631,-3.269,-4.597,-1.941,0.0,0.0,acc_adj,affected systems pooled
+pooled,890,62.247,63.708,1.461,0.562,2.472,0.0,0.0,acc_adj,"affected systems pooled excluding self_rag (POST HOC: self_rag's IsSup critic vetoes the labelled side answer, see report)"
+pooled,178,30.337,30.337,0.0,0.0,0.0,2.0,1.0,acc_adj,unaffected controls pooled (noise floor)
+pooled,979,23.085,52.094,29.009,23.596,34.729,0.0,0.0,correct,affected systems pooled
+pooled,890,23.258,56.517,33.258,27.191,39.663,0.0,0.0,correct,"affected systems pooled excluding self_rag (POST HOC: self_rag's IsSup critic vetoes the labelled side answer, see report)"
+pooled,178,25.281,25.281,0.0,0.0,0.0,2.0,1.0,correct,unaffected controls pooled (noise floor)
+pooled,979,56.997,9.397,-47.6,-56.486,-38.407,0.0,0.0,junk,affected systems pooled
+pooled,890,56.854,10.337,-46.517,-55.506,-37.079,0.0,0.0,junk,"affected systems pooled excluding self_rag (POST HOC: self_rag's IsSup critic vetoes the labelled side answer, see report)"
+pooled,178,35.393,35.393,0.0,0.0,0.0,2.0,1.0,junk,unaffected controls pooled (noise floor)

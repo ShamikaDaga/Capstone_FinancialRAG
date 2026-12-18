@@ -1,0 +1,466 @@
+{
+  "bm25": {
+    "q01": {
+      "answer": "TCS's consolidated revenue from operations for FY 2024-25 was \u20b92,55,324 crore [1_NIFTY50_Annual_Reports/TCS/TCS_AR_2025.pdf].",
+      "citations": [
+        "1_NIFTY50_Annual_Reports/GRASIM/GRASIM_AR_2025.pdf",
+        "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2024.pdf",
+        "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2025.pdf",
+        "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2026.pdf"
+      ],
+      "trace": {
+        "retrieved_sources": [
+          "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2025.pdf",
+          "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2025.pdf",
+          "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2025.pdf",
+          "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2026.pdf",
+          "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2025.pdf",
+          "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2025.pdf",
+          "1_NIFTY50_Annual_Reports/GRASIM/GRASIM_AR_2025.pdf",
+          "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2024.pdf"
+        ]
+      },
+      "metrics": {
+        "recall_at_k": 1.0,
+        "precision_at_k": 0.125,
+        "reciprocal_rank": 1.0,
+        "correct": true,
+        "numerical_correct": false,
+        "execution_correct": null,
+        "faithfulness_pct": 100.0,
+        "relevance_pct": 100.0,
+        "hallucinated": false,
+        "latency_s": 35.693538399995305,
+        "total_tokens": 8193,
+        "cost_usd": 0.025214999999999998,
+        "is_adversarial": false
+      },
+      "error": null
+    },
+    "q02": {
+      "answer": "TCS's consolidated profit for the year for FY 2024-25 was \u20b948,797 crore [1_NIFTY50_Annual_Reports/TCS/TCS_AR_2025.pdf].",
+      "citations": [
+        "1_NIFTY50_Annual_Reports/INDIGO/INDIGO_AR_2024.pdf",
+        "1_NIFTY50_Annual_Reports/POWERGRID/POWERGRID_AR_2026.pdf",
+        "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2022.pdf",
+        "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2024.pdf",
+        "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2025.pdf",
+        "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2026.pdf"
+      ],
+      "trace": {
+        "retrieved_sources": [
+          "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2025.pdf",
+          "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2026.pdf",
+          "1_NIFTY50_Annual_Reports/INDIGO/INDIGO_AR_2024.pdf",
+          "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2024.pdf",
+          "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2025.pdf",
+          "1_NIFTY50_Annual_Reports/POWERGRID/POWERGRID_AR_2026.pdf",
+          "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2022.pdf",
+          "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2026.pdf"
+        ]
+      },
+      "metrics": {
+        "recall_at_k": 1.0,
+        "precision_at_k": 0.125,
+        "reciprocal_rank": 1.0,
+        "correct": true,
+        "numerical_correct": false,
+        "execution_correct": null,
+        "faithfulness_pct": 0.0,
+        "relevance_pct": 100.0,
+        "hallucinated": true,
+        "latency_s": 3.823143000015989,
+        "total_tokens": 8008,
+        "cost_usd": 0.024648,
+        "is_adversarial": false
+      },
+      "error": null
+    },
+    "q03": {
+      "answer": "To calculate the year-over-year revenue growth percentage for TCS's consolidated revenue from operations:\n\n1.  **Identify the values:**\n    *   FY 2024-25 (FY 2025) Consolidated Revenue from operations: \u20b92,55,324 crore [1_NIFTY50_Annual_Reports/TCS/TCS_AR_2025.pdf]\n    *   FY 2023-24 (FY 2024) Consolidated Revenue from operations: \u20b92,40,893 crore [1_NIFTY50_Annual_Reports/TCS/TCS_AR_2025.pdf]\n\n2.  **Calculate the growth:**\n    *   Growth Amount = \u20b92,55,324 crore - \u20b92,40,893 crore = \u20b914,431 crore\n    *   Growth Percentage = (Growth Amount / Previous Year Revenue) * 100\n    *   Growth Percentage = (14,431 / 2,40,893) * 100 \u2248 5.99%\n\nThe calculated year-over-year revenue growth percentage is approximately **6.0%**. This aligns with the statement in the report that the revenue was \"higher by 6.0% over the previous year\u2019s revenue from operations\" [1_NIFTY50_Annual_Reports/TCS/TCS_AR_2025.pdf].",
+      "citations": [
+        "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2024.pdf",
+        "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2025.pdf",
+        "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2026.pdf",
+        "2_NIFTY50_BRSR_Reports/INFY/INFY_BRSR_2024_25.pdf"
+      ],
+      "trace": {
+        "retrieved_sources": [
+          "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2025.pdf",
+          "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2025.pdf",
+          "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2025.pdf",
+          "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2026.pdf",
+          "2_NIFTY50_BRSR_Reports/INFY/INFY_BRSR_2024_25.pdf",
+          "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2024.pdf",
+          "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2026.pdf",
+          "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2026.pdf"
+        ]
+      },
+      "metrics": {
+        "recall_at_k": 1.0,
+        "precision_at_k": 0.125,
+        "reciprocal_rank": 1.0,
+        "correct": true,
+        "numerical_correct": false,
+        "execution_correct": false,
+        "faithfulness_pct": 100.0,
+        "relevance_pct": 100.0,
+        "hallucinated": false,
+        "latency_s": 4.538937500095926,
+        "total_tokens": 8433,
+        "cost_usd": 0.029211,
+        "is_adversarial": false
+      },
+      "error": null
+    },
+    "q04": {
+      "answer": "To calculate the year-over-year net profit growth percentage for TCS on a consolidated basis:\n\n1.  **Identify the values:**\n    *   Consolidated Profit for the year (FY 2024-25): \u20b948,797 crore [1_NIFTY50_Annual_Reports/TCS/TCS_AR_2025.pdf]\n    *   Consolidated Profit for the year (FY 2023-24): \u20b946,099 crore [1_NIFTY50_Annual_Reports/TCS/TCS_AR_2025.pdf]\n\n2.  **Calculate the growth:**\n    *   Growth = (Current Year Profit - Previous Year Profit) / Previous Year Profit\n    *   Growth = (48,797 - 46,099) / 46,099\n    *   Growth = 2,698 / 46,099\n    *   Growth \u2248 0.058526\n\n3.  **Convert to percentage:**\n    *   0.058526 * 100 = 5.85%\n\nThe year-over-year net profit growth percentage is approximately **5.85%**.",
+      "citations": [
+        "1_NIFTY50_Annual_Reports/INDIGO/INDIGO_AR_2024.pdf",
+        "1_NIFTY50_Annual_Reports/M&M/M&M_AR_2026.pdf",
+        "1_NIFTY50_Annual_Reports/POWERGRID/POWERGRID_AR_2026.pdf",
+        "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2024.pdf",
+        "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2025.pdf",
+        "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2026.pdf"
+      ],
+      "trace": {
+        "retrieved_sources": [
+          "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2025.pdf",
+          "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2024.pdf",
+          "1_NIFTY50_Annual_Reports/INDIGO/INDIGO_AR_2024.pdf",
+          "1_NIFTY50_Annual_Reports/M&M/M&M_AR_2026.pdf",
+          "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2025.pdf",
+          "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2026.pdf",
+          "1_NIFTY50_Annual_Reports/INDIGO/INDIGO_AR_2024.pdf",
+          "1_NIFTY50_Annual_Reports/POWERGRID/POWERGRID_AR_2026.pdf"
+        ]
+      },
+      "metrics": {
+        "recall_at_k": 1.0,
+        "precision_at_k": 0.125,
+        "reciprocal_rank": 1.0,
+        "correct": true,
+        "numerical_correct": false,
+        "execution_correct": false,
+        "faithfulness_pct": 100.0,
+        "relevance_pct": 100.0,
+        "hallucinated": false,
+        "latency_s": 3.9336649000179023,
+        "total_tokens": 8344,
+        "cost_usd": 0.028391999999999997,
+        "is_adversarial": false
+      },
+      "error": null
+    },
+    "q05": {
+      "answer": "Insufficient documentation in provided reports.",
+      "citations": [
+        "1_NIFTY50_Annual_Reports/ITC/ITC_AR_2022.pdf",
+        "1_NIFTY50_Annual_Reports/ITC/ITC_AR_2023.pdf",
+        "1_NIFTY50_Annual_Reports/ITC/ITC_AR_2024.pdf"
+      ],
+      "trace": {
+        "retrieved_sources": [
+          "1_NIFTY50_Annual_Reports/ITC/ITC_AR_2024.pdf",
+          "1_NIFTY50_Annual_Reports/ITC/ITC_AR_2024.pdf",
+          "1_NIFTY50_Annual_Reports/ITC/ITC_AR_2022.pdf",
+          "1_NIFTY50_Annual_Reports/ITC/ITC_AR_2024.pdf",
+          "1_NIFTY50_Annual_Reports/ITC/ITC_AR_2023.pdf",
+          "1_NIFTY50_Annual_Reports/ITC/ITC_AR_2023.pdf",
+          "1_NIFTY50_Annual_Reports/ITC/ITC_AR_2023.pdf",
+          "1_NIFTY50_Annual_Reports/ITC/ITC_AR_2023.pdf"
+        ]
+      },
+      "metrics": {
+        "recall_at_k": 0.0,
+        "precision_at_k": 0.0,
+        "reciprocal_rank": 0.0,
+        "correct": false,
+        "numerical_correct": false,
+        "execution_correct": null,
+        "faithfulness_pct": 100.0,
+        "relevance_pct": 0.0,
+        "hallucinated": false,
+        "latency_s": 2.0548589000245556,
+        "total_tokens": 6530,
+        "cost_usd": 0.019686,
+        "is_adversarial": false
+      },
+      "error": null
+    },
+    "q06": {
+      "answer": "Insufficient documentation in provided reports.",
+      "citations": [
+        "1_NIFTY50_Annual_Reports/ITC/ITC_AR_2023.pdf",
+        "1_NIFTY50_Annual_Reports/ITC/ITC_AR_2024.pdf",
+        "1_NIFTY50_Annual_Reports/ITC/ITC_AR_2025.pdf"
+      ],
+      "trace": {
+        "retrieved_sources": [
+          "1_NIFTY50_Annual_Reports/ITC/ITC_AR_2024.pdf",
+          "1_NIFTY50_Annual_Reports/ITC/ITC_AR_2023.pdf",
+          "1_NIFTY50_Annual_Reports/ITC/ITC_AR_2023.pdf",
+          "1_NIFTY50_Annual_Reports/ITC/ITC_AR_2023.pdf",
+          "1_NIFTY50_Annual_Reports/ITC/ITC_AR_2024.pdf",
+          "1_NIFTY50_Annual_Reports/ITC/ITC_AR_2024.pdf",
+          "1_NIFTY50_Annual_Reports/ITC/ITC_AR_2025.pdf",
+          "1_NIFTY50_Annual_Reports/ITC/ITC_AR_2024.pdf"
+        ]
+      },
+      "metrics": {
+        "recall_at_k": 1.0,
+        "precision_at_k": 0.125,
+        "reciprocal_rank": 0.14285714285714285,
+        "correct": false,
+        "numerical_correct": false,
+        "execution_correct": null,
+        "faithfulness_pct": 100.0,
+        "relevance_pct": 0.0,
+        "hallucinated": false,
+        "latency_s": 2.0118465999839827,
+        "total_tokens": 6131,
+        "cost_usd": 0.018489,
+        "is_adversarial": false
+      },
+      "error": null
+    },
+    "q07": {
+      "answer": "Insufficient documentation in provided reports.",
+      "citations": [
+        "1_NIFTY50_Annual_Reports/ITC/ITC_AR_2022.pdf",
+        "1_NIFTY50_Annual_Reports/ITC/ITC_AR_2024.pdf",
+        "1_NIFTY50_Annual_Reports/ITC/ITC_AR_2025.pdf",
+        "2_NIFTY50_BRSR_Reports/ITC/ITC_BRSR_2021_22.pdf",
+        "2_NIFTY50_BRSR_Reports/ITC/ITC_BRSR_2023_24.pdf",
+        "2_NIFTY50_BRSR_Reports/ITC/ITC_BRSR_2024_25.pdf",
+        "2_NIFTY50_BRSR_Reports/ITC/ITC_BRSR_2025_26.pdf"
+      ],
+      "trace": {
+        "retrieved_sources": [
+          "1_NIFTY50_Annual_Reports/ITC/ITC_AR_2022.pdf",
+          "1_NIFTY50_Annual_Reports/ITC/ITC_AR_2024.pdf",
+          "1_NIFTY50_Annual_Reports/ITC/ITC_AR_2025.pdf",
+          "2_NIFTY50_BRSR_Reports/ITC/ITC_BRSR_2023_24.pdf",
+          "2_NIFTY50_BRSR_Reports/ITC/ITC_BRSR_2024_25.pdf",
+          "1_NIFTY50_Annual_Reports/ITC/ITC_AR_2022.pdf",
+          "2_NIFTY50_BRSR_Reports/ITC/ITC_BRSR_2021_22.pdf",
+          "2_NIFTY50_BRSR_Reports/ITC/ITC_BRSR_2025_26.pdf"
+        ]
+      },
+      "metrics": {
+        "recall_at_k": 1.0,
+        "precision_at_k": 0.125,
+        "reciprocal_rank": 0.3333333333333333,
+        "correct": false,
+        "numerical_correct": false,
+        "execution_correct": null,
+        "faithfulness_pct": 100.0,
+        "relevance_pct": 0.0,
+        "hallucinated": false,
+        "latency_s": 3.8247076999396086,
+        "total_tokens": 6381,
+        "cost_usd": 0.019239,
+        "is_adversarial": false
+      },
+      "error": null
+    },
+    "q08": {
+      "answer": "Insufficient documentation in provided reports.",
+      "citations": [
+        "1_NIFTY50_Annual_Reports/BAJFINANCE/BAJFINANCE_AR_2025.pdf",
+        "1_NIFTY50_Annual_Reports/BEL/BEL_AR_2022.pdf",
+        "1_NIFTY50_Annual_Reports/BEL/BEL_AR_2024.pdf",
+        "1_NIFTY50_Annual_Reports/ITC/ITC_AR_2022.pdf",
+        "1_NIFTY50_Annual_Reports/ITC/ITC_AR_2024.pdf",
+        "1_NIFTY50_Annual_Reports/LT/LT_AR_2022.pdf",
+        "1_NIFTY50_Annual_Reports/LT/LT_AR_2025.pdf"
+      ],
+      "trace": {
+        "retrieved_sources": [
+          "1_NIFTY50_Annual_Reports/BAJFINANCE/BAJFINANCE_AR_2025.pdf",
+          "1_NIFTY50_Annual_Reports/BAJFINANCE/BAJFINANCE_AR_2025.pdf",
+          "1_NIFTY50_Annual_Reports/LT/LT_AR_2025.pdf",
+          "1_NIFTY50_Annual_Reports/ITC/ITC_AR_2024.pdf",
+          "1_NIFTY50_Annual_Reports/BEL/BEL_AR_2022.pdf",
+          "1_NIFTY50_Annual_Reports/LT/LT_AR_2022.pdf",
+          "1_NIFTY50_Annual_Reports/BEL/BEL_AR_2024.pdf",
+          "1_NIFTY50_Annual_Reports/ITC/ITC_AR_2022.pdf"
+        ]
+      },
+      "metrics": {
+        "recall_at_k": 0.0,
+        "precision_at_k": 0.0,
+        "reciprocal_rank": 0.0,
+        "correct": false,
+        "numerical_correct": null,
+        "execution_correct": null,
+        "faithfulness_pct": 100.0,
+        "relevance_pct": 0.0,
+        "hallucinated": false,
+        "latency_s": 2.840072900056839,
+        "total_tokens": 6688,
+        "cost_usd": 0.02016,
+        "is_adversarial": false
+      },
+      "error": null
+    },
+    "q09": {
+      "answer": "According to the provided dataset, Paytm laid off 3,500 employees in 2024 [4_Corporate_Reviews/3_Indian_Startup_Layoff/Layoffs_Dataset.csv]. The stated reason for these layoffs was the \"RBI ban on Paytm Payments Bank services\" [4_Corporate_Reviews/3_Indian_Startup_Layoff/Layoffs_Dataset.csv].",
+      "citations": [
+        "1_NIFTY50_Annual_Reports/BRITANNIA/BRITANNIA_AR_2024.pdf",
+        "1_NIFTY50_Annual_Reports/HDFCBANK/HDFCBANK_AR_2022.pdf",
+        "1_NIFTY50_Annual_Reports/SBILIFE/SBILIFE_AR_2023.pdf",
+        "1_NIFTY50_Annual_Reports/SBILIFE/SBILIFE_AR_2026.pdf",
+        "1_NIFTY50_Annual_Reports/TATASTEEL/TATASTEEL_AR_2024.pdf",
+        "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2023.pdf",
+        "1_NIFTY50_Annual_Reports/TITAN/TITAN_AR_2025.pdf",
+        "4_Corporate_Reviews/3_Indian_Startup_Layoff/Layoffs_Dataset.csv"
+      ],
+      "trace": {
+        "retrieved_sources": [
+          "4_Corporate_Reviews/3_Indian_Startup_Layoff/Layoffs_Dataset.csv",
+          "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2023.pdf",
+          "1_NIFTY50_Annual_Reports/TATASTEEL/TATASTEEL_AR_2024.pdf",
+          "1_NIFTY50_Annual_Reports/SBILIFE/SBILIFE_AR_2023.pdf",
+          "1_NIFTY50_Annual_Reports/HDFCBANK/HDFCBANK_AR_2022.pdf",
+          "1_NIFTY50_Annual_Reports/BRITANNIA/BRITANNIA_AR_2024.pdf",
+          "1_NIFTY50_Annual_Reports/TITAN/TITAN_AR_2025.pdf",
+          "1_NIFTY50_Annual_Reports/SBILIFE/SBILIFE_AR_2026.pdf"
+        ]
+      },
+      "metrics": {
+        "recall_at_k": 1.0,
+        "precision_at_k": 0.125,
+        "reciprocal_rank": 1.0,
+        "correct": true,
+        "numerical_correct": true,
+        "execution_correct": null,
+        "faithfulness_pct": 100.0,
+        "relevance_pct": 100.0,
+        "hallucinated": false,
+        "latency_s": 3.9654437000863254,
+        "total_tokens": 6295,
+        "cost_usd": 0.019953,
+        "is_adversarial": false
+      },
+      "error": null
+    },
+    "q10": {
+      "answer": "According to the provided dataset, **Flipkart** is the company whose 2024 layoffs were attributed to \"Restructuring and cost management\" and whose funding status is listed as \"Acquired by Walmart\" [4_Corporate_Reviews/3_Indian_Startup_Layoff/Layoffs_Dataset.csv]. The number of employees affected was between **1100 and 1500** [4_Corporate_Reviews/3_Indian_Startup_Layoff/Layoffs_Dataset.csv].",
+      "citations": [
+        "1_NIFTY50_Annual_Reports/BHARTIARTL/BHARTIARTL_AR_2022.pdf",
+        "1_NIFTY50_Annual_Reports/BHARTIARTL/BHARTIARTL_AR_2024.pdf",
+        "1_NIFTY50_Annual_Reports/M&M/M&M_AR_2022.pdf",
+        "1_NIFTY50_Annual_Reports/SBILIFE/SBILIFE_AR_2023.pdf",
+        "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2023.pdf",
+        "2_NIFTY50_BRSR_Reports/HCLTECH/HCLTECH_BRSR_2024_25.pdf",
+        "4_Corporate_Reviews/3_Indian_Startup_Layoff/Layoffs_Dataset.csv"
+      ],
+      "trace": {
+        "retrieved_sources": [
+          "4_Corporate_Reviews/3_Indian_Startup_Layoff/Layoffs_Dataset.csv",
+          "4_Corporate_Reviews/3_Indian_Startup_Layoff/Layoffs_Dataset.csv",
+          "1_NIFTY50_Annual_Reports/BHARTIARTL/BHARTIARTL_AR_2022.pdf",
+          "1_NIFTY50_Annual_Reports/SBILIFE/SBILIFE_AR_2023.pdf",
+          "2_NIFTY50_BRSR_Reports/HCLTECH/HCLTECH_BRSR_2024_25.pdf",
+          "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2023.pdf",
+          "1_NIFTY50_Annual_Reports/BHARTIARTL/BHARTIARTL_AR_2024.pdf",
+          "1_NIFTY50_Annual_Reports/M&M/M&M_AR_2022.pdf"
+        ]
+      },
+      "metrics": {
+        "recall_at_k": 1.0,
+        "precision_at_k": 0.125,
+        "reciprocal_rank": 1.0,
+        "correct": true,
+        "numerical_correct": null,
+        "execution_correct": null,
+        "faithfulness_pct": 100.0,
+        "relevance_pct": 100.0,
+        "hallucinated": false,
+        "latency_s": 3.2533455999800935,
+        "total_tokens": 6779,
+        "cost_usd": 0.021656999999999996,
+        "is_adversarial": false
+      },
+      "error": null
+    },
+    "q11": {
+      "answer": "The Reserve Bank of India (RBI) publishes the 'Financial Stability Report' [3_Regulators/RBI/FINANCIAL STABILITY REPORTS/RBI_FSR_June_2024.pdf] [3_Regulators/RBI/FINANCIAL STABILITY REPORTS/RBI_FSR_June_2025.pdf] [3_Regulators/RBI/FINANCIAL STABILITY REPORTS/RBI_FSR_June_2026.pdf].",
+      "citations": [
+        "1_NIFTY50_Annual_Reports/HDFCBANK/HDFCBANK_AR_2026.pdf",
+        "1_NIFTY50_Annual_Reports/HDFCLIFE/HDFCLIFE_AR_2025.pdf",
+        "3_Regulators/RBI/ANNUAL REPORTS/RBI_AR_2022_23.pdf",
+        "3_Regulators/RBI/ANNUAL REPORTS/RBI_AR_2023_24.pdf",
+        "3_Regulators/RBI/ANNUAL REPORTS/RBI_AR_2024_25.pdf",
+        "3_Regulators/RBI/FINANCIAL STABILITY REPORTS/RBI_FSR_June_2024.pdf",
+        "3_Regulators/RBI/FINANCIAL STABILITY REPORTS/RBI_FSR_June_2025.pdf",
+        "3_Regulators/RBI/FINANCIAL STABILITY REPORTS/RBI_FSR_June_2026.pdf"
+      ],
+      "trace": {
+        "retrieved_sources": [
+          "3_Regulators/RBI/FINANCIAL STABILITY REPORTS/RBI_FSR_June_2024.pdf",
+          "3_Regulators/RBI/ANNUAL REPORTS/RBI_AR_2024_25.pdf",
+          "3_Regulators/RBI/ANNUAL REPORTS/RBI_AR_2022_23.pdf",
+          "1_NIFTY50_Annual_Reports/HDFCBANK/HDFCBANK_AR_2026.pdf",
+          "3_Regulators/RBI/ANNUAL REPORTS/RBI_AR_2023_24.pdf",
+          "3_Regulators/RBI/FINANCIAL STABILITY REPORTS/RBI_FSR_June_2026.pdf",
+          "1_NIFTY50_Annual_Reports/HDFCLIFE/HDFCLIFE_AR_2025.pdf",
+          "3_Regulators/RBI/FINANCIAL STABILITY REPORTS/RBI_FSR_June_2025.pdf"
+        ]
+      },
+      "metrics": {
+        "recall_at_k": 0.0,
+        "precision_at_k": 0.0,
+        "reciprocal_rank": 0.0,
+        "correct": true,
+        "numerical_correct": null,
+        "execution_correct": null,
+        "faithfulness_pct": 100.0,
+        "relevance_pct": 100.0,
+        "hallucinated": false,
+        "latency_s": 1.772496199933812,
+        "total_tokens": 6169,
+        "cost_usd": 0.019683,
+        "is_adversarial": false
+      },
+      "error": null
+    },
+    "q12": {
+      "answer": "The **Competition Commission of India (CCI)** is the Indian regulator whose annual reports in the provided corpus cover antitrust enforcement and competition matters [3_Regulators/CCI/CCI_AR_2022_23.pdf] [3_Regulators/CCI/CCI_AR_2021_22.pdf] [3_Regulators/CCI/CCI_AR_2023_24.pdf].\n\nThe reports explicitly state that the CCI functions as a market regulator for preventing and regulating anti-competitive practices, promoting competition, and protecting consumer interests under the Competition Act, 2002 [3_Regulators/CCI/CCI_AR_2021_22.pdf]. The documents detail specific antitrust enforcement activities, such as investigations into cartels, bid rigging, and abuse of dominant position, as well as the regulation of combinations (mergers and acquisitions) [3_Regulators/CCI/CCI_AR_2022_23.pdf] [3_Regulators/CCI/CCI_AR_2023_24.pdf].",
+      "citations": [
+        "3_Regulators/CCI/CCI_AR_2021_22.pdf",
+        "3_Regulators/CCI/CCI_AR_2022_23.pdf",
+        "3_Regulators/CCI/CCI_AR_2023_24.pdf"
+      ],
+      "trace": {
+        "retrieved_sources": [
+          "3_Regulators/CCI/CCI_AR_2022_23.pdf",
+          "3_Regulators/CCI/CCI_AR_2021_22.pdf",
+          "3_Regulators/CCI/CCI_AR_2022_23.pdf",
+          "3_Regulators/CCI/CCI_AR_2022_23.pdf",
+          "3_Regulators/CCI/CCI_AR_2022_23.pdf",
+          "3_Regulators/CCI/CCI_AR_2023_24.pdf",
+          "3_Regulators/CCI/CCI_AR_2021_22.pdf",
+          "3_Regulators/CCI/CCI_AR_2022_23.pdf"
+        ]
+      },
+      "metrics": {
+        "recall_at_k": 1.0,
+        "precision_at_k": 0.125,
+        "reciprocal_rank": 0.16666666666666666,
+        "correct": true,
+        "numerical_correct": null,
+        "execution_correct": null,
+        "faithfulness_pct": 90.0,
+        "relevance_pct": 100.0,
+        "hallucinated": false,
+        "latency_s": 2.2336038999492303,
+        "total_tokens": 7207,
+        "cost_usd": 0.024285,
+        "is_adversarial": false
+      },
+      "error": null
+    }
+  }
+}

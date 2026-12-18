@@ -1,0 +1,39 @@
+warning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+INDEX PYTHON: C:\Users\shami\anaconda3\python.exe
+TORCH: 2.13.0+cpu
+TORCH CUDA: None
+CUDA AVAILABLE: False
+CUDA is unavailable in the indexing process. Falling back to CPU.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights:  58%|█████▊    | 115/199 [00:00<00:00, 1140.55it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 1728.26it/s]
+EMBEDDING DEVICE: cpu
+Loading cached embeddings/chunks from embeddings_0e3f3657a516c8bbc9c1cb642b21f69b.npy / chunks_0e3f3657a516c8bbc9c1cb642b21f69b.pkl
+Loading weights:   0%|          | 0/201 [00:00<?, ?it/s]Loading weights:   6%|▌         | 12/201 [00:00<00:01, 110.34it/s]Loading weights:  25%|██▌       | 51/201 [00:00<00:00, 258.74it/s]Loading weights:  38%|███▊      | 77/201 [00:00<00:00, 255.73it/s]Loading weights:  61%|██████    | 122/201 [00:00<00:00, 328.77it/s]Loading weights: 100%|██████████| 201/201 [00:00<00:00, 418.91it/s]
+q01 q02 q05 q06 q07 q08 q09 q10 q11 q12 q13 q14 q18 q20 q21 q22 q24 q25 q27 q29 q30 q31 q32 q33 q36 q37 q38 q39 q40 q41 q42 q43 q44 q45 q46 q47 q48 q49 q50 q51 q52 q53 q54 q55 q56 q57 q58 q59 q60 q61 q62 q63 q64 q65 q66 q67 q68 q69 q70 q71 q72 q73 q74 q75 q76 q77 q78 q79 q80 q81 q82 q83 q84 q85 q86 q87 q88 q89 q90 q91 q92 q93 q94 q104 q105 q106 q107 q108 q109 q110 q111 q112 q113 q114 q115 q116 q117 q118 q119 q120 q121 q122 q123 q124 q125 q126 q127 q128 q129 q130 q131 q132 q133 q134 q135 q136 q137 q138 q139 q140 q141 q142 q143 q144 q145 q146 q147 q148 q149 q150 q151 q152 q153 q154 
+
+=== evidence groups by stage (all 134 core questions) ===
+stage
+ok (in final top-16)                                                146
+in 64-pool but cross-encoder ranks it below 16                       24
+in a retriever's top-200 but not in the 64-candidate RRF pool        16
+not in either retriever's top-200 (candidate generation failure)      3
+
+=== misses by source type ===
+ source_type
+annual_report     23
+review_dataset    13
+regulator          7
+
+=== misses: numeric-evidence vs other ===
+ numeric
+True     42
+False     1
+
+=== misses by stage x source type ===
+ source_type                                                       annual_report  regulator  review_dataset
+stage                                                                                                     
+in 64-pool but cross-encoder ranks it below 16                               10          4              10
+in a retriever's top-200 but not in the 64-candidate RRF pool                10          3               3
+not in either retriever's top-200 (candidate generation failure)              3          0               0
+
+groups total 189 missed 43

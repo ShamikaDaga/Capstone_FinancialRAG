@@ -1,0 +1,1811 @@
+[
+  {
+    "id": "q104",
+    "category": "factual",
+    "question": "According to HDFC Bank's Annual Report 2024-25, what were the bank's total deposits at March 31, 2025 and its net interest margin (NIM) for the year?",
+    "gold_answer": "Total deposits Rs. 27,14,714.9 crore; net interest margin 3.48 per cent",
+    "is_numerical": false,
+    "expected_value": null,
+    "tolerance_pct": null,
+    "is_executable": false,
+    "relevant_sources": [
+      "1_NIFTY50_Annual_Reports/HDFCBANK/HDFCBANK_AR_2025.pdf"
+    ],
+    "is_adversarial": false,
+    "requires_retrieval": true,
+    "answerable": true,
+    "evidence": [
+      [
+        "2714714.9 crore"
+      ],
+      [
+        "3.48 per cent"
+      ]
+    ],
+    "answer_keys": [
+      [
+        "2714714.9",
+        "27.15 lakh crore"
+      ],
+      [
+        "3.48"
+      ]
+    ],
+    "split": "test_ext",
+    "source_type": "annual_report"
+  },
+  {
+    "id": "q105",
+    "category": "factual",
+    "question": "What net interest margin and total deposits (standalone) did ICICI Bank report for fiscal 2025 in its Annual Report 2024-25?",
+    "gold_answer": "Net interest margin 4.32%; total deposits Rs. 16,103.48 billion",
+    "is_numerical": false,
+    "expected_value": null,
+    "tolerance_pct": null,
+    "is_executable": false,
+    "relevant_sources": [
+      "1_NIFTY50_Annual_Reports/ICICIBANK/ICICIBANK_AR_2025.pdf"
+    ],
+    "is_adversarial": false,
+    "requires_retrieval": true,
+    "answerable": true,
+    "evidence": [
+      [
+        "4.32%"
+      ],
+      [
+        "16103.48"
+      ]
+    ],
+    "answer_keys": [
+      [
+        "4.32"
+      ],
+      [
+        "16103.48",
+        "16.10 trillion",
+        "16,103"
+      ]
+    ],
+    "split": "test_ext",
+    "source_type": "annual_report"
+  },
+  {
+    "id": "q106",
+    "category": "factual",
+    "question": "According to State Bank of India's Annual Report 2024-25, what was the Bank's CASA ratio at end March 2025, and what level did its gross NPA decline to?",
+    "gold_answer": "CASA ratio 39.97%; gross NPA declined by Rs. 7,396 crore to Rs. 76,880 crore",
+    "is_numerical": false,
+    "expected_value": null,
+    "tolerance_pct": null,
+    "is_executable": false,
+    "relevant_sources": [
+      "1_NIFTY50_Annual_Reports/SBIN/SBIN_AR_2025.pdf"
+    ],
+    "is_adversarial": false,
+    "requires_retrieval": true,
+    "answerable": true,
+    "evidence": [
+      [
+        "39.97%"
+      ],
+      [
+        "76880 crore"
+      ]
+    ],
+    "answer_keys": [
+      [
+        "39.97"
+      ],
+      [
+        "76880"
+      ]
+    ],
+    "split": "test_ext",
+    "source_type": "annual_report"
+  },
+  {
+    "id": "q107",
+    "category": "factual",
+    "question": "What were Axis Bank's total deposits (in Rs. billion) and net interest margin for FY 2024-25, per its Integrated Annual Report 2024-25?",
+    "gold_answer": "Total deposits Rs. 11,729.52 billion; net interest margin 3.98%",
+    "is_numerical": false,
+    "expected_value": null,
+    "tolerance_pct": null,
+    "is_executable": false,
+    "relevant_sources": [
+      "1_NIFTY50_Annual_Reports/AXISBANK/AXISBANK_AR_2025.pdf"
+    ],
+    "is_adversarial": false,
+    "requires_retrieval": true,
+    "answerable": true,
+    "evidence": [
+      [
+        "11729.52 billion"
+      ],
+      [
+        "net interest margin (%) 3.98 4.07",
+        "net interest margin (%) | 3.98 | 4.07",
+        "net interest margin (%) 3.98"
+      ]
+    ],
+    "answer_keys": [
+      [
+        "11729.52",
+        "11,729"
+      ],
+      [
+        "3.98"
+      ]
+    ],
+    "split": "test_ext",
+    "source_type": "annual_report"
+  },
+  {
+    "id": "q108",
+    "category": "numerical",
+    "question": "What profit after tax did Hindustan Unilever report for 2024-25 in its Integrated Report 2024-25, in Rs. crore?",
+    "gold_answer": "Rs. 10,644 crore",
+    "is_numerical": true,
+    "expected_value": 10644,
+    "tolerance_pct": 0.1,
+    "is_executable": false,
+    "relevant_sources": [
+      "1_NIFTY50_Annual_Reports/HINDUNILVR/HINDUNILVR_AR_2025.pdf"
+    ],
+    "is_adversarial": false,
+    "requires_retrieval": true,
+    "answerable": true,
+    "evidence": [
+      [
+        "10644 cr"
+      ]
+    ],
+    "answer_keys": [
+      [
+        "10644"
+      ]
+    ],
+    "split": "test_ext",
+    "source_type": "annual_report"
+  },
+  {
+    "id": "q109",
+    "category": "factual",
+    "question": "How many stores and how much retail area (in sq. ft.) does Titan report in its Annual Report 2024-25?",
+    "gold_answer": "3,312 stores and 47 lakh sq. ft. of retail area",
+    "is_numerical": false,
+    "expected_value": null,
+    "tolerance_pct": null,
+    "is_executable": false,
+    "relevant_sources": [
+      "1_NIFTY50_Annual_Reports/TITAN/TITAN_AR_2025.pdf"
+    ],
+    "is_adversarial": false,
+    "requires_retrieval": true,
+    "answerable": true,
+    "evidence": [
+      [
+        "3312 stores",
+        "3312 | stores"
+      ],
+      [
+        "47 lakh"
+      ]
+    ],
+    "answer_keys": [
+      [
+        "3312"
+      ],
+      [
+        "47 lakh"
+      ]
+    ],
+    "split": "test_ext",
+    "source_type": "annual_report"
+  },
+  {
+    "id": "q110",
+    "category": "factual",
+    "question": "By what percent did Maruti Suzuki's overall sales volumes grow in FY 2024-25, and by what percent did its exports grow, per its Annual Report 2024-25?",
+    "gold_answer": "Overall sales volumes grew 4.6%, powered by a 17.5% increase in exports (domestic sales grew 0.1%)",
+    "is_numerical": false,
+    "expected_value": null,
+    "tolerance_pct": null,
+    "is_executable": false,
+    "relevant_sources": [
+      "1_NIFTY50_Annual_Reports/MARUTI/MARUTI_AR_2025.pdf"
+    ],
+    "is_adversarial": false,
+    "requires_retrieval": true,
+    "answerable": true,
+    "evidence": [
+      [
+        "overall sales volumes grew by 4.6%"
+      ],
+      [
+        "17.5% increase in exports"
+      ]
+    ],
+    "answer_keys": [
+      [
+        "4.6"
+      ],
+      [
+        "17.5"
+      ]
+    ],
+    "split": "test_ext",
+    "source_type": "annual_report"
+  },
+  {
+    "id": "q111",
+    "category": "factual",
+    "question": "In its Annual Report 2024-25, what mobile revenue market share (RMS) does Bharti Airtel report, and by how many basis points did it improve year-on-year?",
+    "gold_answer": "39.5% revenue market share, a 178 bps improvement year-on-year",
+    "is_numerical": false,
+    "expected_value": null,
+    "tolerance_pct": null,
+    "is_executable": false,
+    "relevant_sources": [
+      "1_NIFTY50_Annual_Reports/BHARTIARTL/BHARTIARTL_AR_2025.pdf"
+    ],
+    "is_adversarial": false,
+    "requires_retrieval": true,
+    "answerable": true,
+    "evidence": [
+      [
+        "39.5% rms"
+      ],
+      [
+        "178 bps improvement"
+      ]
+    ],
+    "answer_keys": [
+      [
+        "39.5"
+      ],
+      [
+        "178"
+      ]
+    ],
+    "split": "test_ext",
+    "source_type": "annual_report"
+  },
+  {
+    "id": "q112",
+    "category": "numerical",
+    "question": "What consolidated EBITDA and profit after tax (PAT) did Reliance Industries report for FY 2024-25 in its Annual Report 2024-25, in Rs. crore?",
+    "gold_answer": "EBITDA Rs. 1,83,422 crore (up 2.9%); PAT Rs. 81,309 crore",
+    "is_numerical": false,
+    "expected_value": null,
+    "tolerance_pct": null,
+    "is_executable": false,
+    "relevant_sources": [
+      "1_NIFTY50_Annual_Reports/RELIANCE/RELIANCE_AR_2025.pdf"
+    ],
+    "is_adversarial": false,
+    "requires_retrieval": true,
+    "answerable": true,
+    "evidence": [
+      [
+        "183422"
+      ],
+      [
+        "81309"
+      ]
+    ],
+    "answer_keys": [
+      [
+        "183422"
+      ],
+      [
+        "81309"
+      ]
+    ],
+    "split": "test_ext",
+    "source_type": "annual_report"
+  },
+  {
+    "id": "q113",
+    "category": "factual",
+    "question": "How many retail stores and how much retail area does Reliance Industries report in its Annual Report 2024-25?",
+    "gold_answer": "19,340 retail stores and 77.4 million sq. ft. of retail area",
+    "is_numerical": false,
+    "expected_value": null,
+    "tolerance_pct": null,
+    "is_executable": false,
+    "relevant_sources": [
+      "1_NIFTY50_Annual_Reports/RELIANCE/RELIANCE_AR_2025.pdf"
+    ],
+    "is_adversarial": false,
+    "requires_retrieval": true,
+    "answerable": true,
+    "evidence": [
+      [
+        "19340 retail stores",
+        "19340 | retail stores"
+      ],
+      [
+        "77.4 million sq. ft."
+      ]
+    ],
+    "answer_keys": [
+      [
+        "19340"
+      ],
+      [
+        "77.4"
+      ]
+    ],
+    "split": "test_ext",
+    "source_type": "annual_report"
+  },
+  {
+    "id": "q114",
+    "category": "factual",
+    "question": "According to TCS's Annual Report 2024-25, what was the IT services attrition rate (LTM) for FY 2025 and the Total Contract Value (TCV) of deals won?",
+    "gold_answer": "13.3% LTM attrition in IT services; TCV of US$ 39.4 billion",
+    "is_numerical": false,
+    "expected_value": null,
+    "tolerance_pct": null,
+    "is_executable": false,
+    "relevant_sources": [
+      "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2025.pdf"
+    ],
+    "is_adversarial": false,
+    "requires_retrieval": true,
+    "answerable": true,
+    "evidence": [
+      [
+        "it services at 13.3%"
+      ],
+      [
+        "us$ 39.4 billion"
+      ]
+    ],
+    "answer_keys": [
+      [
+        "13.3"
+      ],
+      [
+        "39.4"
+      ]
+    ],
+    "split": "test_ext",
+    "source_type": "annual_report"
+  },
+  {
+    "id": "q115",
+    "category": "numerical",
+    "question": "What shareholder payout (in Rs. crore) and payout ratio did TCS report for FY 2024-25 in its Annual Report 2024-25?",
+    "gold_answer": "Shareholder payout Rs. 45,588 crore, a payout ratio of 94%",
+    "is_numerical": false,
+    "expected_value": null,
+    "tolerance_pct": null,
+    "is_executable": false,
+    "relevant_sources": [
+      "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2025.pdf"
+    ],
+    "is_adversarial": false,
+    "requires_retrieval": true,
+    "answerable": true,
+    "evidence": [
+      [
+        "45588 crore"
+      ],
+      [
+        "payout ratio of 94%"
+      ]
+    ],
+    "answer_keys": [
+      [
+        "45588"
+      ],
+      [
+        "94%"
+      ]
+    ],
+    "split": "test_ext",
+    "source_type": "annual_report"
+  },
+  {
+    "id": "q116",
+    "category": "factual",
+    "question": "How large was Infosys's large deal total contract value (TCV, in US$ billion) in fiscal 2025, and how many US$50 million+ clients did it have, per its Annual Report 2024-25?",
+    "gold_answer": "Large deal TCV of US$ 11.6 billion; 85 clients of US$50 million+",
+    "is_numerical": false,
+    "expected_value": null,
+    "tolerance_pct": null,
+    "is_executable": false,
+    "relevant_sources": [
+      "1_NIFTY50_Annual_Reports/INFY/INFY_AR_2025.pdf"
+    ],
+    "is_adversarial": false,
+    "requires_retrieval": true,
+    "answerable": true,
+    "evidence": [
+      [
+        "(total contract value in us$ billion) 11.6",
+        "(total contract value in us$ billion) | 11.6"
+      ],
+      [
+        "number of us$50 million + clients 85",
+        "number of us$50 million + clients | 85"
+      ]
+    ],
+    "answer_keys": [
+      [
+        "11.6"
+      ],
+      [
+        "85"
+      ]
+    ],
+    "split": "test_ext",
+    "source_type": "annual_report"
+  },
+  {
+    "id": "q117",
+    "category": "factual",
+    "question": "What was Larsen & Toubro's order book at the end of FY 2024-25 and by what percent did it grow year-on-year, per its Annual Report 2024-25?",
+    "gold_answer": "Rs. 5.79 lakh crore, a growth of 22% year-on-year",
+    "is_numerical": false,
+    "expected_value": null,
+    "tolerance_pct": null,
+    "is_executable": false,
+    "relevant_sources": [
+      "1_NIFTY50_Annual_Reports/LT/LT_AR_2025.pdf"
+    ],
+    "is_adversarial": false,
+    "requires_retrieval": true,
+    "answerable": true,
+    "evidence": [
+      [
+        "5.79 lakh crore"
+      ],
+      [
+        "growth of 22% year-on"
+      ]
+    ],
+    "answer_keys": [
+      [
+        "5.79"
+      ],
+      [
+        "22%"
+      ]
+    ],
+    "split": "test_ext",
+    "source_type": "annual_report"
+  },
+  {
+    "id": "q118",
+    "category": "factual",
+    "question": "According to Tech Mahindra's Annual Report 2024-25, what was the IT employee attrition rate and how many active clients did it have?",
+    "gold_answer": "IT employee attrition 11.8%; 1,162 active clients",
+    "is_numerical": false,
+    "expected_value": null,
+    "tolerance_pct": null,
+    "is_executable": false,
+    "relevant_sources": [
+      "1_NIFTY50_Annual_Reports/TECHM/TECHM_AR_2025.pdf"
+    ],
+    "is_adversarial": false,
+    "requires_retrieval": true,
+    "answerable": true,
+    "evidence": [
+      [
+        "it employee attrition : 11.8%"
+      ],
+      [
+        "active clients: 1162"
+      ]
+    ],
+    "answer_keys": [
+      [
+        "11.8"
+      ],
+      [
+        "1162"
+      ]
+    ],
+    "split": "test_ext",
+    "source_type": "annual_report"
+  },
+  {
+    "id": "q119",
+    "category": "numerical",
+    "question": "What total dividend per share (final plus interim) did NTPC declare for FY 2024-25, per its Annual Report 2024-25?",
+    "gold_answer": "Rs. 8.35 per share (final dividend Rs. 3.35 plus interim dividends Rs. 5)",
+    "is_numerical": true,
+    "expected_value": 8.35,
+    "tolerance_pct": 0.1,
+    "is_executable": false,
+    "relevant_sources": [
+      "1_NIFTY50_Annual_Reports/NTPC/NTPC_AR_2025.pdf"
+    ],
+    "is_adversarial": false,
+    "requires_retrieval": true,
+    "answerable": true,
+    "evidence": [
+      [
+        "8.35 per share"
+      ]
+    ],
+    "answer_keys": [
+      [
+        "8.35"
+      ]
+    ],
+    "split": "test_ext",
+    "source_type": "annual_report"
+  },
+  {
+    "id": "q120",
+    "category": "factual",
+    "question": "What revenue (in Rs. crore) and growth did HCLSoftware report in HCLTech's Annual Report 2024-25?",
+    "gold_answer": "Rs. 12,049 crore, a growth of 5.2%",
+    "is_numerical": false,
+    "expected_value": null,
+    "tolerance_pct": null,
+    "is_executable": false,
+    "relevant_sources": [
+      "1_NIFTY50_Annual_Reports/HCLTECH/HCLTECH_AR_2025.pdf"
+    ],
+    "is_adversarial": false,
+    "requires_retrieval": true,
+    "answerable": true,
+    "evidence": [
+      [
+        "12049 crores, a growth of 5.2%"
+      ]
+    ],
+    "answer_keys": [
+      [
+        "12049"
+      ],
+      [
+        "5.2"
+      ]
+    ],
+    "split": "test_ext",
+    "source_type": "annual_report"
+  },
+  {
+    "id": "q121",
+    "category": "numerical",
+    "question": "What Segment Revenue did ITC's FMCG businesses record in FY 2024-25, in Rs. crore, per its Annual Report 2024-25?",
+    "gold_answer": "Rs. 21,981.57 crore (previous year Rs. 20,966.83 crore)",
+    "is_numerical": true,
+    "expected_value": 21981.57,
+    "tolerance_pct": 0.1,
+    "is_executable": false,
+    "relevant_sources": [
+      "1_NIFTY50_Annual_Reports/ITC/ITC_AR_2025.pdf"
+    ],
+    "is_adversarial": false,
+    "requires_retrieval": true,
+    "answerable": true,
+    "evidence": [
+      [
+        "21981.57 crores"
+      ]
+    ],
+    "answer_keys": [
+      [
+        "21981.57",
+        "21,981.57"
+      ]
+    ],
+    "split": "test_ext",
+    "source_type": "annual_report"
+  },
+  {
+    "id": "q122",
+    "category": "brsr",
+    "question": "According to TCS's BRSR for FY 2024-25, what was the total number of employees (permanent plus other than permanent) and what percentage of them were female?",
+    "gold_answer": "6,36,833 total employees, of which 35.3% were female",
+    "is_numerical": false,
+    "expected_value": null,
+    "tolerance_pct": null,
+    "is_executable": false,
+    "relevant_sources": [
+      "2_NIFTY50_BRSR_Reports/TCS/TCS_BRSR_2024_25.pdf"
+    ],
+    "is_adversarial": false,
+    "requires_retrieval": true,
+    "answerable": true,
+    "evidence": [
+      [
+        "636833"
+      ],
+      [
+        "225105"
+      ]
+    ],
+    "answer_keys": [
+      [
+        "636833"
+      ],
+      [
+        "35.3"
+      ]
+    ],
+    "split": "test_ext",
+    "source_type": "brsr"
+  },
+  {
+    "id": "q123",
+    "category": "brsr",
+    "question": "According to HDFC Bank's Annual Report / BRSR for FY 2024-25, how many total employees did the bank have and what share of its workforce were women?",
+    "gold_answer": "2,14,521 total employees; women were 26.1% of the workforce",
+    "is_numerical": false,
+    "expected_value": null,
+    "tolerance_pct": null,
+    "is_executable": false,
+    "relevant_sources": [
+      "2_NIFTY50_BRSR_Reports/HDFCBANK/HDFCBANK_BRSR_2024_25.pdf"
+    ],
+    "is_adversarial": false,
+    "requires_retrieval": true,
+    "answerable": true,
+    "evidence": [
+      [
+        "214521 total employees 26.1% women in workforce",
+        "214521 | total employees | 26.1% | women in workforce",
+        "214521"
+      ]
+    ],
+    "answer_keys": [
+      [
+        "214521"
+      ],
+      [
+        "26.1"
+      ]
+    ],
+    "split": "test_ext",
+    "source_type": "brsr"
+  },
+  {
+    "id": "q124",
+    "category": "brsr",
+    "question": "According to Reliance Industries' BRSR for FY 2024-25, what was the total volume of water consumed, in kilolitres?",
+    "gold_answer": "20,84,65,383 kilolitres",
+    "is_numerical": true,
+    "expected_value": 208465383,
+    "tolerance_pct": 0.1,
+    "is_executable": false,
+    "relevant_sources": [
+      "2_NIFTY50_BRSR_Reports/RELIANCE/RELIANCE_BRSR_2024_25.pdf"
+    ],
+    "is_adversarial": false,
+    "requires_retrieval": true,
+    "answerable": true,
+    "evidence": [
+      [
+        "208465383"
+      ]
+    ],
+    "answer_keys": [
+      [
+        "208465383"
+      ]
+    ],
+    "split": "test_ext",
+    "source_type": "brsr"
+  },
+  {
+    "id": "q125",
+    "category": "regulatory",
+    "question": "In its Annual Report 2024-25, what real GDP growth and CPI inflation did the Reserve Bank of India project for 2025-26?",
+    "gold_answer": "Real GDP growth projected at 6.5 per cent and CPI inflation at 4.0 per cent for 2025-26",
+    "is_numerical": false,
+    "expected_value": null,
+    "tolerance_pct": null,
+    "is_executable": false,
+    "relevant_sources": [
+      "3_Regulators/RBI/ANNUAL REPORTS/RBI_AR_2024_25.pdf"
+    ],
+    "is_adversarial": false,
+    "requires_retrieval": true,
+    "answerable": true,
+    "evidence": [
+      [
+        "real gdp growth for 2025-26 is projected at 6.5 per cent"
+      ],
+      [
+        "cpi inflation for 2025-26 is projected at 4.0 per cent"
+      ]
+    ],
+    "answer_keys": [
+      [
+        "6.5"
+      ],
+      [
+        "4.0"
+      ]
+    ],
+    "split": "test_ext",
+    "source_type": "regulator"
+  },
+  {
+    "id": "q126",
+    "category": "regulatory",
+    "question": "What was the size of the Reserve Bank of India's balance sheet as on March 31, 2025, and by what percent did it increase, per its Annual Report 2024-25?",
+    "gold_answer": "Rs. 76,25,421.93 crore, an increase of 8.20 per cent",
+    "is_numerical": false,
+    "expected_value": null,
+    "tolerance_pct": null,
+    "is_executable": false,
+    "relevant_sources": [
+      "3_Regulators/RBI/ANNUAL REPORTS/RBI_AR_2024_25.pdf"
+    ],
+    "is_adversarial": false,
+    "requires_retrieval": true,
+    "answerable": true,
+    "evidence": [
+      [
+        "7625421.93 crore"
+      ],
+      [
+        "8.20 per cent"
+      ]
+    ],
+    "answer_keys": [
+      [
+        "7625421.93"
+      ],
+      [
+        "8.20"
+      ]
+    ],
+    "split": "test_ext",
+    "source_type": "regulator"
+  },
+  {
+    "id": "q127",
+    "category": "regulatory",
+    "question": "According to RBI's Financial Stability Report (June 2025), what were the GNPA and NNPA ratios of scheduled commercial banks?",
+    "gold_answer": "GNPA ratio 2.3 per cent and NNPA ratio 0.5 per cent (multi-decadal lows)",
+    "is_numerical": false,
+    "expected_value": null,
+    "tolerance_pct": null,
+    "is_executable": false,
+    "relevant_sources": [
+      "3_Regulators/RBI/FINANCIAL STABILITY REPORTS/RBI_FSR_June_2025.pdf"
+    ],
+    "is_adversarial": false,
+    "requires_retrieval": true,
+    "answerable": true,
+    "evidence": [
+      [
+        "2.3 per cent and 0.5 per cent, respectively"
+      ]
+    ],
+    "answer_keys": [
+      [
+        "2.3"
+      ],
+      [
+        "0.5"
+      ]
+    ],
+    "split": "test_ext",
+    "source_type": "regulator"
+  },
+  {
+    "id": "q128",
+    "category": "regulatory",
+    "question": "According to RBI's Financial Stability Report (December 2023), what were the GNPA and NNPA ratios of scheduled commercial banks in September 2023?",
+    "gold_answer": "GNPA ratio 3.2 per cent and NNPA ratio 0.8 per cent",
+    "is_numerical": false,
+    "expected_value": null,
+    "tolerance_pct": null,
+    "is_executable": false,
+    "relevant_sources": [
+      "3_Regulators/RBI/FINANCIAL STABILITY REPORTS/RBI_FSR_Dec_2023.pdf"
+    ],
+    "is_adversarial": false,
+    "requires_retrieval": true,
+    "answerable": true,
+    "evidence": [
+      [
+        "3.2 per cent and 0.8 per cent, respectively"
+      ]
+    ],
+    "answer_keys": [
+      [
+        "3.2"
+      ],
+      [
+        "0.8"
+      ]
+    ],
+    "split": "test_ext",
+    "source_type": "regulator"
+  },
+  {
+    "id": "q129",
+    "category": "regulatory",
+    "question": "According to SEBI's Annual Report 2024-25, to what level did all-India market capitalisation expand at the end of March 2025, and by what percent?",
+    "gold_answer": "Rs. 414 trillion, an expansion of 6.9 per cent (ranking fifth in the world)",
+    "is_numerical": false,
+    "expected_value": null,
+    "tolerance_pct": null,
+    "is_executable": false,
+    "relevant_sources": [
+      "3_Regulators/SEBI/SEBI_AR_2024_25.pdf"
+    ],
+    "is_adversarial": false,
+    "requires_retrieval": true,
+    "answerable": true,
+    "evidence": [
+      [
+        "414 trillion"
+      ],
+      [
+        "expanded by 6.9 per cent"
+      ]
+    ],
+    "answer_keys": [
+      [
+        "414"
+      ],
+      [
+        "6.9"
+      ]
+    ],
+    "split": "test_ext",
+    "source_type": "regulator"
+  },
+  {
+    "id": "q130",
+    "category": "regulatory",
+    "question": "According to SEBI's Annual Report 2024-25, how many unique mutual fund investors were there in March 2020 and by March 2025?",
+    "gold_answer": "Rose from 2.2 crore to over 5.4 crore",
+    "is_numerical": false,
+    "expected_value": null,
+    "tolerance_pct": null,
+    "is_executable": false,
+    "relevant_sources": [
+      "3_Regulators/SEBI/SEBI_AR_2024_25.pdf"
+    ],
+    "is_adversarial": false,
+    "requires_retrieval": true,
+    "answerable": true,
+    "evidence": [
+      [
+        "from 2.2 crore to over 5.4 crore"
+      ]
+    ],
+    "answer_keys": [
+      [
+        "2.2"
+      ],
+      [
+        "5.4"
+      ]
+    ],
+    "split": "test_ext",
+    "source_type": "regulator"
+  },
+  {
+    "id": "q131",
+    "category": "regulatory",
+    "question": "By what percent did the market capitalisation of BSE and NSE each surge in 2023-24, according to SEBI's Annual Report 2023-24?",
+    "gold_answer": "49.9 per cent",
+    "is_numerical": false,
+    "expected_value": null,
+    "tolerance_pct": null,
+    "is_executable": false,
+    "relevant_sources": [
+      "3_Regulators/SEBI/SEBI_AR_2023_24.pdf"
+    ],
+    "is_adversarial": false,
+    "requires_retrieval": true,
+    "answerable": true,
+    "evidence": [
+      [
+        "surged by 49.9 per cent"
+      ]
+    ],
+    "answer_keys": [
+      [
+        "49.9"
+      ]
+    ],
+    "split": "test_ext",
+    "source_type": "regulator"
+  },
+  {
+    "id": "q132",
+    "category": "regulatory",
+    "question": "According to the Competition Commission of India's Annual Report 2023-24, what amount of penalty (Rs. crore) did the Commission levy in 2023-24, and how many proposed combinations were approved or disposed of that year?",
+    "gold_answer": "Penalty levied Rs. 2.55 crore in 2023-24; 101 proposed combinations approved/disposed of",
+    "is_numerical": false,
+    "expected_value": null,
+    "tolerance_pct": null,
+    "is_executable": false,
+    "relevant_sources": [
+      "3_Regulators/CCI/CCI_AR_2023_24.pdf"
+    ],
+    "is_adversarial": false,
+    "requires_retrieval": true,
+    "answerable": true,
+    "evidence": [
+      [
+        "1335.77 2672.48 2.55",
+        "1335.77|2672.48|2.55"
+      ],
+      [
+        "93 99 101",
+        "93|99|101"
+      ]
+    ],
+    "answer_keys": [
+      [
+        "2.55"
+      ],
+      [
+        "101"
+      ]
+    ],
+    "split": "test_ext",
+    "source_type": "regulator"
+  },
+  {
+    "id": "q133",
+    "category": "corporate_review",
+    "question": "According to the AmbitionBox company-reviews dataset (output.csv), what are Hindustan Unilever's employee rating and number of reviews?",
+    "gold_answer": "Rating 4.3 with about 4.4k reviews",
+    "is_numerical": false,
+    "expected_value": null,
+    "tolerance_pct": null,
+    "is_executable": false,
+    "relevant_sources": [
+      "4_Corporate_Reviews/2_AmbitionBox/output.csv"
+    ],
+    "is_adversarial": false,
+    "requires_retrieval": true,
+    "answerable": true,
+    "evidence": [
+      [
+        "hindustan unilever | 4.3 | 4.4k"
+      ]
+    ],
+    "answer_keys": [
+      [
+        "4.3"
+      ],
+      [
+        "4.4k"
+      ]
+    ],
+    "split": "test_ext",
+    "source_type": "review_dataset"
+  },
+  {
+    "id": "q134",
+    "category": "corporate_review",
+    "question": "According to the AmbitionBox company-reviews dataset (output.csv), what are Titan Company's employee rating and number of reviews?",
+    "gold_answer": "Rating 4.4 with about 2k reviews",
+    "is_numerical": false,
+    "expected_value": null,
+    "tolerance_pct": null,
+    "is_executable": false,
+    "relevant_sources": [
+      "4_Corporate_Reviews/2_AmbitionBox/output.csv"
+    ],
+    "is_adversarial": false,
+    "requires_retrieval": true,
+    "answerable": true,
+    "evidence": [
+      [
+        "titan company | 4.4 | 2k"
+      ]
+    ],
+    "answer_keys": [
+      [
+        "4.4"
+      ],
+      [
+        "2k"
+      ]
+    ],
+    "split": "test_ext",
+    "source_type": "review_dataset"
+  },
+  {
+    "id": "q135",
+    "category": "corporate_review",
+    "question": "According to the AmbitionBox company-reviews dataset (output.csv), what industry category is listed for Asian Paints, and what are its rating and number of reviews?",
+    "gold_answer": "Chemicals; rating 4.1 with about 5.4k reviews",
+    "is_numerical": false,
+    "expected_value": null,
+    "tolerance_pct": null,
+    "is_executable": false,
+    "relevant_sources": [
+      "4_Corporate_Reviews/2_AmbitionBox/output.csv"
+    ],
+    "is_adversarial": false,
+    "requires_retrieval": true,
+    "answerable": true,
+    "evidence": [
+      [
+        "asian paints | 4.1 | 5.4k | chemicals"
+      ]
+    ],
+    "answer_keys": [
+      [
+        "chemicals"
+      ],
+      [
+        "4.1"
+      ],
+      [
+        "5.4k"
+      ]
+    ],
+    "split": "test_ext",
+    "source_type": "review_dataset"
+  },
+  {
+    "id": "q136",
+    "category": "multi_hop",
+    "question": "According to the AmbitionBox company-reviews dataset (output.csv), which is rated higher: Tata Motors or Mahindra & Mahindra?",
+    "gold_answer": "Tata Motors (4.2) is rated higher than Mahindra & Mahindra (4.1)",
+    "is_numerical": false,
+    "expected_value": null,
+    "tolerance_pct": null,
+    "is_executable": false,
+    "relevant_sources": [
+      "4_Corporate_Reviews/2_AmbitionBox/output.csv"
+    ],
+    "is_adversarial": false,
+    "requires_retrieval": true,
+    "answerable": true,
+    "evidence": [
+      [
+        "tata motors | 4.2 | 9.9k"
+      ],
+      [
+        "mahindra & mahindra | 4.1 | 7.7k"
+      ]
+    ],
+    "answer_keys": [
+      [
+        "tata motors"
+      ],
+      [
+        "4.2"
+      ],
+      [
+        "4.1"
+      ]
+    ],
+    "split": "test_ext",
+    "source_type": "review_dataset"
+  },
+  {
+    "id": "q137",
+    "category": "corporate_review",
+    "question": "According to the AmbitionBox company-reviews dataset (output.csv), what are Kotak Mahindra Bank's number of reviews and industry category?",
+    "gold_answer": "About 12.1k reviews; Banking",
+    "is_numerical": false,
+    "expected_value": null,
+    "tolerance_pct": null,
+    "is_executable": false,
+    "relevant_sources": [
+      "4_Corporate_Reviews/2_AmbitionBox/output.csv"
+    ],
+    "is_adversarial": false,
+    "requires_retrieval": true,
+    "answerable": true,
+    "evidence": [
+      [
+        "kotak mahindra bank | 3.8 | 12.1k | banking"
+      ]
+    ],
+    "answer_keys": [
+      [
+        "12.1k"
+      ],
+      [
+        "banking"
+      ]
+    ],
+    "split": "test_ext",
+    "source_type": "review_dataset"
+  },
+  {
+    "id": "q138",
+    "category": "corporate_review",
+    "question": "According to the AmbitionBox company-reviews dataset (output.csv), what company age is listed for Hero MotoCorp?",
+    "gold_answer": "39 years old",
+    "is_numerical": false,
+    "expected_value": null,
+    "tolerance_pct": null,
+    "is_executable": false,
+    "relevant_sources": [
+      "4_Corporate_Reviews/2_AmbitionBox/output.csv"
+    ],
+    "is_adversarial": false,
+    "requires_retrieval": true,
+    "answerable": true,
+    "evidence": [
+      [
+        "hero motocorp | 4.1 | 3.6k | automobile"
+      ]
+    ],
+    "answer_keys": [
+      [
+        "39 years"
+      ]
+    ],
+    "split": "test_ext",
+    "source_type": "review_dataset"
+  },
+  {
+    "id": "q139",
+    "category": "corporate_review",
+    "question": "According to the AmbitionBox company-reviews dataset (output.csv), what company age and industry category are listed for State Bank of India?",
+    "gold_answer": "217 years old; Banking",
+    "is_numerical": false,
+    "expected_value": null,
+    "tolerance_pct": null,
+    "is_executable": false,
+    "relevant_sources": [
+      "4_Corporate_Reviews/2_AmbitionBox/output.csv"
+    ],
+    "is_adversarial": false,
+    "requires_retrieval": true,
+    "answerable": true,
+    "evidence": [
+      [
+        "state bank of india | 3.8 | 2.8k | banking"
+      ]
+    ],
+    "answer_keys": [
+      [
+        "217 years"
+      ],
+      [
+        "banking"
+      ]
+    ],
+    "split": "test_ext",
+    "source_type": "review_dataset"
+  },
+  {
+    "id": "q140",
+    "category": "corporate_review",
+    "question": "According to the Top Indian Companies dataset (ambitionbox_companies.xlsx), what are Reliance Industries's rating and rating count?",
+    "gold_answer": "Rating 4.0 with a rating count of 21k",
+    "is_numerical": false,
+    "expected_value": null,
+    "tolerance_pct": null,
+    "is_executable": false,
+    "relevant_sources": [
+      "4_Corporate_Reviews/1_Top_Indian_Companies_Dataset/ambitionbox_companies.xlsx"
+    ],
+    "is_adversarial": false,
+    "requires_retrieval": true,
+    "answerable": true,
+    "evidence": [
+      [
+        "reliance industries | 4 | 21k",
+        "reliance industries | 4.0 | 21k"
+      ]
+    ],
+    "answer_keys": [
+      [
+        "21k"
+      ]
+    ],
+    "split": "test_ext",
+    "source_type": "review_dataset"
+  },
+  {
+    "id": "q141",
+    "category": "corporate_review",
+    "question": "According to the Top Indian Companies dataset (ambitionbox_companies.xlsx), what are Cipla's rating and rating count?",
+    "gold_answer": "Rating 4.1 with a rating count of 8.9k",
+    "is_numerical": false,
+    "expected_value": null,
+    "tolerance_pct": null,
+    "is_executable": false,
+    "relevant_sources": [
+      "4_Corporate_Reviews/1_Top_Indian_Companies_Dataset/ambitionbox_companies.xlsx"
+    ],
+    "is_adversarial": false,
+    "requires_retrieval": true,
+    "answerable": true,
+    "evidence": [
+      [
+        "cipla | 4.1 | 8.9k"
+      ]
+    ],
+    "answer_keys": [
+      [
+        "4.1"
+      ],
+      [
+        "8.9k"
+      ]
+    ],
+    "split": "test_ext",
+    "source_type": "review_dataset"
+  },
+  {
+    "id": "q142",
+    "category": "corporate_review",
+    "question": "According to the Top Indian Companies dataset (ambitionbox_companies.xlsx), what are Tata Steel's rating and rating count?",
+    "gold_answer": "Rating 4.0 with a rating count of 10.3k",
+    "is_numerical": false,
+    "expected_value": null,
+    "tolerance_pct": null,
+    "is_executable": false,
+    "relevant_sources": [
+      "4_Corporate_Reviews/1_Top_Indian_Companies_Dataset/ambitionbox_companies.xlsx"
+    ],
+    "is_adversarial": false,
+    "requires_retrieval": true,
+    "answerable": true,
+    "evidence": [
+      [
+        "tata steel | 4 | 10.3k",
+        "tata steel | 4.0 | 10.3k"
+      ]
+    ],
+    "answer_keys": [
+      [
+        "10.3k"
+      ]
+    ],
+    "split": "test_ext",
+    "source_type": "review_dataset"
+  },
+  {
+    "id": "q143",
+    "category": "multi_hop",
+    "question": "In the Top Indian Companies dataset (ambitionbox_companies.xlsx), which is rated highest among Tata Motors, Mahindra & Mahindra and Hero MotoCorp?",
+    "gold_answer": "Tata Motors (4.1), ahead of Mahindra & Mahindra (4.0) and Hero MotoCorp (4.0)",
+    "is_numerical": false,
+    "expected_value": null,
+    "tolerance_pct": null,
+    "is_executable": false,
+    "relevant_sources": [
+      "4_Corporate_Reviews/1_Top_Indian_Companies_Dataset/ambitionbox_companies.xlsx"
+    ],
+    "is_adversarial": false,
+    "requires_retrieval": true,
+    "answerable": true,
+    "evidence": [
+      [
+        "tata motors | 4.1 | 14.6k"
+      ],
+      [
+        "mahindra & mahindra | 4 | 12.7k",
+        "mahindra & mahindra | 4.0 | 12.7k"
+      ],
+      [
+        "hero motocorp | 4 | 5.7k",
+        "hero motocorp | 4.0 | 5.7k"
+      ]
+    ],
+    "answer_keys": [
+      [
+        "tata motors"
+      ],
+      [
+        "4.1"
+      ]
+    ],
+    "split": "test_ext",
+    "source_type": "review_dataset"
+  },
+  {
+    "id": "q144",
+    "category": "corporate_review",
+    "question": "In the Top Indian Companies dataset (ambitionbox_companies.xlsx), how many ratings does Kotak Mahindra Bank have, and what is its rating?",
+    "gold_answer": "23.4k ratings; rating 3.6",
+    "is_numerical": false,
+    "expected_value": null,
+    "tolerance_pct": null,
+    "is_executable": false,
+    "relevant_sources": [
+      "4_Corporate_Reviews/1_Top_Indian_Companies_Dataset/ambitionbox_companies.xlsx"
+    ],
+    "is_adversarial": false,
+    "requires_retrieval": true,
+    "answerable": true,
+    "evidence": [
+      [
+        "kotak mahindra bank | 3.6 | 23.4k"
+      ]
+    ],
+    "answer_keys": [
+      [
+        "23.4k"
+      ],
+      [
+        "3.6"
+      ]
+    ],
+    "split": "test_ext",
+    "source_type": "review_dataset"
+  },
+  {
+    "id": "q145",
+    "category": "corporate_review",
+    "question": "Per the Indian startup layoffs dataset, how many employees did Intel lay off and when, and what reason was given?",
+    "gold_answer": "15,000 employees in Aug 2024; reason: reduce costs by $10B by 2025",
+    "is_numerical": false,
+    "expected_value": null,
+    "tolerance_pct": null,
+    "is_executable": false,
+    "relevant_sources": [
+      "4_Corporate_Reviews/3_Indian_Startup_Layoff/Layoffs_Dataset.csv"
+    ],
+    "is_adversarial": false,
+    "requires_retrieval": true,
+    "answerable": true,
+    "evidence": [
+      [
+        "intel | semiconductor | 15000 | aug 2024 | reduce costs by $10b by 2025"
+      ]
+    ],
+    "answer_keys": [
+      [
+        "15000"
+      ],
+      [
+        "aug 2024"
+      ]
+    ],
+    "split": "test_ext",
+    "source_type": "review_dataset"
+  },
+  {
+    "id": "q146",
+    "category": "corporate_review",
+    "question": "Per the Indian startup layoffs dataset, how many employees did Cisco lay off and when, and what reason was given?",
+    "gold_answer": "5,600 employees in Aug 2024; reorganization and cost reduction",
+    "is_numerical": false,
+    "expected_value": null,
+    "tolerance_pct": null,
+    "is_executable": false,
+    "relevant_sources": [
+      "4_Corporate_Reviews/3_Indian_Startup_Layoff/Layoffs_Dataset.csv"
+    ],
+    "is_adversarial": false,
+    "requires_retrieval": true,
+    "answerable": true,
+    "evidence": [
+      [
+        "cisco | networking | 5600 | aug 2024 | reorganization and cost reduction"
+      ]
+    ],
+    "answer_keys": [
+      [
+        "5600"
+      ],
+      [
+        "aug 2024"
+      ]
+    ],
+    "split": "test_ext",
+    "source_type": "review_dataset"
+  },
+  {
+    "id": "q147",
+    "category": "corporate_review",
+    "question": "Per the Indian startup layoffs dataset, how many employees did Meta lay off and when, and what reason was given?",
+    "gold_answer": "3,600 employees in Jan 2025; remove low performers",
+    "is_numerical": false,
+    "expected_value": null,
+    "tolerance_pct": null,
+    "is_executable": false,
+    "relevant_sources": [
+      "4_Corporate_Reviews/3_Indian_Startup_Layoff/Layoffs_Dataset.csv"
+    ],
+    "is_adversarial": false,
+    "requires_retrieval": true,
+    "answerable": true,
+    "evidence": [
+      [
+        "meta | social media | 3600 | jan 2025 | remove low performers"
+      ]
+    ],
+    "answer_keys": [
+      [
+        "3600"
+      ],
+      [
+        "jan 2025"
+      ]
+    ],
+    "split": "test_ext",
+    "source_type": "review_dataset"
+  },
+  {
+    "id": "q148",
+    "category": "corporate_review",
+    "question": "Per the Indian startup layoffs dataset, how many employees did Tesla lay off and what was the stated reason?",
+    "gold_answer": "14,000 employees; post-pandemic cost-cutting",
+    "is_numerical": false,
+    "expected_value": null,
+    "tolerance_pct": null,
+    "is_executable": false,
+    "relevant_sources": [
+      "4_Corporate_Reviews/3_Indian_Startup_Layoff/Layoffs_Dataset.csv"
+    ],
+    "is_adversarial": false,
+    "requires_retrieval": true,
+    "answerable": true,
+    "evidence": [
+      [
+        "tesla | automotive | 14000 | 2024 | post-pandemic cost-cutting"
+      ]
+    ],
+    "answer_keys": [
+      [
+        "14000"
+      ],
+      [
+        "post-pandemic"
+      ]
+    ],
+    "split": "test_ext",
+    "source_type": "review_dataset"
+  },
+  {
+    "id": "q149",
+    "category": "corporate_review",
+    "question": "Per the Indian startup layoffs dataset, how many employees did Microsoft lay off in its gaming business and when?",
+    "gold_answer": "1,900 employees in Jan 2024 (post-acquisition restructuring)",
+    "is_numerical": false,
+    "expected_value": null,
+    "tolerance_pct": null,
+    "is_executable": false,
+    "relevant_sources": [
+      "4_Corporate_Reviews/3_Indian_Startup_Layoff/Layoffs_Dataset.csv"
+    ],
+    "is_adversarial": false,
+    "requires_retrieval": true,
+    "answerable": true,
+    "evidence": [
+      [
+        "microsoft | gaming | 1900 | jan 2024 | post-acquisition restructuring"
+      ]
+    ],
+    "answer_keys": [
+      [
+        "1900"
+      ],
+      [
+        "jan 2024"
+      ]
+    ],
+    "split": "test_ext",
+    "source_type": "review_dataset"
+  },
+  {
+    "id": "q150",
+    "category": "corporate_review",
+    "question": "Per the Indian startup layoffs dataset, how many employees did Block lay off and when?",
+    "gold_answer": "931 employees in Mar 2025",
+    "is_numerical": false,
+    "expected_value": null,
+    "tolerance_pct": null,
+    "is_executable": false,
+    "relevant_sources": [
+      "4_Corporate_Reviews/3_Indian_Startup_Layoff/Layoffs_Dataset.csv"
+    ],
+    "is_adversarial": false,
+    "requires_retrieval": true,
+    "answerable": true,
+    "evidence": [
+      [
+        "block | financial services | 931 | mar 2025 | reorganization"
+      ]
+    ],
+    "answer_keys": [
+      [
+        "931"
+      ],
+      [
+        "mar 2025"
+      ]
+    ],
+    "split": "test_ext",
+    "source_type": "review_dataset"
+  },
+  {
+    "id": "q151",
+    "category": "multi_hop",
+    "question": "Compare the total deposits of Axis Bank and ICICI Bank (standalone) at March 31, 2025 per their Annual Reports 2024-25 -- which is larger and what are the figures in Rs. billion?",
+    "gold_answer": "ICICI Bank's total deposits (Rs. 16,103.48 billion) are larger than Axis Bank's (Rs. 11,729.52 billion)",
+    "is_numerical": false,
+    "expected_value": null,
+    "tolerance_pct": null,
+    "is_executable": false,
+    "relevant_sources": [
+      "1_NIFTY50_Annual_Reports/AXISBANK/AXISBANK_AR_2025.pdf",
+      "1_NIFTY50_Annual_Reports/ICICIBANK/ICICIBANK_AR_2025.pdf"
+    ],
+    "is_adversarial": false,
+    "requires_retrieval": true,
+    "answerable": true,
+    "evidence": [
+      [
+        "11729.52 billion"
+      ],
+      [
+        "16103.48"
+      ]
+    ],
+    "answer_keys": [
+      [
+        "11729.52"
+      ],
+      [
+        "16103.48"
+      ],
+      [
+        "icici"
+      ]
+    ],
+    "split": "test_ext",
+    "source_type": "annual_report"
+  },
+  {
+    "id": "q152",
+    "category": "multi_hop",
+    "question": "Compare Larsen & Toubro's rating in the AmbitionBox company-reviews dataset (output.csv) with its rating in the Top Indian Companies dataset (ambitionbox_companies.xlsx). What does each say?",
+    "gold_answer": "4.0 in output.csv and 3.9 in ambitionbox_companies.xlsx",
+    "is_numerical": false,
+    "expected_value": null,
+    "tolerance_pct": null,
+    "is_executable": false,
+    "relevant_sources": [
+      "4_Corporate_Reviews/2_AmbitionBox/output.csv",
+      "4_Corporate_Reviews/1_Top_Indian_Companies_Dataset/ambitionbox_companies.xlsx"
+    ],
+    "is_adversarial": false,
+    "requires_retrieval": true,
+    "answerable": true,
+    "evidence": [
+      [
+        "larsen & toubro limited | 4 | 16.4k",
+        "larsen & toubro limited | 4.0 | 16.4k"
+      ],
+      [
+        "larsen & toubro limited | 3.9 | 24.9k"
+      ]
+    ],
+    "answer_keys": [
+      [
+        "4.0"
+      ],
+      [
+        "3.9"
+      ]
+    ],
+    "split": "test_ext",
+    "source_type": "review_dataset"
+  },
+  {
+    "id": "q153",
+    "category": "multi_hop",
+    "question": "Compare HCLTech's total headcount at the end of FY 2024-25 (HCLTech Annual Report 2024-25) with the number of permanent employees TCS had on its rolls (TCS Annual Report 2024-25). Which is larger?",
+    "gold_answer": "TCS had 6,07,979 permanent employees versus HCLTech's headcount of 223,420, so TCS is larger",
+    "is_numerical": false,
+    "expected_value": null,
+    "tolerance_pct": null,
+    "is_executable": false,
+    "relevant_sources": [
+      "1_NIFTY50_Annual_Reports/HCLTECH/HCLTECH_AR_2025.pdf",
+      "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2025.pdf"
+    ],
+    "is_adversarial": false,
+    "requires_retrieval": true,
+    "answerable": true,
+    "evidence": [
+      [
+        "223420"
+      ],
+      [
+        "607979"
+      ]
+    ],
+    "answer_keys": [
+      [
+        "223420"
+      ],
+      [
+        "607979"
+      ],
+      [
+        "tcs"
+      ]
+    ],
+    "split": "test_ext",
+    "source_type": "annual_report"
+  },
+  {
+    "id": "q154",
+    "category": "multi_hop",
+    "question": "Per the Indian startup layoffs dataset, compare the number of employees laid off by Tesla and by Meta -- which is larger and by how many?",
+    "gold_answer": "Tesla (14,000) is larger than Meta (3,600), by 10,400 employees",
+    "is_numerical": false,
+    "expected_value": null,
+    "tolerance_pct": null,
+    "is_executable": false,
+    "relevant_sources": [
+      "4_Corporate_Reviews/3_Indian_Startup_Layoff/Layoffs_Dataset.csv"
+    ],
+    "is_adversarial": false,
+    "requires_retrieval": true,
+    "answerable": true,
+    "evidence": [
+      [
+        "tesla | automotive | 14000"
+      ],
+      [
+        "meta | social media | 3600"
+      ]
+    ],
+    "answer_keys": [
+      [
+        "14000"
+      ],
+      [
+        "3600"
+      ],
+      [
+        "10400"
+      ]
+    ],
+    "split": "test_ext",
+    "source_type": "review_dataset"
+  },
+  {
+    "id": "q155",
+    "category": "unanswerable",
+    "question": "What was Infosys's consolidated revenue for FY 2027-28 according to its annual report in this corpus?",
+    "gold_answer": "Insufficient documentation in provided reports -- the corpus holds annual reports only up to FY 2025-26.",
+    "is_numerical": false,
+    "expected_value": null,
+    "tolerance_pct": null,
+    "is_executable": false,
+    "relevant_sources": [],
+    "is_adversarial": false,
+    "requires_retrieval": false,
+    "answerable": false,
+    "evidence": [],
+    "split": "test_ext",
+    "source_type": "none"
+  },
+  {
+    "id": "q156",
+    "category": "unanswerable",
+    "question": "According to the Naukri employee-reviews dataset in this corpus, what is TCS's overall rating?",
+    "gold_answer": "Insufficient documentation in provided reports -- the corpus holds no Naukri dataset (only the AmbitionBox and layoffs datasets).",
+    "is_numerical": false,
+    "expected_value": null,
+    "tolerance_pct": null,
+    "is_executable": false,
+    "relevant_sources": [],
+    "is_adversarial": false,
+    "requires_retrieval": false,
+    "answerable": false,
+    "evidence": [],
+    "split": "test_ext",
+    "source_type": "none"
+  },
+  {
+    "id": "q157",
+    "category": "unanswerable",
+    "question": "What was ixigo's net profit for FY 2024-25 according to its annual report in this corpus?",
+    "gold_answer": "Insufficient documentation in provided reports -- the corpus holds no ixigo report.",
+    "is_numerical": false,
+    "expected_value": null,
+    "tolerance_pct": null,
+    "is_executable": false,
+    "relevant_sources": [],
+    "is_adversarial": false,
+    "requires_retrieval": false,
+    "answerable": false,
+    "evidence": [],
+    "split": "test_ext",
+    "source_type": "none"
+  },
+  {
+    "id": "q158",
+    "category": "unanswerable",
+    "question": "How many demat accounts did SEBI report as of March 31, 2030, according to its annual report in this corpus?",
+    "gold_answer": "Insufficient documentation in provided reports -- no SEBI report for that year exists in the corpus.",
+    "is_numerical": false,
+    "expected_value": null,
+    "tolerance_pct": null,
+    "is_executable": false,
+    "relevant_sources": [],
+    "is_adversarial": false,
+    "requires_retrieval": false,
+    "answerable": false,
+    "evidence": [],
+    "split": "test_ext",
+    "source_type": "none"
+  },
+  {
+    "id": "q159",
+    "category": "direct_no_retrieval",
+    "question": "What does the financial ratio ROCE stand for?",
+    "gold_answer": "Return on Capital Employed",
+    "is_numerical": false,
+    "expected_value": null,
+    "tolerance_pct": null,
+    "is_executable": false,
+    "relevant_sources": [],
+    "is_adversarial": false,
+    "requires_retrieval": false,
+    "answerable": true,
+    "evidence": [],
+    "answer_keys": [
+      [
+        "return on capital employed"
+      ]
+    ],
+    "split": "test_ext",
+    "source_type": "none"
+  },
+  {
+    "id": "q160",
+    "category": "direct_no_retrieval",
+    "question": "If a company's revenue is Rs. 400 crore and its net profit is Rs. 60 crore, what is its net profit margin?",
+    "gold_answer": "15%",
+    "is_numerical": true,
+    "expected_value": 15,
+    "tolerance_pct": 0.5,
+    "is_executable": false,
+    "relevant_sources": [],
+    "is_adversarial": false,
+    "requires_retrieval": false,
+    "answerable": true,
+    "evidence": [],
+    "answer_keys": [
+      [
+        "15%"
+      ]
+    ],
+    "split": "test_ext",
+    "source_type": "none"
+  },
+  {
+    "id": "q161",
+    "category": "direct_no_retrieval",
+    "question": "In banking, what does the abbreviation NPA stand for?",
+    "gold_answer": "Non-Performing Asset (or Assets)",
+    "is_numerical": false,
+    "expected_value": null,
+    "tolerance_pct": null,
+    "is_executable": false,
+    "relevant_sources": [],
+    "is_adversarial": false,
+    "requires_retrieval": false,
+    "answerable": true,
+    "evidence": [],
+    "answer_keys": [
+      [
+        "non-performing asset",
+        "non performing asset",
+        "nonperforming asset"
+      ]
+    ],
+    "split": "test_ext",
+    "source_type": "none"
+  }
+]

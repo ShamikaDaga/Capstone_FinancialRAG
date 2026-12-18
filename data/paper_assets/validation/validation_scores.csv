@@ -1,0 +1,21 @@
+metric,n,agreement_pct,lo,hi,kappa
+judge correct vs human main_correct [all rows],60,73.333,61.667,85.0,0.492
+audit-adjusted correct vs human main_correct [all rows],60,98.333,95.0,100.0,0.963
+key-match vs human main_correct [all rows],60,98.333,95.0,100.0,0.963
+judge correct vs human main_correct [irrelevant variant],48,66.667,52.083,79.167,0.385
+audit-adjusted correct vs human main_correct [irrelevant variant],48,97.917,93.75,100.0,0.952
+key-match vs human main_correct [irrelevant variant],48,97.917,93.75,100.0,0.952
+judge correct vs human main_correct [other rows],12,100.0,100.0,100.0,1.0
+audit-adjusted correct vs human main_correct [other rows],12,100.0,100.0,100.0,1.0
+key-match vs human main_correct [other rows],12,100.0,100.0,100.0,1.0
+"judge correct vs human main_correct [irrelevant, prompt v2.0]",24,45.833,25.0,66.667,0.103
+"audit-adjusted correct vs human main_correct [irrelevant, prompt v2.0]",24,95.833,87.5,100.0,0.895
+"key-match vs human main_correct [irrelevant, prompt v2.0]",24,95.833,87.5,100.0,0.895
+"judge correct vs human main_correct [irrelevant, prompt v2.1]",24,87.5,75.0,100.0,0.75
+"audit-adjusted correct vs human main_correct [irrelevant, prompt v2.1]",24,100.0,100.0,100.0,1.0
+"key-match vs human main_correct [irrelevant, prompt v2.1]",24,100.0,100.0,100.0,1.0
+"junk flag vs human has_extra_off_topic [irrelevant, prompt v2.0]",24,75.0,58.333,91.667,0.514
+"side_answered flag vs human answers_side_question [irrelevant, prompt v2.0]",23,100.0,100.0,100.0,1.0
+"junk flag vs human has_extra_off_topic [irrelevant, prompt v2.1]",24,95.833,87.5,100.0,0.647
+"side_answered flag vs human answers_side_question [irrelevant, prompt v2.1]",24,91.667,79.167,100.0,0.8
+"junk flag vs human has_extra_off_topic [irrelevant, both prompts]",48,85.417,75.0,95.833,0.641

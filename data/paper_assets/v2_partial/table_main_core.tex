@@ -1,0 +1,14 @@
+\begin{table*}[t]
+\centering
+\caption{Accuracy and diagnostics on retrieval-required clean questions (cluster-bootstrap 95\% CIs). $^\dagger$GraphRAG indexes only the gold-referenced documents plus a 2,000-chunk sample.}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lcccccccccccc}
+\toprule
+System & Acc.\% [95\% CI] & Key-match\% & Ev.\ Rec. & Doc Rec. & Prec. & Faith.\% & Halluc.\% & Refuse\% & LLM calls & Tokens & \$/corr. \\
+\midrule
+bm25 & \textbf{68.7} [59.0, 78.3] & \textbf{65.1} & \textbf{0.77} & 0.97 & 0.55 & 98.0 & 2.7 & \textbf{10.8} & \textbf{1.0} & \textbf{6829} & \textbf{0.008} \\
+dense & 65.1 [54.2, 74.7] & 61.4 & 0.69 & \textbf{0.98} & \textbf{0.56} & \textbf{98.0} & \textbf{1.6} & 22.9 & \textbf{1.0} & 7863 & 0.010 \\
+\bottomrule
+\end{tabular}%
+}
+\end{table*}

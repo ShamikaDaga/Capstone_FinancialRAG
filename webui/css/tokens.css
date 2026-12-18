@@ -1,0 +1,41 @@
+/* Design tokens: the deep-navy / electric-blue glass look of the reference boards. */
+:root {
+  --bg-0: #02050d;
+  --bg-1: #050b1f;
+  --bg-2: #0a1838;
+  --blue-600: #1c5fe0;
+  --blue-500: #2f7bff;
+  --blue-400: #5a9bff;
+  --blue-300: #8dbcff;
+  --blue-200: #c4dcff;
+
+  --ink: #eaf1ff;
+  --ink-2: #a9b8d6;
+  --ink-3: #6e7fa6;
+
+  --glass: rgba(255, 255, 255, 0.055);
+  --glass-2: rgba(255, 255, 255, 0.09);
+  --glass-3: rgba(255, 255, 255, 0.14);
+  --line: rgba(160, 190, 255, 0.16);
+  --line-2: rgba(160, 190, 255, 0.3);
+
+  --danger: #ff8796;
+  --danger-bg: rgba(255, 90, 110, 0.1);
+  --ok: #62e6a8;
+  --warn: #ffcf70;
+
+  --font: "Inter Tight", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --serif: "Instrument Serif", "Times New Roman", Georgia, serif;
+  --mono: "JetBrains Mono", ui-monospace, "Cascadia Mono", Consolas, monospace;
+
+  --r-pill: 999px;
+  --r-lg: 24px;
+  --r-md: 16px;
+  --r-sm: 10px;
+
+  --shadow-glow: 0 0 0 1px var(--line), 0 18px 60px -20px rgba(20, 70, 200, 0.55);
+  --blur: saturate(140%) blur(18px);
+
+  --sidebar-w: 288px;
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+}

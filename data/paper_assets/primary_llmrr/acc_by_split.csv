@@ -1,0 +1,17 @@
+arch,dev,test
+bm25,69.0,68.5
+dense,55.2,70.4
+hybrid_rerank,72.4,75.9
+hyde,48.3,68.5
+raptor,51.7,44.4
+graphrag,34.5,35.2
+crag,44.8,66.7
+self_rag,55.2,66.7
+adaptive_rag,58.6,70.4
+multi_agent_debate,58.6,66.7
+program_of_thought,37.9,63.0
+closed_book,13.8,0.0
+adaptive_rag_noskip,58.6,70.4
+bm25_k16,72.4,79.6
+hybrid_rerank_k16,69.0,85.2
+hybrid_llmrerank,82.8,87.0

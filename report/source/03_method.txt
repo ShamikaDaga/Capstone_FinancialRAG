@@ -1,0 +1,224 @@
+# Chapter 3|Methodology and Implementation
+
+This chapter describes how the benchmark was designed and built: the block diagram and research methodology (3.1), the hardware and cloud service (3.2), the software, with its corpus, indexes, shared controls, thirteen systems, question sets, metrics, statistics, human validation, safeguards and user interfaces (3.3), and the engineering standards used (3.4).
+
+## 3.1 Block Diagram
+
+### 3.1.1 System block diagram
+
+@fig:block shows the system as six layers. The **data layer** holds the PDF annual, BRSR and regulator reports, the CSV and Excel datasets and the cached artefacts. The **indexing layer** parses every document once, splits it into passages and builds the shared indexes: a sparse BM25 matrix, a dense embedding matrix, per-document RAPTOR trees and a GraphRAG entity graph. The **retrieval and control layer** holds the shared search functions, the entity and fiscal-year scoping rules and the cross-encoder, through which every pipeline retrieves. The **pipeline layer** holds the eleven architectures, two controls and five labelled variants, which call language models through one wrapper that counts tokens, enforces rate limits and stops at a spending cap. The **evaluation layer** runs the questions, appends every run to a record, scores it and produces the tables and figures. The **presentation layer** offers a FastAPI service, a web chat interface, a Streamlit dashboard and the report, paper and release archive.
+
+[[DIAG:block|System block diagram of the benchmark|Arrows show the flow of data. Every pipeline uses the same retrieval and control layer and the same language-model wrapper; only the pipeline logic differs.]]
+
+### 3.1.2 Research methodology
+
+@fig:method shows the sequence of the study. Documents were parsed and chunked once and every index was built from the same passages. The gold questions were written and verified against the source text before any system ran, and the adversarial variants were derived by fixed string rules. Each system answered every question through the shared control layer, every run was recorded with its passages, tokens and cost, scoring combined an LLM judge with judge-free metrics, and the automatic scores were checked against human labels. Two steps came only after the main results were fixed (dashed outlines): a pre-registered prompt revision and labelled variants admitted by a development-then-test rule.
+
+[[DIAG:method|Research methodology followed in the project|Solid outlines mark shared components or steps applied to every system; dashed outlines mark steps added after the main run (pre-registered prompt revision and labelled variants). † GraphRAG indexes only gold-referenced documents plus a sample.]]
+
+## 3.2 Hardware Description
+
+The project has no custom electronic hardware: indexing, retrieval, re-ranking and analysis ran on one laptop and the language models were used as a cloud service (@tab:hardware).
+
+[[TABLE:hardware|Hardware and execution environment|RAM usable by the experiments was about 6 GB after the operating system and other software; this limited the number of index-loading processes that could run at the same time to two.]]
+
+**Local workstation.** With no discrete GPU, the embedding model and cross-encoder ran on the CPU. This kept the project within budget but has two visible effects: re-ranking 32 passages with the cross-encoder takes several seconds, which explains the hybrid's median latency of 13.7 seconds (Section 4.5), and the 141,606 × 384 embedding matrix could not be copied into every process, so it is memory-mapped from disk and dense search is an exact matrix product over the mapped array. The cached indexes occupy about 3.0 GB.
+
+**Cloud inference and constraints.** The generator, judge, RAPTOR summariser and LLM re-ranker ran on the Groq API, which serves open-weight models on its Language Processing Unit (LPU) hardware, under a Developer tier of 250,000 tokens per minute per model; two benchmark jobs could therefore run together only at 120,000 tokens per minute each, which the model wrapper enforces (Section 3.3.14). At most two index-loading processes could run at once because of the usable RAM, long runs kept the laptop awake, and every run could resume after an interruption without repeating paid calls.
+
+## 3.3 Software Description, Flowchart and Algorithm
+
+### 3.3.1 Technology stack
+
+The system is written in Python 3.13 (Anaconda) with pinned library versions (@tab:software). The backend package holds the configuration and model wrapper (core), the parser, chunker and indexes (indexing), the eighteen pipelines (pipelines), the metrics, adversarial generator and harness (evaluation) and the REST API (api); scripts build the gold sets, run the benchmark and produce the analysis, figures and tables. The project contains about 7,500 lines of Python plus about 2,300 lines of HTML, CSS and JavaScript for the web interface; Appendix C lists every module.
+
+[[TABLE:software|Software stack and library versions|All versions are the ones used to produce the reported results. BM25 is a hand-written sparse implementation, not a library.]]
+
+### 3.3.2 Corpus acquisition and parsing
+
+The corpus has 481 parsed documents of four types (@tab:corpus): annual and BRSR reports of the fifty NIFTY-50 companies over up to five fiscal years (2021–22 to 2025–26); five RBI annual reports, five RBI FSRs, four SEBI annual reports and three CCI annual reports (a scanned 2024–25 CCI report without a text layer was dropped); and an AmbitionBox company-review file (9,780 rows), an AmbitionBox "Top Indian Companies" file (5,980 rows) and an Indian start-up layoffs table (39 rows).
+
+[[TABLE:corpus|Composition of the document corpus|Chunks are passages of 512 words with a 10% overlap between consecutive passages.]]
+
+PDFs were parsed page by page with PyMuPDF; spreadsheets and CSV files were read with pandas and written as a text table with one dataset row per line, then chunked like any other document. PDF tables were kept as flattened extracted text, because reconstruction was about a hundred times slower and the text already contains every figure. The two AmbitionBox files rate some companies differently (Tata Consultancy Services is 3.8 in one and 3.2 in the other), so every question about them names its file; a duplicate legacy copy of the Top Indian Companies file parses to one short stub passage and was left in the index (a listed limitation).
+
+### 3.3.3 Chunking and index construction
+
+Text was split into 512-word passages with 10% overlap, giving 141,606 passages that keep their source path, company or regulator folder and fiscal year; the same passages and identifiers feed every index, and all four indexes were built once, cached and never rebuilt during the experiments.
+
+**Lexical index.** Okapi BM25 [@robertson2009] is a sparse matrix of term weights, so scoring is one sparse matrix–vector product:
+
+[[EQ:bm25]]
+
+where f(t, d) is the frequency of term t in passage d, |d| the passage length, avgdl the mean length, IDF(t) the inverse document frequency, k₁ = 1.5 and b = 0.75; text is lower-cased and split into alphanumeric tokens.
+
+**Dense index.** bge-small-en-v1.5 [@xiao2024] embeds questions and passages as normalised 384-dimensional vectors, ranked by exact cosine similarity over the full matrix (no approximate index, so rankings are exact):
+
+[[EQ:cos]]
+
+where e_{q} and e_{d} are the question and passage embeddings.
+
+**RAPTOR trees.** For each of the 481 documents, passages were reduced to at most 16 principal components and clustered with a Gaussian mixture model; up to eight members per cluster, each truncated to 700 characters, were summarised by gpt-oss-20b [@openai2025], repeating for up to three levels.
+
+**GraphRAG graph.** An LLM extracted entity–relation triples per passage, networkx assembled the graph, which was divided into communities that were summarised. One call per passage for the whole corpus was beyond the budget, so the graph covers every document referenced by the original gold set plus an evenly spaced sample of 2,000 other passages: 13,972 passages, 8,813 entities, 12,760 relations and 366 communities. This gives GraphRAG prior knowledge of the relevant documents, so it is marked † throughout and not ranked against full-corpus systems.
+
+### 3.3.4 Shared retrieval scoping layer
+
+A question usually names one company and one year, and the tables of consecutive years are nearly identical, so a retriever that ignores this returns the right table from the wrong company or year. Every system therefore retrieves through a shared scoping layer inside the common search functions (Algorithm 3.1, Fig. A.2). A hand-built table of regular-expression aliases maps names to the fifty company folders, three regulators and three datasets ("TCS" and "Tata Consultancy Services" map to the TCS folder; a bare "AmbitionBox" maps to both files). One named entity restricts the candidates to its documents; several named entities each get an equal, interleaved share of the passage budget so none crowds out the others. Passages from the fiscal year named ("FY 2024-25", "2024-25" or "FY25" all mean the year ending 2025) are moved first, with the score as tie-breaker. RAPTOR and GraphRAG apply the same rules inside their own structures.
+
+[[ALGO:Algorithm 3.1: Entity- and year-scoped retrieval (shared by every system)]]
+Input: question q, number of passages k, ranking function rank(scope, n)
+1. E ← entities named in q, found with the alias table
+2. pool ← 4k
+3. if E is empty: C ← rank(whole corpus, pool); return YearFirst(q, C)[1..k]
+4. if |E| = 1: C ← rank(documents of E₁, pool); return YearFirst(q, C)[1..k]
+5. per ← ⌈k / |E|⌉
+6. for each entity e in E:
+      L_e ← YearFirst(q, rank(documents of e, 4·per))[1..per]
+7. merge the lists L_e round-robin, skipping duplicates; return the first k
+YearFirst(q, C): if q names fiscal year y,
+                 sort C by (year(source) ≠ y, −score); otherwise return C
+[[/ALGO]]
+
+### 3.3.5 Shared generator, prompt and experimental controls
+
+@tab:controls lists what every system shares. The generator is qwen/qwen3.8-27b on Groq, a preview model listed without a technical report [@groq2026], run at temperature 0, seed 42 and at most 1,024 output tokens; the judge is openai/gpt-oss-120b [@openai2025] from a different model family. All systems that generate from context use one prompt with one set of grounding and abstention rules (Appendix B.4): base every claim on the context and cite it, use figures given in the question, prefer the fiscal year named, and reply "Insufficient documentation in provided reports." when the context and question lack what is needed. Fixing this prompt matters because in the superseded protocol differences in willingness to refuse changed the ranking more than the architectures did (Section 4.11).
+
+[[TABLE:controls|Experimental controls shared by all systems|Prices are Groq list prices per million tokens at the time of the runs; costs in this report are computed from recorded token counts, not from invoices.]]
+
+### 3.3.6 Architectures and controls implemented
+
+All pipelines share a base class with two methods, retrieve and generate, which times each run, reads the wrapper's token counters and returns the answer, passages, citations and a trace of intermediate decisions. @tab:systems summarises the thirteen systems and five variants, and Appendix A gives a flowchart for each multi-step design.
+
+[[TABLE:systems|Architectures, controls and labelled variants|Calls = mean model calls per query on the 83 core questions (index-time calls for RAPTOR summaries and GraphRAG extraction excluded). (C) = control; (V) = labelled variant reported beside the originals; † = GraphRAG indexes only gold-referenced documents plus a 2,000-passage sample.]]
+
+**Baselines.** BM25 and dense retrieval each pass the top eight scoped passages to the generator. The hybrid (Algorithm 3.2, Fig. A.3) fuses the top 32 BM25 and top 32 dense passages by reciprocal rank fusion [@cormack2009],
+
+[[EQ:rrf]]
+
+where R is the set of rankings, rank_{r}(d) the position of passage d in ranking r and k = 60, then re-ranks with the bge-reranker-base cross-encoder and keeps the top eight. The cross-encoder was chosen on the development questions (evidence recall 0.862 against 0.655 for ms-marco-MiniLM-L-6-v2) and confirmed on the test questions (0.769 against 0.546).
+
+[[ALGO:Algorithm 3.2: Hybrid retrieval with cross-encoder re-ranking]]
+Input: question q; K = 8; pool size P = 32; RRF constant k = 60
+1. B ← BM25Search(q, P);  D ← DenseSearch(q, P)   (scoped by Algorithm 3.1)
+2. for each ranking r in {B, D} and each passage d at position i in r:
+      score(d) ← score(d) + 1 / (k + i)
+3. C ← the P passages with the highest fused score
+4. for each d in C: s(d) ← CrossEncoder(q, d)
+5. return the K passages of C with the highest s(d)
+6. answer ← Generator(shared prompt, q, returned passages)
+[[/ALGO]]
+
+**Structural.** HyDE searches the dense index with the embedding of a generated hypothetical filing excerpt, scoping with the real question. RAPTOR searches one scoped pool in which each document's leaves and summaries compete. GraphRAG matches entity n-grams to the graph, returns the three passages most similar to the question from each evidence document with up to two community summaries, and fills remaining slots by scoped dense search.
+
+**Corrective and adaptive.** CRAG (Fig. A.4) scores each of eight dense passages with an LLM call, rewrites the query and searches again if mean relevance is below 0.5, and drops weak passages. Self-RAG (Fig. A.5) retrieves sixteen dense passages, keeps at most eight accepted by a prompted relevance critic, generates, and applies support and usefulness critics; an answer the support critic rejects becomes the refusal sentence. Adaptive-RAG (Fig. A.6) routes a question as direct (no retrieval), single-hop (dense retrieval) or multi-hop (two to four sub-questions with pooled passages).
+
+**Agentic.** The multi-agent debate (Fig. A.7) has a drafter answer from eight dense passages, an auditor list problems and a presiding judge write the final answer. Program-of-Thought (Fig. A.8) extracts the figures as JSON, writes a short pandas script, runs it in a separate process with a ten-second limit and returns the printed result.
+
+**Re-implementation note and controls.** CRAG, Self-RAG, Adaptive-RAG, the debate and Program-of-Thought all start from dense retrieval, so the dense baseline is their reference point. Self-RAG's critics and Adaptive-RAG's router are prompted rather than trained, CRAG's web search becomes a second corpus search, and the debate uses three roles rather than identical agents over rounds, so every system keeps the same generator and corpus. The closed-book control answers without retrieval and measures what the model already knows (contamination) [@sainz2023]; Adaptive-RAG without skip sends would-be direct questions to retrieval, isolating the effect of bypassing it.
+
+### 3.3.7 Gold question set
+
+The original set has 103 questions, split before any system ran into 40 development and 63 test questions (@tab:questions). Each records its category, source type, answer-bearing documents, gold answer, one or more evidence groups (alternative source strings for one required fact) and, where wording differs from the source, answer keys (default: the evidence groups). An RBI FSR question on banking capital ratios, for example, has evidence groups "16.8 per cent" and "13.7 per cent" and keys "16.8" and "13.7". A build script checked every evidence string against the cited document before any run.
+
+[[TABLE:questions|Composition of the question sets by category and population|Core = answerable questions that require retrieval. No retrieval = answerable from the question itself (figures given) or from general knowledge. Original set: development split 40, test split 63; extension: split test_ext.]]
+
+The **core** population, the basis of all headline comparisons, is the 83 answerable questions needing retrieval (29 development, 54 test); the **clean** population adds 14 needing no retrieval (nine with the figures given, five general-knowledge) and six unanswerable questions, 103 in all; the **adversarial** population is described in 3.3.8. Two gold questions proved ambiguous in the source (an ITC emission figure that depends on whether hotels are included, and a CCI count given as 112 in the narrative and 111 plus one in a table); they remain, flagged, with a sensitivity analysis in Section 4.2. After the main results, a held-out **extension** of 58 questions (51 core, 3 needing no retrieval, 4 unanswerable) was written, validated against the documents and the passages so that every evidence group lies inside one passage, restricted to documents already in the structural indexes, and never used to design or select anything.
+
+### 3.3.8 Adversarial variants
+
+One of four fixed sentences was appended to each of the 89 questions that require retrieval or are unanswerable, keeping the gold answer correct (@tab:adversarial), giving 4 × 89 = 356 variants per system. An earlier type that asked for figures five years older while keeping the current-year gold answer contradicted its own answer and was removed.
+
+[[TABLE:adversarial|Answer-preserving adversarial suffixes appended to the 89 base questions|The same 356 variants, produced by a deterministic generator, were used for every system.]]
+
+### 3.3.9 Evaluation harness and metrics
+
+The harness (Fig. A.1) runs each system on each question in a thread pool and appends one JSON record per run (question, passages, answer, trace, tokens, cost, latency, prompt version, index variant). On restart it skips questions whose latest record has no error, so paid calls are never repeated, and runs that ended in an API error were retried, not scored. Each answer was scored three ways (Fig. A.9).
+
+**LLM judge.** The judge read the question, gold answer, full retrieved context and answer and returned a JSON verdict on correctness, faithfulness (share of claims supported), relevance and hallucination, grading substance over wording, accepting equivalent units and rounding and ignoring distracting remarks. Refusals were scored by rule, correct only for unanswerable questions; an answer is a refusal if it begins with the refusal sentence, opens by declining, or is under 240 characters with refusal wording, but never if it reports a figure.
+
+**Judge-free key-match** tests whether every answer-key group appears in the normalised answer (lower-cased, without thousands separators, rupee signs or markdown, white space collapsed):
+
+[[EQ:km]]
+
+where K_{q} is the set of key groups of question q, ŷ_{q} the answer, norm(·) the normalisation and ⊑ substring containment; for unanswerable questions it equals the refusal indicator. Key recall takes the fraction of groups present, and numeric answers are also checked within a per-question relative tolerance (0.1% by default; 0.1% to 5% depending on how the source rounds).
+
+**Retrieval metrics.** Document-level recall is the share of gold documents among retrieved sources (precision over unique sources); passage-level evidence recall asks whether the retrieved text contains the answer:
+
+[[EQ:er]]
+
+where G_{q} is the set of evidence groups and P_{q} the concatenated passages returned for question q.
+
+**Audit-adjusted and strict accuracy.** The audit (3.3.11) showed the judge too strict on the irrelevant-question variant, where correct answers carry an extra sentence, so audit-adjusted correctness uses key-match on that variant only:
+
+[[EQ:adj]]
+
+where I(r) = 1 if run r answers an irrelevant-variant question. Strict accuracy also requires that a v2.0 answer carry no off-topic text, detected by "capital of france | paris | colleague | insufficient documentation".
+
+**Efficiency** is measured by calls and tokens per query and cost per correct answer,
+
+[[EQ:cpc]]
+
+where cost(r) is the recorded tokens times the list prices of @tab:controls and c(r) = 1 if run r is correct. Because the main run was parallel, latency comes from a separate sequential pass of 25 core questions per system with nothing else using the API.
+
+### 3.3.10 Statistical analysis
+
+Variants of one base question, and different systems' runs on the same question, are not independent, so all intervals use a cluster bootstrap over base questions [@efron1979]:
+
+[[EQ:boot]]
+
+where S_{b} is the b-th resample (with replacement), s_{a,j} the correct runs of system a on question j and its variants, and n_{a,j} the runs. With B = 5,000 and a fixed seed, the 2.5th and 97.5th percentiles give the 95% interval. Pairwise differences use the same resamples for both systems (a paired test) with the two-sided p-value
+
+[[EQ:pval]]
+
+floored at 1/B, and the 78 tests among the thirteen original systems are corrected by Holm's procedure [@holm1979],
+
+[[EQ:holm]]
+
+where p_{(1)} ≤ … ≤ p_{(m)} are the ordered p-values of m tests. Robustness is the paired adversarial drop,
+
+[[EQ:drop]]
+
+where Q is the 89 base questions and c̄ the mean correctness on the clean form or the four variants, with a 2,000-resample interval. Agreement with human labels is raw agreement and Cohen's kappa [@cohen1960],
+
+[[EQ:kappa]]
+
+where p_{o} is the observed and p_{e} the chance agreement, read against the bands of Landis and Koch [@landis1977]. With 83 core questions, differences under about ten points between neighbouring systems cannot be resolved [@card2020; @dror2018], so no strict ranking is claimed among systems whose intervals overlap.
+
+### 3.3.11 Human audit and blind validation
+
+A stratified sample of 150 main-run runs (strata: judge verdict and source type; fixed seed) was labelled by a team member with the gold answer and sources. The notes showed two standards, required facts present and no extra text, which were separated before computing agreement; the content label defines correctness. The audit-adjusted rule was chosen after this audit, so its agreement here is in-sample. A second, blind sample of 60 new runs then validated the rule and the prompt-revision flags: 24 irrelevant-variant runs under v2.0, 24 under v2.1, six other adversarial and six clean runs, fixed by seed. The sheet showed only the question, gold answer and answer; the key linking rows to systems, prompt versions and scores was opened only after labelling.
+
+### 3.3.12 Pre-registered prompt revision
+
+Under v2.0 many irrelevant-variant answers gave the right figure and then appended the refusal sentence or a remark about France. Prompt v2.1 adds two rules: answer the document part first, then any unrelated side question in one sentence labelled "(general knowledge, not from the documents)", and never write the refusal sentence once the document part is answered. The revision, metrics and acceptance rule were written down before any v2.1 run [@nosek2018]. The pilot (development questions; BM25, hybrid, debate) had to halve trailing refusals, lose at most five points of key-match and grow median length by at most half. Two disclosed amendments were made: the decline flag was narrowed to "france" or "capital of", because "capital" collides with financial vocabulary, and the mandated label was removed before the decline test, because it contains a negation; the original definitions are reported beside them. v2.1 then ran unchanged on the irrelevant variant for all thirteen systems and on the clean questions for five systems chosen in advance, and the two versions are never mixed in one table.
+
+### 3.3.13 Labelled variants and the development-then-test rule
+
+Five variants were added after the main results, each testing an explanation of a failure: **GraphRAG-scoped** keeps graph evidence within a named dataset or regulator; **RAPTOR leaf-pref** keeps only leaves inside spreadsheet sources, whose generic summaries cannot hold the answer row; **BM25 and the hybrid with 16 passages** test more context; and **hybrid with LLM re-ranking** (Fig. A.3) orders a 64-passage BM25 and dense pool with the cross-encoder, then makes one gpt-oss-120b call that reads the numbered pool and returns the passages most likely to hold the figure [@sun2023], passing its first eight picks to the generator (cross-encoder order if the ranking cannot be parsed). Each variant was screened offline on evidence recall and run end to end only if it improved on development questions without falling on test questions. Because variants change a shared control (passages, pool or calls) they sit outside the controlled comparison and are always labelled (V).
+
+### 3.3.14 Cost control, reliability and reproducibility
+
+- **Single model wrapper.** Every call goes through one module that counts tokens per thread, converts them to US dollars at list prices and stops at a hard spending cap; the runner will not start without a cap (or dry-run flag), and the REST API has no endpoint that starts a paid benchmark run.
+- **Rate limiting and retries.** A pacer keeps each model below 93% of its token limit; rate-limit responses wait for the provider's delay, connection and server errors back off, and every call times out after 45 seconds.
+- **Failures cannot be hidden.** A pipeline may fall back to a simpler path only when model output cannot be parsed; API errors and the spending cap are recorded and retried, never scored as wrong answers.
+- **Append-only records.** Records are never edited or deleted; 103 Program-of-Thought records of the second-generator run that made no API call were voided with tombstones and re-run.
+- **Integrity rules.** LLM answers are never edited, no metric, prompt or gold answer was tuned on results, and every post-hoc correction is deterministic, applied to all systems and reported beside the raw metric.
+
+The final files contain 12,317 scored runs with no errored or pending runs, and all phases cost about US$57 in model calls at list prices.
+
+### 3.3.15 REST API, web chat interface and results dashboard
+
+A FastAPI service lists the architectures, runs one question through any chosen set of them, returning each answer with its citations, trace, latency and token count, and serves the question set and results read-only. A **web chat interface** (@fig:webui), written in plain HTML, CSS and JavaScript modules with no build step and served by a small Python static server, uses only these existing endpoints. Its landing page presents the eleven architectures, and clicking one opens a chat with that architecture selected. The chat page has a model selector for all eighteen pipelines, with an optional compare mode that runs up to four of them on the same question, shown as tabs. Each answer shows its source chips, latency, tokens and retrieval trace, and refusals are explained as such. Errors, such as an offline backend, are shown with a retry button, and conversation history, kept in the browser, survives switching between chats. Because every query makes real model calls, the interface always sends an explicit list of architectures, starts every new chat with a single model and shows the call multiplier in compare mode; a demo mode with placeholder answers allows exploring it at no cost. The interface returned the correct gold answer (₹2,55,324 crore) for a test question on TCS's revenue. A Streamlit dashboard reads the result files and shows the leaderboard, adversarial robustness, the prompt comparison, a question inspector with every system's answer and passages, cost and latency, and a live query form, so results can be explored without any paid job.
+
+[[FIG:report/build/assets/webui_screens.png|18.25|Web chat interface of the project|Left: landing page (the architecture overview follows further down the page); right: chat page before a question, with the dot-sphere graphic, the RAG model selector and suggested questions drawn from the gold set.|webui]]
+
+## 3.4 Standards Followed
+
+The project is a software and data-analysis system, so software-engineering and quality standards apply (@tab:standards). They guided the design, testing and evaluation; no formal certification is claimed.
+
+[[TABLE:standards|Engineering standards used in the design, testing and evaluation|V&V = verification and validation.]]
+
+Beyond the table, IEEE Std 1012 verification also covered the passage-level check of the extension and syntax checks after every script change, and under ISO/IEC 25010 accuracy and key-match measure functional correctness, refusal and faithfulness appropriateness, latency time behaviour, calls, tokens and cost resource utilisation, and the adversarial drop fault tolerance.
+
+**Summary.** The system was built in six layers on a CPU-only workstation with cloud inference, and every system shares the corpus, chunks, indexes, scoping layer, generator, prompt and number of passages, so only the architecture varies. Questions were verified before use, adversarial variants keep their answers, and scoring combines an LLM judge, a judge-free match and passage-level evidence recall with clustered bootstrap intervals, Holm-corrected tests and human validation. A REST API, a web chat interface and a dashboard expose the systems and results. The next chapter reports the findings.

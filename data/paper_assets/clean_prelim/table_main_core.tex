@@ -1,0 +1,24 @@
+\begin{table*}[t]
+\centering
+\caption{Accuracy and diagnostics on retrieval-required clean questions (cluster-bootstrap 95\% CIs). $^\dagger$GraphRAG indexes only the gold-referenced documents plus a 2,000-chunk sample.}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lcccccccccccc}
+\toprule
+System & Acc.\% [95\% CI] & Key-match\% & Ev.\ Rec. & Doc Rec. & Prec. & Faith.\% & Halluc.\% & Refuse\% & LLM calls & Tokens & \$/corr. \\
+\midrule
+bm25 & 68.7 [59.0, 78.3] & 65.1 & 0.77 & 0.97 & 0.55 & 98.0 & 2.7 & \textbf{10.8} & \textbf{1.0} & 6829 & \textbf{0.008} \\
+dense & 65.1 [54.2, 74.7] & 61.4 & 0.69 & 0.98 & 0.56 & 98.0 & 1.6 & 22.9 & \textbf{1.0} & 7863 & 0.010 \\
+hybrid\_rerank & \textbf{74.7} [65.1, 83.1] & \textbf{72.3} & \textbf{0.80} & 0.98 & 0.63 & 97.6 & 1.4 & \textbf{10.8} & \textbf{1.0} & 7634 & 0.009 \\
+hyde & 61.4 [50.6, 71.1] & 60.2 & 0.68 & 0.98 & 0.47 & 95.7 & 4.8 & 24.1 & 2.0 & 8059 & 0.011 \\
+graphrag$^\dagger$ & 34.9 [25.3, 45.8] & 31.3 & 0.39 & 0.73 & 0.21 & 96.2 & 7.7 & 53.0 & \textbf{1.0} & 6719 & 0.016 \\
+crag & 59.0 [48.2, 68.7] & 54.2 & 0.64 & 0.92 & 0.66 & \textbf{100.0} & \textbf{0.0} & 36.1 & 15.9 & 10252 & 0.015 \\
+self\_rag & 62.7 [51.8, 72.3] & 62.7 & 0.67 & 0.90 & \textbf{0.68} & \textbf{100.0} & \textbf{0.0} & 28.9 & 17.7 & 13663 & 0.019 \\
+adaptive\_rag & 66.3 [56.6, 75.9] & 62.7 & 0.70 & \textbf{0.99} & 0.56 & 98.2 & 1.5 & 21.7 & 2.1 & 8032 & 0.010 \\
+multi\_agent\_debate & 63.9 [53.0, 73.5] & 62.7 & 0.69 & 0.98 & 0.56 & 99.2 & 1.7 & 28.9 & 3.0 & 23346 & 0.030 \\
+program\_of\_thought & 54.2 [43.4, 65.1] & 55.4 & 0.69 & 0.98 & 0.56 & 94.5 & 7.8 & 22.9 & 1.8 & 8013 & 0.013 \\
+closed\_book & 4.8 [1.2, 9.6] & 6.0 & 0.00 & 0.00 & -- & -- & 73.3 & 81.9 & \textbf{1.0} & \textbf{199} & 0.010 \\
+adaptive\_rag\_noskip & 66.3 [56.6, 75.9] & 62.7 & 0.70 & \textbf{0.99} & 0.56 & 98.3 & 1.5 & 21.7 & 2.1 & 8032 & 0.010 \\
+\bottomrule
+\end{tabular}%
+}
+\end{table*}

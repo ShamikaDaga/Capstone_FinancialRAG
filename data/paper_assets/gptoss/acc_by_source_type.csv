@@ -1,0 +1,14 @@
+arch,annual_report,brsr,regulator,review_dataset
+bm25,46.5,100.0,76.9,87.0
+dense,37.2,100.0,84.6,87.0
+hybrid_rerank,46.5,75.0,92.3,91.3
+hyde,39.5,75.0,84.6,87.0
+raptor,34.9,75.0,69.2,52.2
+graphrag,30.2,75.0,53.8,26.1
+crag,20.9,25.0,53.8,78.3
+self_rag,34.9,100.0,84.6,65.2
+adaptive_rag,39.5,100.0,84.6,87.0
+multi_agent_debate,39.5,75.0,84.6,78.3
+program_of_thought,32.6,100.0,53.8,69.6
+closed_book,0.0,0.0,23.1,0.0
+adaptive_rag_noskip,37.2,100.0,84.6,87.0

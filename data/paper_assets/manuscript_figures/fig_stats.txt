@@ -1,0 +1,21 @@
+Pearson r across the 17 retrieving systems of Fig. 3 (83 core questions; closed_book excluded):
+  passage-level evidence recall vs judge accuracy = 0.977
+  document-level recall vs judge accuracy = 0.671
+Median unloaded latency (s), primary/latency_unloaded.csv + latency_unloaded_llmrr.csv:
+arch
+adaptive_rag            1.82
+adaptive_rag_noskip     1.30
+bm25                    1.09
+closed_book             0.23
+crag                    3.31
+dense                   1.17
+graphrag                1.10
+graphrag_scoped         1.26
+hybrid_rerank          13.69
+hyde                    1.20
+multi_agent_debate      4.93
+program_of_thought      1.76
+raptor                  0.78
+raptor_leafpref         0.88
+self_rag                3.79
+hybrid_llmrerank       27.20

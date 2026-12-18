@@ -1,0 +1,4 @@
+arch,n,trailing_v20,trailing_v21,trailing_rel_drop,keymatch_v20,keymatch_v21,keymatch_diff,median_len_v20,median_len_v21,len_ratio,side_answered_v21,side_declined_v21,side_declined_prereg_v21,clean_v20,clean_v21,clean_prereg_v21
+bm25,31,72.73,7.14,90.18,64.52,67.74,3.23,264.0,259.0,0.98,100.0,0.0,74.19,19.35,64.52,6.45
+hybrid_rerank,31,84.0,3.57,95.75,74.19,77.42,3.23,317.0,304.0,0.96,100.0,0.0,80.65,19.35,77.42,9.68
+multi_agent_debate,31,35.0,8.0,77.14,54.84,58.06,3.23,147.0,173.0,1.18,12.9,0.0,3.23,32.26,58.06,58.06

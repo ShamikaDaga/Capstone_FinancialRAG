@@ -1,0 +1,129 @@
+# Chapter 4|Results and Analysis
+
+This chapter answers the research questions. Section 4.1 lists the experiments; Sections 4.2–4.5 answer RQ1–RQ3 (accuracy, retrieval quality, source and category, cost and latency); Sections 4.6–4.8 answer RQ4 (robustness, grading validity, prompt revision); Sections 4.9–4.10 answer RQ5 (generalisation, error analysis and labelled variants); and Sections 4.11–4.13 cover the superseded protocol, validation against the standards and a discussion.
+
+## 4.1 Experiments Carried Out
+
+@tab:runs lists the experiments: the main run of all thirteen original systems on the 103 clean questions and 356 adversarial variants, then a second generator on the clean questions, the revised prompt, the held-out extension and the labelled variants. At the end the record files held 12,317 scored runs, none ended in an error and none pending.
+
+[[TABLE:runs|Experiments and scored runs|Each run is one system answering one question or variant. Records are append-only; runs that ended in an API error were retried, not scored.]]
+
+Unless stated otherwise, accuracy is judge accuracy on the 83 core questions with 95% cluster-bootstrap intervals in square brackets; (C) marks controls, (V) labelled variants outside the controlled comparison, and † GraphRAG's oracle document coverage.
+
+## 4.2 Accuracy under Shared Controls (RQ1)
+
+@tab:main_eff and @fig:acc give the core results. The hybrid with cross-encoder re-ranking answered 74.7% correctly [65.1, 83.1], followed by BM25 (68.7%), Adaptive-RAG (66.3%) and dense retrieval (65.1%). The multi-call designs did not improve on the dense retriever they build on: the debate reached 63.9%, Self-RAG 62.7%, HyDE 61.4% and CRAG 59.0%, while Program-of-Thought (54.2%) and RAPTOR (47.0%) fell clearly below it and GraphRAG reached 34.9% despite its oracle coverage. The closed-book control answered only 4.8%, so the generator had not memorised the benchmark.
+
+[[TABLE:main_eff|Answer quality, retrieval and efficiency on the 83 core questions|Accuracy = LLM-judge accuracy with 95% cluster-bootstrap CI; KM = key-match; Ref. = refusal rate; Faith. = faithfulness and Hall. = hallucination rate over non-refusal answers with context (all %); ER = passage-level evidence recall and DR = document-level recall (fractions); Calls and Tokens per query; ¢/corr. = list-price cost per correct answer in US cents; Lat. = median unloaded latency in seconds (n.m. = not measured).]]
+
+[[FIG:data/paper_assets/manuscript_figures/fig2_core_accuracy_ci.png|14.0|Judge accuracy on the 83 core questions with 95% confidence intervals|Blue: the eleven studied architectures; orange: labelled variants; green: controls.|acc]]
+
+With 83 questions the intervals are wide and the upper group is treated as tied. Of the 78 pairwise differences among the original systems, 29 survived Holm correction (paired cluster-bootstrap tests with 5,000 resamples); most involve the closed-book control, GraphRAG or RAPTOR, but the hybrid also beat Program-of-Thought by 20.5 points and RAPTOR by 27.7, and BM25 beat RAPTOR by 21.7. Dropping the two ambiguous questions changed no conclusion (hybrid 74.1%, BM25 69.1%). The no-skip control scored exactly as Adaptive-RAG (66.3%), so under one abstention policy the direct route gives no advantage. CRAG and Self-RAG had 100% faithfulness and no flagged hallucinations but refused 36.1% and 28.9% of answerable questions, against 10.8% for BM25 and the hybrid: their critics acted as conservative filters, not a source of extra correct answers.
+
+**Answer to RQ1.** No elaborate architecture beat single-pass retrieval under shared controls. The best original system was the simplest strong retriever, the BM25–dense hybrid with a cross-encoder, and the corrective, self-reflective, adaptive and agentic systems stayed at or below the dense retriever they wrap.
+
+## 4.3 Retrieval Quality Explains Most of the Differences (RQ2)
+
+Across the seventeen retrieving systems (@fig:ret), accuracy tracks passage-level evidence recall almost linearly (Pearson r = 0.98) but not document-level recall (r = 0.67). Every system except GraphRAG had document recall above 0.90, yet the share of required facts in the retrieved passages ranged from 0.392 (GraphRAG) to 0.801 (hybrid) among the original architectures: returning the right report is not returning the page that holds the number. The multi-call systems kept evidence recall close to dense retrieval (0.639 to 0.705 against 0.693), and so their accuracy; faithfulness was 94.5% to 100%, so a wrong answer usually lacked its passage rather than inventing a figure.
+
+[[FIG:data/paper_assets/manuscript_figures/fig3_retrieval_vs_accuracy.png|15.0|Judge accuracy against passage-level evidence recall and document-level recall|Left: evidence recall; right: document recall. Each point is one system on the 83 core questions; the closed-book control is omitted because it retrieves nothing.|ret]]
+
+@fig:outcomes splits every core run into correct, wrong despite retrieved evidence, refused despite retrieved evidence, and evidence not retrieved. The last is the largest failure for every system; for the hybrid about 20% of core questions failed because the evidence never reached the generator and only a few percent after it did, in line with evaluating retrieval by its effect on the answer [@salemi2024] and with models' poor use of context not given in a usable form [@liu2024].
+
+[[FIG:data/paper_assets/final_figures/taxonomy.png|13.5|Outcome of each core question by system|Green: correct; orange: wrong although evidence was retrieved; purple: refused although evidence was retrieved; red: evidence not retrieved and answer not correct.|outcomes]]
+
+**Answer to RQ2.** Nearly all variation in accuracy between architectures is whether the answer-bearing passage reached the generator; passage-level evidence recall is the right measure, and document-level recall overstates retrieval quality.
+
+## 4.4 Accuracy by Source Type and Question Category
+
+By source (@fig:source, panel a), review-dataset and BRSR questions were easy for most retrieving systems: BM25 and the hybrid reached 91.3% on the datasets and most systems answered all four core BRSR questions. Annual reports were hard: the hybrid answered 58.1% of 43 such questions and no corrective, adaptive or agentic system exceeded 48.8%. Regulator questions lay between (hybrid 92.3%, Program-of-Thought 46.2%).
+
+[[FIG:data/paper_assets/manuscript_figures/fig4_accuracy_by_source.png|15.0|Judge accuracy by source type and by question category|(a) Source type; (b) question category. Numbers of core questions in brackets; rows ordered by overall accuracy.|source]]
+
+By category (@tab:category), multi-hop questions were weakest for every system (hybrid 60.0% of ten; GraphRAG none). BM25 answered 68.8% of factual questions against 31.2% for dense retrieval, reflecting the identifiers, abbreviations and exact phrases in such questions, while on numerical questions the order reversed (dense 71.4%, BM25 52.4%). Program-of-Thought did not improve on the dense passages it shares (66.7% against 71.4% on numerical questions), so its errors arose in selecting and extracting figures, which code execution cannot correct.
+
+[[TABLE:category|Judge accuracy (%) by question category on the 83 core questions|n = number of core questions in the category. (C) = control; (V) = labelled variant.]]
+
+## 4.5 Cost, Calls and Latency (RQ3)
+
+The efficiency columns of @tab:main_eff and @fig:cost show that, apart from GraphRAG (1.6 cents), one- or two-call systems cost 0.8 to 1.1 US cents per correct answer at list prices, BM25 cheapest (0.8) and the hybrid next (0.9). CRAG (about 16 calls per query) and Self-RAG (about 18) cost 1.5 and 1.9 cents without gaining accuracy, and the debate used about three times the tokens of a single call (23,346 per query) for 3.0 cents. Unloaded median latency was close to one second for single-call systems; the hybrid's 13.7 seconds is mainly the CPU cost of cross-encoding 32 pairs (Section 3.2) and should shrink on a GPU, and the LLM re-ranking variant took 27.2 seconds.
+
+[[FIG:data/paper_assets/manuscript_figures/fig5_cost_latency_vs_accuracy.png|15.0|Judge accuracy against cost per correct answer and median unloaded latency|Left: cost per correct answer in US cents; right: median latency in seconds on a logarithmic scale; 83 core questions.|cost]]
+
+**Answer to RQ3.** Extra reasoning calls did not raise accuracy; better retrieval did. The most accurate original design was among the cheapest per correct answer and paid only in latency, matching the cost-controlled view of agent evaluation [@kapoor2025].
+
+## 4.6 Robustness to Answer-Preserving Perturbations (RQ4)
+
+Judged by the LLM judge alone (@tab:adv, @fig:adv), every retrieving system appeared to lose sharply, almost entirely on the irrelevant-question suffix, where judge accuracy was 18.0% to 28.1% for all but Program-of-Thought (40.4%); Section 4.7 shows this is largely a grading artefact. Under audit-adjusted scoring, adversarial accuracy ranged from 38.5% (GraphRAG) to 72.2% (hybrid) and most paired drops were small. Only BM25's drop excluded zero, 11.5 points [6.2, 17.1], driven by the misleading hint ("a round number close to 100"), which cut its accuracy to 50.6%, presumably by changing its term-based ranking; its 16-passage variant kept the weakness (10.7 points), whereas the hybrid and re-ranking variants, whose final order comes from a model reading the whole question, lost 2.5 to 4.2 points with intervals including zero.
+
+[[TABLE:adv|Accuracy (%) on the 356 adversarial variants and paired drop relative to clean accuracy|Judge = LLM judge; Adjusted = key-match on the irrelevant variant and judge elsewhere; Strict = adjusted and no appended off-topic text (v2.0 answers). By-type columns are adjusted accuracy. Paired drop over the 89 base questions with 95% bootstrap interval.]]
+
+[[FIG:data/paper_assets/manuscript_figures/fig6_adversarial.png|15.0|Adversarial accuracy and paired drop by system|Left: accuracy under the LLM judge and under the audit-adjusted rule; right: paired drop from clean to adversarial accuracy with 95% intervals (black = interval excludes zero).|adv]]
+
+Strict accuracy shows a prompt weakness: under v2.0, 22.8% to 37.4% of every architecture's adversarial answers except the debate's carried appended text (usually the refusal sentence or a remark that the documents said nothing about France), putting strict accuracy 15 to 30 points below adjusted. The debate (52.2% strict, extra text in 15.7%) was the exception, consistent with its final adjudicating call rewriting the draft; Section 4.8 tests whether a revised prompt removes this.
+
+## 4.7 Validity of the Automatic Grading (RQ4)
+
+In the 150-run audit (@tab:validation) the judge agreed with the content labels on 90.0% of runs (κ = 0.80) and key-match on 96.0% (κ = 0.92), but on the 30 irrelevant-variant runs the judge agreed on only 60% against 100% for key-match, and every judge error there marked a correct answer wrong, typically one that also declined the side question. The adjusted rule agreed on 98.0% (κ = 0.96), an in-sample figure.
+
+[[TABLE:validation|Agreement between automatic scores and human labels|First audit: 150 runs of the main run, stratified by judge verdict and source type. Fresh sample: 60 new runs labelled blind. Agreement intervals are bootstrap intervals over rows.]]
+
+On the blind sample the adjusted rule agreed on 98.3% of 60 rows (κ = 0.96), as did key-match, and on all twelve rows outside the irrelevant variant the judge and the rule agreed perfectly. On the irrelevant variant the judge agreed on only 45.8% under v2.0 (κ = 0.10) and 87.5% under v2.1 (κ = 0.75), where answers no longer append a refusal: it penalises a correct answer accompanied by a refusal of an unrelated request. The answered-side-question flag agreed on 100% of v2.0 and 91.7% of v2.1 rows, and the off-topic-text flag on 75.0% and 95.8%; the weaker v2.0 figure is reported unadjusted, since any change would be tuned on the validation sample. One annotator labelled both small samples, so inter-annotator agreement is unknown; within that limit the results justify reporting key-match beside the judge, using the adjusted metric for robustness and never citing judge-only adversarial drops.
+
+**Answer to RQ4.** Most architectures were robust in content to answer-preserving perturbations, again governed by retrieval. The LLM judge alone could not be trusted to grade them, but a simple judge-free rule agreed with 98.3% of blind human labels.
+
+## 4.8 Pre-Registered Prompt Revision
+
+The pilot met all three criteria: trailing refusals fell from 65.7% to 6.2% of non-refusal answers, key-match rose 3.2 points for each pilot system and median length changed by 0.96 to 1.18 times, so v2.1 was frozen. On the full irrelevant-variant run (@tab:v21) the clean share (main answer correct, no off-topic text) rose from 13.7% to 58.0% across the eleven systems whose prompts changed, +44.3 points [37.3, 51.3], and off-topic text fell from 57.0% to 9.4% of runs. Paired by system and base question, every pooled change in clean share and off-topic text had Holm-adjusted p < 0.001 except the pre-registered clean flag (p = 0.625 and 0.534). Program-of-Thought and the closed-book model, whose prompts did not change, reproduced v2.0 exactly (p = 1.000), fixing the noise floor at zero.
+
+[[TABLE:v21|Prompt v2.0 against v2.1 on the irrelevant variant, by system (89 base questions; %)|Clean = adjusted-correct and no appended off-topic text (amended definition). Junk = trailing refusal, decline of the side question or "colleague" remark. * = prompt unchanged between versions (noise-floor control).]]
+
+Self-RAG did not follow: its adjusted irrelevant-variant accuracy fell from 58.4% to 7.9% because its support critic rejected the labelled general-knowledge sentence in 88 of 89 runs and substituted a refusal. Pooled over the eleven systems adjusted accuracy fell 3.3 points; excluding Self-RAG (post hoc, reported as such) it rose 1.5 points [0.6, 2.5]. The debate's clean share rose to 67.4%, but it answered the side question in only 6.7% of runs, consistent with its adjudicating call, whose prompt has no such rule, removing the sentence. On clean questions v2.1 changed judge accuracy by 0 to +2.9 points for the five systems tested (chosen in advance to span single-call, routed and multi-agent designs), none significant after correction; the only significant refusal change was −5.8 points for the debate (Holm p = 0.034). Under the pre-registered definitions, which count the mandated label as a decline, the clean share rose only 0.8 points; the gap is the effect of Amendment 2. The lesson concerns architecture: a prompt change that helped ten systems broke one whose self-verification enforced a stricter notion of support than the task needs, so such components must be tested on mixed requests.
+
+## 4.9 Generalisation: Second Generator and Held-Out Questions (RQ5)
+
+With gpt-oss-120b generating and Qwen judging (@tab:general), the hybrid (67.5%) and BM25 (65.1%) again led and the corrective and agentic systems again failed to beat dense retrieval; CRAG fell furthest (59.0% to 42.2%). The leading order did not depend on the generator or the judge's family.
+
+[[TABLE:general|Generalisation across generators and to the held-out extension (judge accuracy, %)|Second-generator run on clean questions only. Core 134 = original 83 + 51 extension core questions. n.r. = not run for that population.]]
+
+The extension was harder for every system, unevenly: dense-based systems lost 20 to 31 points (dense 65.1% to 35.3%, Adaptive-RAG 66.3% to 35.3%, debate 63.9% to 33.3%, HyDE 61.4% to 41.2%), BM25 six (68.7% to 62.7%). Scoped dense retrieval found evidence for 0.373 of the required facts and BM25 for 0.627, against 0.693 and 0.771 on the original set, because the extension leans on exact identifiers, names and table labels. Turning scoping off on the extension cut BM25's evidence recall from 0.627 to 0.451 and document recall from 1.000 to 0.667, confirming that the scoping layer matters. Over the 134 combined core questions the hybrid (68.7%) was significantly more accurate than every multi-call architecture after Holm correction, for example by 20.1 points over CRAG, 15.7 over Self-RAG and 16.4 over the debate.
+
+## 4.10 Error Analysis and Labelled Variants (RQ5)
+
+**Where errors come from.** Tracing all 189 evidence groups of the 134 core questions through the 16-passage hybrid (@tab:failures), 146 reached the generator; of the 43 that did not, 24 were in the 64-candidate pool but ranked below 16th by the cross-encoder, 16 were in one retriever's top 200 but not the pool, and only 3 were absent from both top-200 lists. Forty-two of the 43 were numeric facts and 23 came from annual reports, so the bottleneck was ordering candidates already found, not finding them.
+
+[[TABLE:failures|Stage at which evidence groups were lost (134 core questions, hybrid with 16 passages)|Of the 43 missed groups, 42 are numeric facts; by source, 23 annual report, 13 review dataset and 7 regulator.]]
+
+**Offline retrieval studies** (@tab:retrieval_studies), free except LLM re-ranking and screened by the development-then-test rule, showed that keeping 16 rather than 8 passages raised evidence recall from 0.801 to 0.898 (the two 16-passage variants), a larger pool alone did not help consistently, and a context-header index (company, document type and year prefixed before embedding) added nothing once scoping was on and was not adopted. One LLM re-ranking call over a 64-pool helped most: evidence recall at eight passages rose from 0.807 to 0.964 on the original questions (development 0.983, test 0.954) and from 0.598 to 0.794 on the extension, never used in its design.
+
+[[TABLE:retrieval_studies|Offline retrieval studies: passage-level evidence recall|All studies use the shared scoping layer and the original 83 core questions (all / development / test) or the 51 extension questions. Rows marked (variant) were run end to end as labelled variants.]]
+
+**End-to-end variants.** The LLM re-ranking variant answered 85.5% of the original core questions [77.1, 92.8] and 83.6% of the 134 combined [76.9, 89.6], with 2.4% refusals, 89.2% key-match and 98.0% faithfulness. It beat the published hybrid by 10.8 points on 83 questions and 14.9 on 134 (Holm p = 0.029 and 0.031) and every original architecture; its 8.4-point lead over 16-passage BM25 (p = 0.078) was not significant. It kept 84.0% adjusted adversarial accuracy with a paired drop of 2.5 points [−2.0, 7.3]. Its extra call reads about 55,000 input tokens of a cheaper model, giving 1.6 cents per correct answer and a 27.2-second median latency, and in 5 of 103 clean runs the ranking could not be parsed and the cross-encoder order was used.
+
+Caveats stay visible: the re-ranker shares a model family with the judge (though it only retrieves and never sees the gold answer), its prompt was designed after the failure analysis on the original questions (so the extension is the cleaner confirmation), and because variants change calls, pool or passages they are reported beside, not inside, the controlled ranking. GraphRAG-scoped and RAPTOR leaf-pref each raised core accuracy to 56.6% (from 34.9% and 47.0%), but only on questions naming a dataset or regulator; on annual-report questions they returned the same passages and scores as the originals (@fig:variants).
+
+[[FIG:data/paper_assets/final_figures/variants_before_after.png|15.0|Core accuracy of the original and fixed structural systems by source type|Left: GraphRAG† and GraphRAG-scoped†; right: RAPTOR and RAPTOR leaf-pref.|variants]]
+
+**Answer to RQ5.** The conclusions held with a second generator and on held-out questions, though the extension favours lexical matching. The remaining errors lay in ordering already-retrieved numeric evidence in annual reports, and a model-based re-ranker recovered most of them.
+
+## 4.11 What the Superseded Protocol Got Wrong
+
+The first protocol, before the controls of Section 3.3.5, gave a misleading picture (re-scored offline on the 40 development questions with key-match and numeric tolerance, without regenerating answers). Each architecture had its own prompt and refusal rates ranged from 35.0% (debate) to 69.5% (GraphRAG). Adaptive-RAG led with 57.5% against 42.5% for dense retrieval, but entirely from the questions it answered without retrieval (100% against 44.4% on nine); on the 27 single-hop questions it retrieved for, both scored 48.1%. Four other defects were fixed: the judge saw only the first 6,000 characters of context (about 1.7 of 8 passages), precision used passages against document-level labels and was capped at one-eighth, one adversarial type contradicted its gold answer, and the GraphRAG index omitted every relevant source of 19 of the 35 development questions needing retrieval. Without a shared abstention policy, comparing architectures becomes comparing prompts.
+
+## 4.12 Validation of the Results against the Standards Followed
+
+**Verification (IEEE Std 1012, ISO/IEC/IEEE 29119).** A script found every evidence string of both gold sets in its cited document before any run, and every extension evidence group lies in one passage. The two unchanged-prompt controls reproduced v2.0 exactly in the v2.1 run, so the harness is deterministic where it should be. Every number comes from an analysis script over the run records, and an automated check compared the manuscript's numbers with the result files; the only values not from result files are the DocFinQA context length (quoted from its paper), the 12,317-run total (a sum of file totals) and the approximate 55,000 input tokens of the re-ranking call.
+
+**Validation (IEEE Std 1012).** The adversarial correctness measure was validated against blind human labels (98.3%, κ = 0.96), the closed-book control showed no memorisation (4.8%), and the extension and second generator confirmed the main conclusions.
+
+**Quality (ISO/IEC 25010) and numeric correctness (IEEE Std 754).** @tab:main_eff reports correctness (accuracy, key-match), appropriateness (refusal, faithfulness), time behaviour (latency) and resource utilisation (calls, tokens, cost), and @tab:adv fault tolerance (adversarial drop), for every system. Numeric answers were compared within a relative tolerance in double precision, and all intervals use fixed seeds so they reproduce exactly.
+
+## 4.13 Discussion
+
+First, the results qualify the case for elaborate architectures on financial documents. Corrective, reflective, adaptive and debate designs reported gains over plain baselines [@asai2024; @yan2024; @jeong2024; @du2024], but under a shared retriever, prompt and generator none beat its own first-stage retriever here, mostly because their critics refused answerable questions. This agrees with simple baselines matching complex agents once cost is counted [@kapoor2025] and suggests that part of the published gains reflects the confounds removed here.
+
+Second, the decisive component is ranking. Accuracy followed passage-level evidence recall, and the remaining losses lay in ranking candidates already found, putting the financial-domain emphasis on chunk enrichment, hybrid search and re-ranking [@setty2024; @kim2025; @dadopoulos2025] on a quantitative footing and supporting LLM re-rankers [@sun2023] where the needed passage is one of several near-identical tables. RAPTOR and GraphRAG were designed for synthesis across many passages [@sarthi2024; @edge2024], whereas disclosure questions mostly need one exact figure that a summary is likely to omit.
+
+Third, evaluation choices changed conclusions as much as architecture did. A judge agreeing with humans on 90% of ordinary runs agreed on fewer than half of those where a correct answer came with a declined side request, so judge-only robustness would have overstated every system's fragility, a domain case of known judge biases [@wang2024; @panickssery2024] that supports pairing a judge with a judge-free check and a human sample [@saadfalcon2023]. For Indian financial institutions, regulators and analytics firms this means: start from a hybrid retriever with a strong re-ranker and entity scoping and improve the ranking stage rather than add reasoning calls; fix the abstention policy before comparing systems; and test self-verification components on compound requests.
+
+**Summary.** Under shared controls the hybrid retriever with a cross-encoder was the most accurate original architecture at one of the lowest costs, and no multi-call design improved on its own retriever. Passage-level evidence recall explained almost all accuracy differences, robustness was largely a property of retrieval once a judge that penalised correct answers to compound questions was corrected, a pre-registered prompt revision helped ten systems and broke one, the conclusions held with a second generator and held-out questions, and one LLM re-ranking call raised accuracy to 85.5%.

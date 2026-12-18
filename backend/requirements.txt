@@ -1,0 +1,2 @@
+# See ../requirements.txt (single source of truth; the older list here had packages the code does not use).
+-r ../requirements.txt

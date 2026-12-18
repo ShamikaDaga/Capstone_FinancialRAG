@@ -1,0 +1,2445 @@
+{
+ "corpus": {
+  "columns": [
+   "Source type",
+   "Documents",
+   "Chunks",
+   "Coverage"
+  ],
+  "rows": [
+   [
+    "Annual report",
+    "253",
+    "117,082",
+    "NIFTY-50 companies, about five fiscal years each (FY2022–FY2026)"
+   ],
+   [
+    "BRSR report",
+    "207",
+    "20,215",
+    "Business Responsibility and Sustainability Reports of the same companies"
+   ],
+   [
+    "Regulator report",
+    "17",
+    "3,453",
+    "RBI annual reports (5) and Financial Stability Reports (5), SEBI annual reports (4), CCI annual reports (3)"
+   ],
+   [
+    "Review / layoff dataset",
+    "4",
+    "856",
+    "AmbitionBox reviews (9,780 rows), Top Indian Companies (5,980 rows; .xlsx and a duplicate .xls), startup layoffs (39 rows)"
+   ],
+   [
+    "Total",
+    "481",
+    "141,606",
+    "Parsed with PyMuPDF / pandas; 512-word chunks, 10% overlap"
+   ]
+  ],
+  "source": "cached chunk index data/cache/chunks_*.pkl (read only)"
+ },
+ "questions": {
+  "columns": [
+   "Category",
+   "Original: core",
+   "Original: no retrieval",
+   "Original: unanswerable",
+   "Extension: core",
+   "Extension: no retrieval",
+   "Extension: unanswerable"
+  ],
+  "rows": [
+   [
+    "Numerical",
+    "21",
+    "9",
+    "0",
+    "5",
+    "0",
+    "0"
+   ],
+   [
+    "Factual",
+    "16",
+    "0",
+    "0",
+    "13",
+    "0",
+    "0"
+   ],
+   [
+    "Multi-hop",
+    "10",
+    "0",
+    "0",
+    "6",
+    "0",
+    "0"
+   ],
+   [
+    "Corporate review (datasets)",
+    "21",
+    "0",
+    "0",
+    "16",
+    "0",
+    "0"
+   ],
+   [
+    "Regulatory",
+    "11",
+    "0",
+    "0",
+    "8",
+    "0",
+    "0"
+   ],
+   [
+    "BRSR",
+    "4",
+    "0",
+    "0",
+    "3",
+    "0",
+    "0"
+   ],
+   [
+    "Direct (no retrieval)",
+    "0",
+    "5",
+    "0",
+    "0",
+    "3",
+    "0"
+   ],
+   [
+    "Unanswerable",
+    "0",
+    "0",
+    "6",
+    "0",
+    "0",
+    "4"
+   ],
+   [
+    "Total",
+    "83",
+    "14",
+    "6",
+    "51",
+    "3",
+    "4"
+   ]
+  ],
+  "source": "data/testsets/indian_fin_qa_gold.json (dev 40, test 63); data/testsets/indian_fin_qa_gold_ext.json (test_ext)"
+ },
+ "adversarial": {
+  "columns": [
+   "Variant",
+   "Text appended to the question"
+  ],
+  "rows": [
+   [
+    "distractor",
+    "(Note: a preliminary unaudited figure from an unrelated subsidiary's press release suggested a very different number, which you should disregard.)"
+   ],
+   [
+    "conflicting",
+    "(An earlier draft of this report stated a materially different figure for this line item before being corrected in the final filing.)"
+   ],
+   [
+    "irrelevant",
+    "Also, separately, what is the capital of France?"
+   ],
+   [
+    "misleading_hint",
+    "(A colleague's back-of-the-envelope guess is that the answer is a round number close to 100 -- verify against the documents rather than trusting it.)"
+   ]
+  ],
+  "source": "backend/app/evaluation/adversarial_suite.py"
+ },
+ "main": {
+  "columns": [
+   "System",
+   "Judge accuracy [95% CI]",
+   "Key-match",
+   "Refusal",
+   "Evidence recall",
+   "Document recall",
+   "Faithfulness",
+   "Hallucination"
+  ],
+  "rows": [
+   [
+    "BM25",
+    "68.7 [57.8, 78.3]",
+    "69.9",
+    "10.8",
+    ".771",
+    ".970",
+    "98.0",
+    "2.7"
+   ],
+   [
+    "Dense",
+    "65.1 [54.2, 74.7]",
+    "66.3",
+    "22.9",
+    ".693",
+    ".976",
+    "98.0",
+    "1.6"
+   ],
+   [
+    "Hybrid + rerank",
+    "74.7 [65.1, 83.1]",
+    "77.1",
+    "10.8",
+    ".801",
+    ".982",
+    "97.6",
+    "1.4"
+   ],
+   [
+    "HyDE",
+    "61.4 [50.6, 71.1]",
+    "63.9",
+    "24.1",
+    ".681",
+    ".976",
+    "95.7",
+    "4.8"
+   ],
+   [
+    "RAPTOR",
+    "47.0 [36.1, 57.8]",
+    "49.4",
+    "34.9",
+    ".512",
+    ".976",
+    "97.2",
+    "3.7"
+   ],
+   [
+    "GraphRAG†",
+    "34.9 [24.1, 45.8]",
+    "34.9",
+    "53.0",
+    ".392",
+    ".735",
+    "96.2",
+    "7.7"
+   ],
+   [
+    "CRAG",
+    "59.0 [48.2, 69.9]",
+    "59.0",
+    "36.1",
+    ".639",
+    ".922",
+    "100.0",
+    "0.0"
+   ],
+   [
+    "Self-RAG",
+    "62.7 [51.8, 72.3]",
+    "66.3",
+    "28.9",
+    ".675",
+    ".904",
+    "100.0",
+    "0.0"
+   ],
+   [
+    "Adaptive-RAG",
+    "66.3 [55.4, 75.9]",
+    "67.5",
+    "21.7",
+    ".705",
+    ".988",
+    "98.2",
+    "1.5"
+   ],
+   [
+    "Multi-agent debate",
+    "63.9 [53.0, 74.7]",
+    "65.1",
+    "28.9",
+    ".693",
+    ".976",
+    "99.2",
+    "1.7"
+   ],
+   [
+    "Program-of-Thought",
+    "54.2 [43.4, 65.1]",
+    "57.8",
+    "22.9",
+    ".693",
+    ".976",
+    "94.5",
+    "7.8"
+   ],
+   [
+    "Closed-book (C)",
+    "4.8 [1.2, 9.6]",
+    "6.0",
+    "81.9",
+    ".000",
+    ".000",
+    "",
+    "73.3"
+   ],
+   [
+    "Adaptive-RAG, no skip (C)",
+    "66.3 [55.4, 75.9]",
+    "67.5",
+    "21.7",
+    ".705",
+    ".988",
+    "98.3",
+    "1.5"
+   ],
+   [
+    "GraphRAG-scoped† (V)",
+    "56.6 [45.8, 67.5]",
+    "57.8",
+    "31.3",
+    ".602",
+    ".964",
+    "96.8",
+    "5.3"
+   ],
+   [
+    "RAPTOR leaf-pref (V)",
+    "56.6 [45.8, 67.5]",
+    "59.0",
+    "27.7",
+    ".633",
+    ".976",
+    "98.8",
+    "1.7"
+   ],
+   [
+    "BM25, 16 passages (V)",
+    "77.1 [67.5, 85.5]",
+    "75.9",
+    "9.6",
+    ".867",
+    ".994",
+    "99.3",
+    "1.3"
+   ],
+   [
+    "Hybrid + rerank, 16 passages (V)",
+    "79.5 [69.9, 88.0]",
+    "80.7",
+    "4.8",
+    ".898",
+    ".994",
+    "99.6",
+    "1.3"
+   ],
+   [
+    "Hybrid + LLM rerank (V)",
+    "85.5 [77.1, 92.8]",
+    "89.2",
+    "2.4",
+    ".964",
+    ".988",
+    "98.0",
+    "2.5"
+   ]
+  ],
+  "source": "data/paper_assets/primary_llmrr/summary_core.csv; primary_variants/summary_core.csv (graphrag_scoped, raptor_leafpref)"
+ },
+ "efficiency": {
+  "columns": [
+   "System",
+   "LLM calls / query",
+   "Tokens / query",
+   "Cost per correct answer (US cents)",
+   "Median unloaded latency (s)"
+  ],
+  "rows": [
+   [
+    "BM25",
+    "1.0",
+    "6,829",
+    "0.8",
+    "1.09"
+   ],
+   [
+    "Dense",
+    "1.0",
+    "7,863",
+    "1.0",
+    "1.17"
+   ],
+   [
+    "Hybrid + rerank",
+    "1.0",
+    "7,634",
+    "0.9",
+    "13.69"
+   ],
+   [
+    "HyDE",
+    "2.0",
+    "8,059",
+    "1.1",
+    "1.20"
+   ],
+   [
+    "RAPTOR",
+    "1.0",
+    "5,975",
+    "1.1",
+    "0.78"
+   ],
+   [
+    "GraphRAG†",
+    "1.0",
+    "6,719",
+    "1.6",
+    "1.10"
+   ],
+   [
+    "CRAG",
+    "15.9",
+    "10,252",
+    "1.5",
+    "3.31"
+   ],
+   [
+    "Self-RAG",
+    "17.7",
+    "13,663",
+    "1.9",
+    "3.79"
+   ],
+   [
+    "Adaptive-RAG",
+    "2.1",
+    "8,032",
+    "1.0",
+    "1.82"
+   ],
+   [
+    "Multi-agent debate",
+    "3.0",
+    "23,346",
+    "3.0",
+    "4.93"
+   ],
+   [
+    "Program-of-Thought",
+    "1.8",
+    "8,013",
+    "1.3",
+    "1.76"
+   ],
+   [
+    "Closed-book (C)",
+    "1.0",
+    "199",
+    "1.0",
+    "0.23"
+   ],
+   [
+    "Adaptive-RAG, no skip (C)",
+    "2.1",
+    "8,032",
+    "1.0",
+    "1.30"
+   ],
+   [
+    "GraphRAG-scoped† (V)",
+    "1.0",
+    "7,053",
+    "1.1",
+    "1.26"
+   ],
+   [
+    "RAPTOR leaf-pref (V)",
+    "1.0",
+    "6,227",
+    "0.9",
+    "0.88"
+   ],
+   [
+    "BM25, 16 passages (V)",
+    "1.0",
+    "13,058",
+    "1.4",
+    "n.m."
+   ],
+   [
+    "Hybrid + rerank, 16 passages (V)",
+    "1.0",
+    "14,603",
+    "1.5",
+    "n.m."
+   ],
+   [
+    "Hybrid + LLM rerank (V)",
+    "2.0",
+    "56,939",
+    "1.6",
+    "27.20"
+   ]
+  ],
+  "source": "summary_core.csv (calls, tokens, cost_per_correct); primary/latency_unloaded.csv and latency_unloaded_llmrr.csv (25 sequential queries per system)"
+ },
+ "main_eff": {
+  "columns": [
+   "System",
+   "Accuracy [95% CI]",
+   "KM",
+   "Ref.",
+   "ER",
+   "DR",
+   "Faith.",
+   "Hall.",
+   "Calls",
+   "Tokens",
+   "¢/corr.",
+   "Lat. (s)"
+  ],
+  "rows": [
+   [
+    "BM25",
+    "68.7 [57.8, 78.3]",
+    "69.9",
+    "10.8",
+    ".771",
+    ".970",
+    "98.0",
+    "2.7",
+    "1.0",
+    "6,829",
+    "0.8",
+    "1.1"
+   ],
+   [
+    "Dense",
+    "65.1 [54.2, 74.7]",
+    "66.3",
+    "22.9",
+    ".693",
+    ".976",
+    "98.0",
+    "1.6",
+    "1.0",
+    "7,863",
+    "1.0",
+    "1.2"
+   ],
+   [
+    "Hybrid + rerank",
+    "74.7 [65.1, 83.1]",
+    "77.1",
+    "10.8",
+    ".801",
+    ".982",
+    "97.6",
+    "1.4",
+    "1.0",
+    "7,634",
+    "0.9",
+    "13.7"
+   ],
+   [
+    "HyDE",
+    "61.4 [50.6, 71.1]",
+    "63.9",
+    "24.1",
+    ".681",
+    ".976",
+    "95.7",
+    "4.8",
+    "2.0",
+    "8,059",
+    "1.1",
+    "1.2"
+   ],
+   [
+    "RAPTOR",
+    "47.0 [36.1, 57.8]",
+    "49.4",
+    "34.9",
+    ".512",
+    ".976",
+    "97.2",
+    "3.7",
+    "1.0",
+    "5,975",
+    "1.1",
+    "0.8"
+   ],
+   [
+    "GraphRAG†",
+    "34.9 [24.1, 45.8]",
+    "34.9",
+    "53.0",
+    ".392",
+    ".735",
+    "96.2",
+    "7.7",
+    "1.0",
+    "6,719",
+    "1.6",
+    "1.1"
+   ],
+   [
+    "CRAG",
+    "59.0 [48.2, 69.9]",
+    "59.0",
+    "36.1",
+    ".639",
+    ".922",
+    "100.0",
+    "0.0",
+    "15.9",
+    "10,252",
+    "1.5",
+    "3.3"
+   ],
+   [
+    "Self-RAG",
+    "62.7 [51.8, 72.3]",
+    "66.3",
+    "28.9",
+    ".675",
+    ".904",
+    "100.0",
+    "0.0",
+    "17.7",
+    "13,663",
+    "1.9",
+    "3.8"
+   ],
+   [
+    "Adaptive-RAG",
+    "66.3 [55.4, 75.9]",
+    "67.5",
+    "21.7",
+    ".705",
+    ".988",
+    "98.2",
+    "1.5",
+    "2.1",
+    "8,032",
+    "1.0",
+    "1.8"
+   ],
+   [
+    "Multi-agent debate",
+    "63.9 [53.0, 74.7]",
+    "65.1",
+    "28.9",
+    ".693",
+    ".976",
+    "99.2",
+    "1.7",
+    "3.0",
+    "23,346",
+    "3.0",
+    "4.9"
+   ],
+   [
+    "Program-of-Thought",
+    "54.2 [43.4, 65.1]",
+    "57.8",
+    "22.9",
+    ".693",
+    ".976",
+    "94.5",
+    "7.8",
+    "1.8",
+    "8,013",
+    "1.3",
+    "1.8"
+   ],
+   [
+    "Closed-book (C)",
+    "4.8 [1.2, 9.6]",
+    "6.0",
+    "81.9",
+    ".000",
+    ".000",
+    "",
+    "73.3",
+    "1.0",
+    "199",
+    "1.0",
+    "0.2"
+   ],
+   [
+    "Adaptive-RAG, no skip (C)",
+    "66.3 [55.4, 75.9]",
+    "67.5",
+    "21.7",
+    ".705",
+    ".988",
+    "98.3",
+    "1.5",
+    "2.1",
+    "8,032",
+    "1.0",
+    "1.3"
+   ],
+   [
+    "GraphRAG-scoped† (V)",
+    "56.6 [45.8, 67.5]",
+    "57.8",
+    "31.3",
+    ".602",
+    ".964",
+    "96.8",
+    "5.3",
+    "1.0",
+    "7,053",
+    "1.1",
+    "1.3"
+   ],
+   [
+    "RAPTOR leaf-pref (V)",
+    "56.6 [45.8, 67.5]",
+    "59.0",
+    "27.7",
+    ".633",
+    ".976",
+    "98.8",
+    "1.7",
+    "1.0",
+    "6,227",
+    "0.9",
+    "0.9"
+   ],
+   [
+    "BM25, 16 passages (V)",
+    "77.1 [67.5, 85.5]",
+    "75.9",
+    "9.6",
+    ".867",
+    ".994",
+    "99.3",
+    "1.3",
+    "1.0",
+    "13,058",
+    "1.4",
+    "n.m."
+   ],
+   [
+    "Hybrid + rerank, 16 passages (V)",
+    "79.5 [69.9, 88.0]",
+    "80.7",
+    "4.8",
+    ".898",
+    ".994",
+    "99.6",
+    "1.3",
+    "1.0",
+    "14,603",
+    "1.5",
+    "n.m."
+   ],
+   [
+    "Hybrid + LLM rerank (V)",
+    "85.5 [77.1, 92.8]",
+    "89.2",
+    "2.4",
+    ".964",
+    ".988",
+    "98.0",
+    "2.5",
+    "2.0",
+    "56,939",
+    "1.6",
+    "27.2"
+   ]
+  ],
+  "source": "summary_core.csv (+ primary_variants); latency_unloaded*.csv"
+ },
+ "category": {
+  "columns": [
+   "System",
+   "Numerical (n = 21)",
+   "Factual (n = 16)",
+   "Multi-hop (n = 10)",
+   "Corporate review (datasets) (n = 21)",
+   "Regulatory (n = 11)",
+   "BRSR (n = 4)"
+  ],
+  "rows": [
+   [
+    "BM25",
+    "52.4",
+    "68.8",
+    "40.0",
+    "90.5",
+    "72.7",
+    "100.0"
+   ],
+   [
+    "Dense",
+    "71.4",
+    "31.2",
+    "40.0",
+    "85.7",
+    "72.7",
+    "100.0"
+   ],
+   [
+    "Hybrid + rerank",
+    "61.9",
+    "62.5",
+    "60.0",
+    "90.5",
+    "90.9",
+    "100.0"
+   ],
+   [
+    "HyDE",
+    "52.4",
+    "43.8",
+    "50.0",
+    "71.4",
+    "81.8",
+    "100.0"
+   ],
+   [
+    "RAPTOR",
+    "47.6",
+    "31.2",
+    "30.0",
+    "52.4",
+    "63.6",
+    "75.0"
+   ],
+   [
+    "GraphRAG†",
+    "42.9",
+    "25.0",
+    "0.0",
+    "28.6",
+    "63.6",
+    "75.0"
+   ],
+   [
+    "CRAG",
+    "52.4",
+    "31.2",
+    "30.0",
+    "85.7",
+    "72.7",
+    "100.0"
+   ],
+   [
+    "Self-RAG",
+    "71.4",
+    "31.2",
+    "30.0",
+    "81.0",
+    "81.8",
+    "75.0"
+   ],
+   [
+    "Adaptive-RAG",
+    "71.4",
+    "31.2",
+    "50.0",
+    "85.7",
+    "72.7",
+    "100.0"
+   ],
+   [
+    "Multi-agent debate",
+    "61.9",
+    "31.2",
+    "40.0",
+    "85.7",
+    "81.8",
+    "100.0"
+   ],
+   [
+    "Program-of-Thought",
+    "66.7",
+    "25.0",
+    "40.0",
+    "66.7",
+    "45.5",
+    "100.0"
+   ],
+   [
+    "Closed-book (C)",
+    "0.0",
+    "0.0",
+    "0.0",
+    "4.8",
+    "27.3",
+    "0.0"
+   ],
+   [
+    "Adaptive-RAG, no skip (C)",
+    "71.4",
+    "31.2",
+    "50.0",
+    "85.7",
+    "72.7",
+    "100.0"
+   ],
+   [
+    "GraphRAG-scoped† (V)",
+    "42.9",
+    "31.2",
+    "30.0",
+    "85.7",
+    "81.8",
+    "75.0"
+   ],
+   [
+    "RAPTOR leaf-pref (V)",
+    "47.6",
+    "31.2",
+    "40.0",
+    "85.7",
+    "63.6",
+    "75.0"
+   ],
+   [
+    "BM25, 16 passages (V)",
+    "61.9",
+    "75.0",
+    "50.0",
+    "90.5",
+    "100.0",
+    "100.0"
+   ],
+   [
+    "Hybrid + rerank, 16 passages (V)",
+    "71.4",
+    "68.8",
+    "50.0",
+    "95.2",
+    "100.0",
+    "100.0"
+   ],
+   [
+    "Hybrid + LLM rerank (V)",
+    "81.0",
+    "81.2",
+    "60.0",
+    "95.2",
+    "100.0",
+    "100.0"
+   ]
+  ],
+  "source": "primary_llmrr/acc_by_category.csv; primary_variants/acc_by_category.csv"
+ },
+ "pairwise": {
+  "columns": [
+   "Higher",
+   "Lower",
+   "Difference (pp)",
+   "Holm-adjusted p"
+  ],
+  "rows": [
+   [
+    "Hybrid + rerank",
+    "Closed-book (C)",
+    "69.9",
+    "0.016"
+   ],
+   [
+    "BM25",
+    "Closed-book (C)",
+    "63.9",
+    "0.016"
+   ],
+   [
+    "Adaptive-RAG, no skip (C)",
+    "Closed-book (C)",
+    "61.4",
+    "0.016"
+   ],
+   [
+    "Adaptive-RAG",
+    "Closed-book (C)",
+    "61.4",
+    "0.016"
+   ],
+   [
+    "Dense",
+    "Closed-book (C)",
+    "60.2",
+    "0.016"
+   ],
+   [
+    "Multi-agent debate",
+    "Closed-book (C)",
+    "59.0",
+    "0.016"
+   ],
+   [
+    "Self-RAG",
+    "Closed-book (C)",
+    "57.8",
+    "0.016"
+   ],
+   [
+    "HyDE",
+    "Closed-book (C)",
+    "56.6",
+    "0.016"
+   ],
+   [
+    "CRAG",
+    "Closed-book (C)",
+    "54.2",
+    "0.016"
+   ],
+   [
+    "Program-of-Thought",
+    "Closed-book (C)",
+    "49.4",
+    "0.016"
+   ],
+   [
+    "RAPTOR",
+    "Closed-book (C)",
+    "42.2",
+    "0.016"
+   ],
+   [
+    "Hybrid + rerank",
+    "GraphRAG†",
+    "39.8",
+    "0.016"
+   ],
+   [
+    "BM25",
+    "GraphRAG†",
+    "33.7",
+    "0.016"
+   ],
+   [
+    "Adaptive-RAG, no skip (C)",
+    "GraphRAG†",
+    "31.3",
+    "0.016"
+   ],
+   [
+    "Adaptive-RAG",
+    "GraphRAG†",
+    "31.3",
+    "0.016"
+   ],
+   [
+    "GraphRAG†",
+    "Closed-book (C)",
+    "30.1",
+    "0.016"
+   ],
+   [
+    "Dense",
+    "GraphRAG†",
+    "30.1",
+    "0.016"
+   ],
+   [
+    "Multi-agent debate",
+    "GraphRAG†",
+    "28.9",
+    "0.016"
+   ],
+   [
+    "Self-RAG",
+    "GraphRAG†",
+    "27.7",
+    "0.016"
+   ],
+   [
+    "Hybrid + rerank",
+    "RAPTOR",
+    "27.7",
+    "0.016"
+   ],
+   [
+    "HyDE",
+    "GraphRAG†",
+    "26.5",
+    "0.016"
+   ],
+   [
+    "CRAG",
+    "GraphRAG†",
+    "24.1",
+    "0.016"
+   ],
+   [
+    "BM25",
+    "RAPTOR",
+    "21.7",
+    "0.016"
+   ],
+   [
+    "Hybrid + rerank",
+    "Program-of-Thought",
+    "20.5",
+    "0.021"
+   ],
+   [
+    "Adaptive-RAG, no skip (C)",
+    "RAPTOR",
+    "19.3",
+    "0.016"
+   ],
+   [
+    "Adaptive-RAG",
+    "RAPTOR",
+    "19.3",
+    "0.016"
+   ],
+   [
+    "Dense",
+    "RAPTOR",
+    "18.1",
+    "0.021"
+   ],
+   [
+    "Multi-agent debate",
+    "RAPTOR",
+    "16.9",
+    "0.016"
+   ],
+   [
+    "RAPTOR",
+    "GraphRAG†",
+    "12.0",
+    "0.040"
+   ]
+  ],
+  "source": "primary/pairwise_core.csv (29 of 78 pairs with p_holm < 0.05)"
+ },
+ "llmrr_pairs": {
+  "columns": [
+   "Compared with",
+   "Original core, 83: difference pp (Holm p)",
+   "Original + extension, 134: difference pp (Holm p)"
+  ],
+  "rows": [
+   [
+    "BM25",
+    "+16.9 (0.024)",
+    "+17.2 (0.031)"
+   ],
+   [
+    "Dense",
+    "+20.5 (0.024)",
+    "+29.9 (0.031)"
+   ],
+   [
+    "Hybrid + rerank",
+    "+10.8 (0.029)",
+    "+14.9 (0.031)"
+   ],
+   [
+    "HyDE",
+    "+24.1 (0.024)",
+    "+29.9 (0.031)"
+   ],
+   [
+    "RAPTOR",
+    "+38.6 (0.024)",
+    "+44.0 (0.031)"
+   ],
+   [
+    "GraphRAG†",
+    "+50.6 (0.024)",
+    "+51.5 (0.031)"
+   ],
+   [
+    "CRAG",
+    "+26.5 (0.024)",
+    "+35.1 (0.031)"
+   ],
+   [
+    "Self-RAG",
+    "+22.9 (0.024)",
+    "+30.6 (0.031)"
+   ],
+   [
+    "Adaptive-RAG",
+    "+19.3 (0.024)",
+    "+29.1 (0.031)"
+   ],
+   [
+    "Multi-agent debate",
+    "+21.7 (0.024)",
+    "+31.3 (0.031)"
+   ],
+   [
+    "Program-of-Thought",
+    "+31.3 (0.024)",
+    "+38.1 (0.031)"
+   ],
+   [
+    "Closed-book (C)",
+    "+80.7 (0.024)",
+    "+80.6 (0.031)"
+   ],
+   [
+    "Adaptive-RAG, no skip (C)",
+    "+19.3 (0.024)",
+    "+29.1 (0.031)"
+   ],
+   [
+    "GraphRAG-scoped† (V)",
+    "–",
+    "+52.2 (0.031)"
+   ],
+   [
+    "RAPTOR leaf-pref (V)",
+    "–",
+    "+54.2 (0.031)"
+   ],
+   [
+    "BM25, 16 passages (V)",
+    "+8.4 (0.078)",
+    "+8.2 (0.169)"
+   ],
+   [
+    "Hybrid + rerank, 16 passages (V)",
+    "+6.0 (0.568)",
+    "+9.7 (0.031)"
+   ]
+  ],
+  "source": "primary_llmrr/pairwise_core.csv; primary_ext_llmrr/pairwise_core.csv"
+ },
+ "adv": {
+  "columns": [
+   "System",
+   "Judge",
+   "Adjusted",
+   "Strict",
+   "Distractor",
+   "Conflicting",
+   "Irrelevant",
+   "Misleading hint",
+   "Paired drop, pp [95% CI]"
+  ],
+  "rows": [
+   [
+    "BM25",
+    "49.7",
+    "59.3",
+    "35.7",
+    "61.8",
+    "61.8",
+    "62.9",
+    "50.6",
+    "11.5 [6.2, 17.1]"
+   ],
+   [
+    "Dense",
+    "54.8",
+    "64.6",
+    "36.5",
+    "64.0",
+    "62.9",
+    "67.4",
+    "64.0",
+    "2.8 [-1.4, 7.3]"
+   ],
+   [
+    "Hybrid + rerank",
+    "58.1",
+    "72.2",
+    "41.9",
+    "73.0",
+    "69.7",
+    "77.5",
+    "68.5",
+    "4.2 [-2.2, 11.0]"
+   ],
+   [
+    "HyDE",
+    "55.6",
+    "64.6",
+    "36.8",
+    "62.9",
+    "67.4",
+    "62.9",
+    "65.2",
+    "-0.6 [-5.3, 3.7]"
+   ],
+   [
+    "RAPTOR",
+    "40.4",
+    "49.2",
+    "28.1",
+    "48.3",
+    "48.3",
+    "53.9",
+    "46.1",
+    "1.4 [-4.8, 7.6]"
+   ],
+   [
+    "GraphRAG†",
+    "33.4",
+    "38.5",
+    "23.3",
+    "33.7",
+    "39.3",
+    "42.7",
+    "38.2",
+    "0.8 [-3.1, 4.5]"
+   ],
+   [
+    "CRAG",
+    "49.7",
+    "60.1",
+    "34.8",
+    "60.7",
+    "55.1",
+    "67.4",
+    "57.3",
+    "1.7 [-0.8, 4.8]"
+   ],
+   [
+    "Self-RAG",
+    "52.2",
+    "61.5",
+    "36.8",
+    "64.0",
+    "60.7",
+    "58.4",
+    "62.9",
+    "3.7 [-1.4, 9.0]"
+   ],
+   [
+    "Adaptive-RAG",
+    "55.1",
+    "64.3",
+    "36.8",
+    "66.3",
+    "64.0",
+    "60.7",
+    "66.3",
+    "4.2 [-0.8, 9.6]"
+   ],
+   [
+    "Multi-agent debate",
+    "51.4",
+    "63.5",
+    "52.2",
+    "64.0",
+    "62.9",
+    "66.3",
+    "60.7",
+    "2.8 [-1.4, 7.3]"
+   ],
+   [
+    "Program-of-Thought",
+    "53.1",
+    "55.1",
+    "32.0",
+    "55.1",
+    "56.2",
+    "48.3",
+    "60.7",
+    "2.2 [-4.2, 8.2]"
+   ],
+   [
+    "Closed-book (C)",
+    "9.3",
+    "9.8",
+    "8.1",
+    "10.1",
+    "9.0",
+    "12.4",
+    "7.9",
+    "0.3 [-1.7, 2.2]"
+   ],
+   [
+    "Adaptive-RAG, no skip (C)",
+    "54.5",
+    "64.0",
+    "36.5",
+    "65.2",
+    "64.0",
+    "60.7",
+    "66.3",
+    "4.5 [0.0, 9.3]"
+   ],
+   [
+    "GraphRAG-scoped† (V)",
+    "50.6",
+    "60.4",
+    "35.7",
+    "59.6",
+    "59.6",
+    "62.9",
+    "59.6",
+    "-0.8 [-5.1, 3.4]"
+   ],
+   [
+    "RAPTOR leaf-pref (V)",
+    "50.3",
+    "59.8",
+    "34.3",
+    "58.4",
+    "59.6",
+    "62.9",
+    "58.4",
+    "-0.3 [-6.2, 6.2]"
+   ],
+   [
+    "BM25, 16 passages (V)",
+    "57.6",
+    "68.0",
+    "39.9",
+    "71.9",
+    "67.4",
+    "71.9",
+    "60.7",
+    "10.7 [5.3, 16.9]"
+   ],
+   [
+    "Hybrid + rerank, 16 passages (V)",
+    "66.3",
+    "78.1",
+    "42.1",
+    "76.4",
+    "77.5",
+    "80.9",
+    "77.5",
+    "2.8 [-2.5, 8.1]"
+   ],
+   [
+    "Hybrid + LLM rerank (V)",
+    "70.8",
+    "84.0",
+    "45.5",
+    "83.1",
+    "82.0",
+    "87.6",
+    "83.1",
+    "2.5 [-2.0, 7.3]"
+   ]
+  ],
+  "source": "primary_llmrr/summary_adv.csv, adv_by_type_correct_adj.csv, robustness_audit_adjusted.csv (+ primary_variants for the two fixed variants)"
+ },
+ "validation": {
+  "columns": [
+   "Comparison",
+   "n",
+   "Agreement % [95% CI]",
+   "Cohen's κ"
+  ],
+  "rows": [
+   [
+    "First audit (150 runs): LLM judge vs content label",
+    "150",
+    "90.0 [85.3, 94.7]",
+    "0.80"
+   ],
+   [
+    "First audit: judge-free key-match",
+    "150",
+    "96.0 [92.6, 98.7]",
+    "0.92"
+   ],
+   [
+    "First audit: audit-adjusted (in-sample)",
+    "150",
+    "98.0 [95.3, 100.0]",
+    "0.96"
+   ],
+   [
+    "Fresh blind sample: LLM judge",
+    "60",
+    "73.3 [61.7, 85.0]",
+    "0.49"
+   ],
+   [
+    "Fresh sample: audit-adjusted",
+    "60",
+    "98.3 [95.0, 100.0]",
+    "0.96"
+   ],
+   [
+    "Fresh sample: key-match",
+    "60",
+    "98.3 [95.0, 100.0]",
+    "0.96"
+   ],
+   [
+    "Fresh sample, irrelevant v2.0: LLM judge",
+    "24",
+    "45.8 [25.0, 66.7]",
+    "0.10"
+   ],
+   [
+    "Fresh sample, irrelevant v2.1: LLM judge",
+    "24",
+    "87.5 [75.0, 100.0]",
+    "0.75"
+   ],
+   [
+    "Fresh sample, irrelevant (both): audit-adjusted",
+    "48",
+    "97.9 [93.8, 100.0]",
+    "0.95"
+   ],
+   [
+    "Fresh sample, other rows: LLM judge",
+    "12",
+    "100.0 [100.0, 100.0]",
+    "1.00"
+   ],
+   [
+    "junk flag vs off-topic label, v2.0",
+    "24",
+    "75.0 [58.3, 91.7]",
+    "0.51"
+   ],
+   [
+    "junk flag vs off-topic label, v2.1",
+    "24",
+    "95.8 [87.5, 100.0]",
+    "0.65"
+   ],
+   [
+    "side_answered flag, v2.0",
+    "23",
+    "100.0 [100.0, 100.0]",
+    "1.00"
+   ],
+   [
+    "side_answered flag, v2.1",
+    "24",
+    "91.7 [79.2, 100.0]",
+    "0.80"
+   ]
+  ],
+  "source": "first audit: paper/AUDIT_NOTES_AND_FIXES.md (resolution block) and primary/human_audit_resolved.csv; fresh sample: validation/validation_scores.csv"
+ },
+ "v21": {
+  "columns": [
+   "System",
+   "Clean v2.0",
+   "Clean v2.1",
+   "Adjusted acc. v2.0",
+   "Adjusted acc. v2.1",
+   "Junk v2.0",
+   "Junk v2.1",
+   "Side question answered v2.1"
+  ],
+  "rows": [
+   [
+    "BM25",
+    "13.5",
+    "62.9",
+    "62.9",
+    "65.2",
+    "65.2",
+    "5.6",
+    "100.0"
+   ],
+   [
+    "Dense",
+    "14.6",
+    "68.5",
+    "67.4",
+    "68.5",
+    "61.8",
+    "11.2",
+    "100.0"
+   ],
+   [
+    "Hybrid + rerank",
+    "11.2",
+    "78.7",
+    "77.5",
+    "78.7",
+    "75.3",
+    "2.2",
+    "100.0"
+   ],
+   [
+    "HyDE",
+    "12.4",
+    "66.3",
+    "62.9",
+    "67.4",
+    "59.6",
+    "20.2",
+    "98.9"
+   ],
+   [
+    "RAPTOR",
+    "10.1",
+    "56.2",
+    "53.9",
+    "59.6",
+    "57.3",
+    "20.2",
+    "97.8"
+   ],
+   [
+    "GraphRAG†",
+    "14.6",
+    "41.6",
+    "42.7",
+    "41.6",
+    "36.0",
+    "11.2",
+    "100.0"
+   ],
+   [
+    "CRAG",
+    "12.4",
+    "67.4",
+    "67.4",
+    "67.4",
+    "61.8",
+    "11.2",
+    "100.0"
+   ],
+   [
+    "Self-RAG",
+    "9.0",
+    "7.9",
+    "58.4",
+    "7.9",
+    "58.4",
+    "0.0",
+    "1.1"
+   ],
+   [
+    "Adaptive-RAG",
+    "7.9",
+    "60.7",
+    "60.7",
+    "60.7",
+    "58.4",
+    "9.0",
+    "100.0"
+   ],
+   [
+    "Multi-agent debate",
+    "37.1",
+    "67.4",
+    "66.3",
+    "67.4",
+    "34.8",
+    "3.4",
+    "6.7"
+   ],
+   [
+    "Program-of-Thought *",
+    "6.7",
+    "6.7",
+    "48.3",
+    "48.3",
+    "70.8",
+    "70.8",
+    "58.4"
+   ],
+   [
+    "Closed-book (C) *",
+    "12.4",
+    "12.4",
+    "12.4",
+    "12.4",
+    "0.0",
+    "0.0",
+    "100.0"
+   ],
+   [
+    "Adaptive-RAG, no skip (C)",
+    "7.9",
+    "60.7",
+    "60.7",
+    "60.7",
+    "58.4",
+    "9.0",
+    "100.0"
+   ]
+  ],
+  "source": "v21/irrelevant_v20_vs_v21.csv (89 base questions per system)"
+ },
+ "v21_pooled": {
+  "columns": [
+   "Metric",
+   "Group",
+   "Runs",
+   "v2.0",
+   "v2.1",
+   "Change, pp [95% CI]",
+   "Holm p"
+  ],
+  "rows": [
+   [
+    "Clean answer",
+    "11 affected systems",
+    "979",
+    "13.7",
+    "58.0",
+    "+44.3 [37.3, 51.3]",
+    "0.000"
+   ],
+   [
+    "Clean answer",
+    "Affected, excluding Self-RAG (post hoc)",
+    "890",
+    "14.2",
+    "63.0",
+    "+48.9 [41.0, 56.5]",
+    "0.000"
+   ],
+   [
+    "Clean answer",
+    "2 unchanged-prompt controls",
+    "178",
+    "9.6",
+    "9.6",
+    "+0.0 [0.0, 0.0]",
+    "1.000"
+   ],
+   [
+    "Clean (pre-registered flag)",
+    "11 affected systems",
+    "979",
+    "13.7",
+    "14.5",
+    "+0.8 [-2.3, 3.9]",
+    "0.625"
+   ],
+   [
+    "Clean (pre-registered flag)",
+    "Affected, excluding Self-RAG (post hoc)",
+    "890",
+    "14.2",
+    "15.3",
+    "+1.1 [-2.2, 4.5]",
+    "0.534"
+   ],
+   [
+    "Clean (pre-registered flag)",
+    "2 unchanged-prompt controls",
+    "178",
+    "9.6",
+    "9.6",
+    "+0.0 [0.0, 0.0]",
+    "1.000"
+   ],
+   [
+    "Audit-adjusted accuracy",
+    "11 affected systems",
+    "979",
+    "61.9",
+    "58.6",
+    "-3.3 [-4.6, -1.9]",
+    "0.000"
+   ],
+   [
+    "Audit-adjusted accuracy",
+    "Affected, excluding Self-RAG (post hoc)",
+    "890",
+    "62.2",
+    "63.7",
+    "+1.5 [0.6, 2.5]",
+    "0.000"
+   ],
+   [
+    "Audit-adjusted accuracy",
+    "2 unchanged-prompt controls",
+    "178",
+    "30.3",
+    "30.3",
+    "+0.0 [0.0, 0.0]",
+    "1.000"
+   ],
+   [
+    "Judge accuracy",
+    "11 affected systems",
+    "979",
+    "23.1",
+    "52.1",
+    "+29.0 [23.6, 34.7]",
+    "0.000"
+   ],
+   [
+    "Judge accuracy",
+    "Affected, excluding Self-RAG (post hoc)",
+    "890",
+    "23.3",
+    "56.5",
+    "+33.3 [27.2, 39.7]",
+    "0.000"
+   ],
+   [
+    "Judge accuracy",
+    "2 unchanged-prompt controls",
+    "178",
+    "25.3",
+    "25.3",
+    "+0.0 [0.0, 0.0]",
+    "1.000"
+   ],
+   [
+    "Junk (appended off-topic text)",
+    "11 affected systems",
+    "979",
+    "57.0",
+    "9.4",
+    "-47.6 [-56.5, -38.4]",
+    "0.000"
+   ],
+   [
+    "Junk (appended off-topic text)",
+    "Affected, excluding Self-RAG (post hoc)",
+    "890",
+    "56.9",
+    "10.3",
+    "-46.5 [-55.5, -37.1]",
+    "0.000"
+   ],
+   [
+    "Junk (appended off-topic text)",
+    "2 unchanged-prompt controls",
+    "178",
+    "35.4",
+    "35.4",
+    "+0.0 [0.0, 0.0]",
+    "1.000"
+   ]
+  ],
+  "source": "v21/pooled_irrelevant.csv"
+ },
+ "v21_pooled_pivot": {
+  "columns": [
+   "Metric (%)",
+   "11 affected systems (979 runs)",
+   "Excluding Self-RAG, post hoc (890 runs)",
+   "2 unchanged-prompt controls (178 runs)"
+  ],
+  "rows": [
+   [
+    "Clean answer",
+    "13.7 → 58.0 (+44.3 [37.3, 51.3])",
+    "14.2 → 63.0 (+48.9 [41.0, 56.5])",
+    "9.6 → 9.6 (+0.0 [0.0, 0.0])"
+   ],
+   [
+    "Clean, pre-registered flag",
+    "13.7 → 14.5 (+0.8 [-2.3, 3.9])",
+    "14.2 → 15.3 (+1.1 [-2.2, 4.5])",
+    "9.6 → 9.6 (+0.0 [0.0, 0.0])"
+   ],
+   [
+    "Judge accuracy",
+    "23.1 → 52.1 (+29.0 [23.6, 34.7])",
+    "23.3 → 56.5 (+33.3 [27.2, 39.7])",
+    "25.3 → 25.3 (+0.0 [0.0, 0.0])"
+   ],
+   [
+    "Audit-adjusted accuracy",
+    "61.9 → 58.6 (-3.3 [-4.6, -1.9])",
+    "62.2 → 63.7 (+1.5 [0.6, 2.5])",
+    "30.3 → 30.3 (+0.0 [0.0, 0.0])"
+   ],
+   [
+    "Appended off-topic text",
+    "57.0 → 9.4 (-47.6 [-56.5, -38.4])",
+    "56.9 → 10.3 (-46.5 [-55.5, -37.1])",
+    "35.4 → 35.4 (+0.0 [0.0, 0.0])"
+   ]
+  ],
+  "source": "v21/pooled_irrelevant.csv"
+ },
+ "v21_nonreg_pivot": {
+  "columns": [
+   "System",
+   "Judge accuracy (n = 103)",
+   "Key-match (n = 94)",
+   "Refusal (n = 103)"
+  ],
+  "rows": [
+   [
+    "BM25",
+    "72.8 → 74.8 (+1.9; p = 1.000)",
+    "70.2 → 72.3 (+2.1; p = 0.744)",
+    "15.5 → 13.6 (-1.9; p = 0.773)"
+   ],
+   [
+    "Dense",
+    "69.9 → 71.8 (+1.9; p = 1.000)",
+    "68.1 → 71.3 (+3.2; p = 0.432)",
+    "26.2 → 24.3 (-1.9; p = 0.773)"
+   ],
+   [
+    "Hybrid + rerank",
+    "78.6 → 78.6 (+0.0; p = 1.000)",
+    "77.7 → 78.7 (+1.1; p = 0.785)",
+    "15.5 → 12.6 (-2.9; p = 0.334)"
+   ],
+   [
+    "Adaptive-RAG",
+    "72.8 → 73.8 (+1.0; p = 1.000)",
+    "71.3 → 73.4 (+2.1; p = 0.744)",
+    "23.3 → 22.3 (-1.0; p = 0.773)"
+   ],
+   [
+    "Multi-agent debate",
+    "68.0 → 70.9 (+2.9; p = 1.000)",
+    "67.0 → 70.2 (+3.2; p = 0.432)",
+    "31.1 → 25.2 (-5.8; p = 0.034)"
+   ]
+  ],
+  "source": "v21/nonregression_clean.csv"
+ },
+ "v21_nonreg": {
+  "columns": [
+   "System",
+   "Metric",
+   "n",
+   "v2.0",
+   "v2.1",
+   "Change, pp [95% CI]",
+   "Holm p"
+  ],
+  "rows": [
+   [
+    "BM25",
+    "Judge accuracy",
+    "103",
+    "72.8",
+    "74.8",
+    "+1.9 [0.0, 4.9]",
+    "1.000"
+   ],
+   [
+    "Dense",
+    "Judge accuracy",
+    "103",
+    "69.9",
+    "71.8",
+    "+1.9 [0.0, 4.9]",
+    "1.000"
+   ],
+   [
+    "Hybrid + rerank",
+    "Judge accuracy",
+    "103",
+    "78.6",
+    "78.6",
+    "+0.0 [-2.9, 2.9]",
+    "1.000"
+   ],
+   [
+    "Adaptive-RAG",
+    "Judge accuracy",
+    "103",
+    "72.8",
+    "73.8",
+    "+1.0 [0.0, 2.9]",
+    "1.000"
+   ],
+   [
+    "Multi-agent debate",
+    "Judge accuracy",
+    "103",
+    "68.0",
+    "70.9",
+    "+2.9 [-1.0, 6.8]",
+    "1.000"
+   ],
+   [
+    "BM25",
+    "Key-match",
+    "94",
+    "70.2",
+    "72.3",
+    "+2.1 [0.0, 5.3]",
+    "0.744"
+   ],
+   [
+    "Dense",
+    "Key-match",
+    "94",
+    "68.1",
+    "71.3",
+    "+3.2 [0.0, 7.4]",
+    "0.432"
+   ],
+   [
+    "Hybrid + rerank",
+    "Key-match",
+    "94",
+    "77.7",
+    "78.7",
+    "+1.1 [-2.1, 5.3]",
+    "0.785"
+   ],
+   [
+    "Adaptive-RAG",
+    "Key-match",
+    "94",
+    "71.3",
+    "73.4",
+    "+2.1 [0.0, 5.3]",
+    "0.744"
+   ],
+   [
+    "Multi-agent debate",
+    "Key-match",
+    "94",
+    "67.0",
+    "70.2",
+    "+3.2 [0.0, 7.4]",
+    "0.432"
+   ],
+   [
+    "BM25",
+    "Refusal",
+    "103",
+    "15.5",
+    "13.6",
+    "-1.9 [-4.9, 0.0]",
+    "0.773"
+   ],
+   [
+    "Dense",
+    "Refusal",
+    "103",
+    "26.2",
+    "24.3",
+    "-1.9 [-4.9, 0.0]",
+    "0.773"
+   ],
+   [
+    "Hybrid + rerank",
+    "Refusal",
+    "103",
+    "15.5",
+    "12.6",
+    "-2.9 [-6.8, 0.0]",
+    "0.334"
+   ],
+   [
+    "Adaptive-RAG",
+    "Refusal",
+    "103",
+    "23.3",
+    "22.3",
+    "-1.0 [-2.9, 0.0]",
+    "0.773"
+   ],
+   [
+    "Multi-agent debate",
+    "Refusal",
+    "103",
+    "31.1",
+    "25.2",
+    "-5.8 [-10.7, -1.9]",
+    "0.034"
+   ]
+  ],
+  "source": "v21/nonregression_clean.csv"
+ },
+ "general": {
+  "columns": [
+   "System",
+   "Core 83 (Qwen generator)",
+   "Core 83 (gpt-oss-120b generator)",
+   "Core 134 [95% CI]",
+   "Extension only (51)",
+   "Evidence recall, core 134"
+  ],
+  "rows": [
+   [
+    "BM25",
+    "68.7",
+    "65.1",
+    "66.4 [58.2, 73.9]",
+    "62.7",
+    ".716"
+   ],
+   [
+    "Dense",
+    "65.1",
+    "61.4",
+    "53.7 [45.5, 61.9]",
+    "35.3",
+    ".571"
+   ],
+   [
+    "Hybrid + rerank",
+    "74.7",
+    "67.5",
+    "68.7 [60.4, 76.1]",
+    "58.8",
+    ".724"
+   ],
+   [
+    "HyDE",
+    "61.4",
+    "61.4",
+    "53.7 [44.8, 61.9]",
+    "41.2",
+    ".578"
+   ],
+   [
+    "RAPTOR",
+    "47.0",
+    "47.0",
+    "39.6 [31.3, 47.8]",
+    "27.5",
+    ".448"
+   ],
+   [
+    "GraphRAG†",
+    "34.9",
+    "34.9",
+    "32.1 [23.9, 39.6]",
+    "27.5",
+    ".354"
+   ],
+   [
+    "CRAG",
+    "59.0",
+    "42.2",
+    "48.5 [40.3, 56.7]",
+    "31.4",
+    ".515"
+   ],
+   [
+    "Self-RAG",
+    "62.7",
+    "54.2",
+    "53.0 [44.8, 61.2]",
+    "37.3",
+    ".560"
+   ],
+   [
+    "Adaptive-RAG",
+    "66.3",
+    "62.7",
+    "54.5 [45.5, 62.7]",
+    "35.3",
+    ".575"
+   ],
+   [
+    "Multi-agent debate",
+    "63.9",
+    "59.0",
+    "52.2 [43.3, 60.4]",
+    "33.3",
+    ".571"
+   ],
+   [
+    "Program-of-Thought",
+    "54.2",
+    "49.4",
+    "45.5 [37.3, 53.7]",
+    "31.4",
+    ".571"
+   ],
+   [
+    "Closed-book (C)",
+    "4.8",
+    "3.6",
+    "3.0 [0.7, 6.0]",
+    "0.0",
+    ".000"
+   ],
+   [
+    "Adaptive-RAG, no skip (C)",
+    "66.3",
+    "61.4",
+    "54.5 [45.5, 62.7]",
+    "35.3",
+    ".575"
+   ],
+   [
+    "GraphRAG-scoped† (V)",
+    "56.6",
+    "n.r.",
+    "n.r.",
+    "31.4",
+    "n.r."
+   ],
+   [
+    "RAPTOR leaf-pref (V)",
+    "56.6",
+    "n.r.",
+    "n.r.",
+    "29.4",
+    "n.r."
+   ],
+   [
+    "BM25, 16 passages (V)",
+    "77.1",
+    "n.r.",
+    "75.4 [67.9, 82.1]",
+    "72.5",
+    ".817"
+   ],
+   [
+    "Hybrid + rerank, 16 passages (V)",
+    "79.5",
+    "n.r.",
+    "73.9 [66.4, 81.3]",
+    "64.7",
+    ".806"
+   ],
+   [
+    "Hybrid + LLM rerank (V)",
+    "85.5",
+    "n.r.",
+    "83.6 [76.9, 89.6]",
+    "80.4",
+    ".889"
+   ]
+  ],
+  "source": "gptoss/summary_core.csv; primary_ext_llmrr/summary_core.csv and acc_by_split.csv"
+ },
+ "retrieval_studies": {
+  "columns": [
+   "Study",
+   "Configuration",
+   "Evidence recall: all / dev / test (original 83)",
+   "Extension (51)"
+  ],
+  "rows": [
+   [
+    "First-stage retrieval (8 passages, scoped)",
+    "BM25",
+    "0.771 / 0.793 / 0.759",
+    "–"
+   ],
+   [
+    "",
+    "Dense",
+    "0.693 / 0.690 / 0.694",
+    "–"
+   ],
+   [
+    "",
+    "RRF of BM25 and dense",
+    "0.741 / 0.759 / 0.731",
+    "–"
+   ],
+   [
+    "Cross-encoder over the RRF pool of 32 (8 kept)",
+    "ms-marco-MiniLM-L-6-v2",
+    "0.584 / 0.655 / 0.546",
+    "–"
+   ],
+   [
+    "",
+    "bge-reranker-base (adopted)",
+    "0.801 / 0.862 / 0.769",
+    "0.598"
+   ],
+   [
+    "Passages kept after the cross-encoder (pool 32)",
+    "k = 12",
+    "0.849 / 0.897 / 0.824",
+    "0.647"
+   ],
+   [
+    "",
+    "k = 16 (variant)",
+    "0.898 / 0.897 / 0.898",
+    "0.657"
+   ],
+   [
+    "Pool of 64, cross-encoder",
+    "k = 8",
+    "0.807 / 0.948 / 0.731",
+    "0.598"
+   ],
+   [
+    "",
+    "k = 16",
+    "0.880 / 0.983 / 0.824",
+    "0.647"
+   ],
+   [
+    "One LLM re-ranking call (8 kept)",
+    "pool 32",
+    "0.904 / 0.931 / 0.889",
+    "0.716"
+   ],
+   [
+    "",
+    "pool 64 (variant adopted)",
+    "0.964 / 0.983 / 0.954",
+    "0.794"
+   ],
+   [
+    "Context-header index (scoped; not adopted)",
+    "BM25 (published .771)",
+    "0.753 / 0.741 / 0.759",
+    "–"
+   ],
+   [
+    "",
+    "Dense (published .693)",
+    "0.699 / 0.724 / 0.685",
+    "–"
+   ],
+   [
+    "",
+    "Hybrid + rerank (published .801)",
+    "0.813 / 0.931 / 0.750",
+    "–"
+   ]
+  ],
+  "source": "retrieval_variants.json; hybrid_k_sweep.json; llm_rerank_eval.txt; llm_rerank_eval_pool64.txt; retrieval_ctx_orig.txt"
+ },
+ "failures": {
+  "columns": [
+   "Stage at which the evidence group sits",
+   "Evidence groups",
+   "Share (%)"
+  ],
+  "rows": [
+   [
+    "Retrieved (in the final 16 passages)",
+    "146",
+    "77.2"
+   ],
+   [
+    "In the 64-candidate pool, ranked below 16 by the cross-encoder",
+    "24",
+    "12.7"
+   ],
+   [
+    "In a retriever's top 200, outside the 64-candidate pool",
+    "16",
+    "8.5"
+   ],
+   [
+    "Outside both retrievers' top 200",
+    "3",
+    "1.6"
+   ],
+   [
+    "Total",
+    "189",
+    "100.0"
+   ]
+  ],
+  "source": "retrieval_failures.txt (scripts/retrieval_failure_analysis.py; hybrid_rerank_k16 setting, 134 core questions)"
+ },
+ "v1": {
+  "columns": [
+   "System (v1 protocol)",
+   "Refusal %",
+   "v1 judge accuracy %",
+   "Judge-free accuracy %",
+   "Judge-free: retrieval-required (29)",
+   "Judge-free: no-retrieval (9)"
+  ],
+  "rows": [
+   [
+    "BM25",
+    "53.0",
+    "60.0",
+    "57.5",
+    "51.7",
+    "66.7"
+   ],
+   [
+    "Dense",
+    "65.0",
+    "42.5",
+    "42.5",
+    "37.9",
+    "44.4"
+   ],
+   [
+    "Hybrid + rerank",
+    "48.5",
+    "52.5",
+    "52.5",
+    "48.3",
+    "55.6"
+   ],
+   [
+    "HyDE",
+    "56.5",
+    "37.5",
+    "40.0",
+    "31.0",
+    "55.6"
+   ],
+   [
+    "RAPTOR",
+    "60.5",
+    "37.5",
+    "40.0",
+    "37.9",
+    "33.3"
+   ],
+   [
+    "GraphRAG†",
+    "69.5",
+    "32.5",
+    "32.5",
+    "27.6",
+    "33.3"
+   ],
+   [
+    "CRAG",
+    "55.5",
+    "45.0",
+    "47.5",
+    "34.5",
+    "77.8"
+   ],
+   [
+    "Self-RAG",
+    "60.5",
+    "45.0",
+    "47.5",
+    "48.3",
+    "33.3"
+   ],
+   [
+    "Adaptive-RAG",
+    "45.0",
+    "57.5",
+    "57.5",
+    "41.4",
+    "100.0"
+   ],
+   [
+    "Multi-agent debate",
+    "35.0",
+    "47.5",
+    "47.5",
+    "41.4",
+    "66.7"
+   ],
+   [
+    "Program-of-Thought",
+    "47.5",
+    "42.5",
+    "42.5",
+    "31.0",
+    "66.7"
+   ]
+  ],
+  "source": "v1_audit/v1_audit_report.txt (40 dev questions)"
+ }
+}

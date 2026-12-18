@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Does the Architecture Matter? - REL Symposium 2026 Poster</title>
+<style>
+  /* Layout follows "REL Symposium 2026 Format.pdf", Option 01:
+     title + 1pt black line | text band | image band (1 + 2-wide, then 3) | text band | footer strip */
+  @page { size: 594mm 841mm; margin: 0; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 594mm; height: 841mm; background: #fff; }
+  body { font-family: Arial, Helvetica, sans-serif; color: #111;
+         -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .sheet { position: relative; width: 594mm; height: 841mm; overflow: hidden; }
+  .border { position: absolute; inset: 0; border: 9mm solid #12BBBE; }   /* MPSTME colour */
+  .abs { position: absolute; }
+  .c1 { left: 25mm; width: 175mm; } .c2 { left: 210mm; width: 175mm; } .c3 { left: 395mm; width: 175mm; }
+  .c12 { left: 25mm; width: 360mm; } .c23 { left: 210mm; width: 360mm; }
+
+  /* title: Arial Bold 40pt, 1pt black divider at 65mm */
+  .title { left: 25mm; top: 25mm; width: 545mm; height: 39mm; display: flex; align-items: flex-end; }
+  h1 { font-size: 40pt; font-weight: bold; line-height: 1.12; }
+  .divider { left: 25mm; top: 65mm; width: 545mm; border-top: 1pt solid #000; }
+
+  .band { left: 25mm; width: 545mm; height: 1.2mm; background: #12BBBE; opacity: .45; }
+
+  /* section heading Arial Bold 28pt, body Arial 24pt justified */
+  h2 { font-size: 28pt; font-weight: bold; text-transform: uppercase; letter-spacing: .4pt;
+       line-height: 1.1; margin-bottom: 4mm; }
+  p { font-size: 24pt; line-height: 1.2; text-align: justify; }
+  p + p { margin-top: 2.5mm; }
+  .two { column-count: 2; column-gap: 10mm; }
+
+  figure .box { border: 0.3mm solid #222; display: flex; align-items: center; justify-content: center; overflow: hidden; }
+  figure img { display: block; width: 100%; height: 100%; object-fit: contain; }
+  figcaption { font-size: 18pt; line-height: 1.2; margin-top: 2mm; }
+
+  /* Image 03: end-to-end pipeline, plain flowchart */
+  .pipe { width: 100%; height: 100%; padding: 5mm 5mm 4mm; display: grid; align-content: space-between;
+          grid-template-columns: 1fr 7mm 1fr 7mm 1fr 7mm 1fr; grid-template-rows: auto 10mm auto auto; }
+  .st { border: 0.45mm solid #0A7C7F; border-radius: 3mm; background: #EEF6F6; padding: 2.6mm 3mm 3mm;
+        font-size: 17.5pt; line-height: 1.25; }
+  .st h3 { font-size: 18pt; font-weight: bold; color: #0A5E60; margin-bottom: 1.5mm; }
+  .ar { display: flex; align-items: center; justify-content: center; }
+  .ar svg { width: 7mm; height: 9mm; }
+  .link-row { grid-column: 1 / -1; }
+  .link-row svg { display: block; width: 350mm; height: 10mm; }
+  .designs { grid-column: 1 / -1; margin-top: 4mm; padding-top: 3mm; border-top: 0.35mm solid #222;
+             font-size: 15.5pt; line-height: 1.3; text-align: left; }
+
+  /* "One real question" panel */
+  .q { font-size: 24pt; line-height: 1.28; font-style: italic; margin-bottom: 2.6mm; text-align: left;
+       background: #EEF6F6; border: 0.45mm solid #0A7C7F; border-radius: 3mm; padding: 2.4mm 3.2mm; }
+  .ans { font-size: 24pt; line-height: 1.28; margin-bottom: 2.6mm; text-align: left; }
+  table.test { width: 100%; border-collapse: collapse; font-size: 24pt; line-height: 1.12; }
+  table.test th { font-size: 18pt; font-weight: bold; text-align: left; padding: 0 0 1.2mm; border-bottom: 0.4mm solid #111; }
+  table.test td { padding: 0.8mm 0; border-bottom: 0.25mm solid #cfcfcf; }
+  table.test .n { text-align: right; }
+  .ok { color: #0A7C7F; font-weight: bold; }
+  .no { color: #c4511f; font-weight: bold; }
+  .qbox { display: block !important; padding: 3.5mm 4mm 3mm; }
+  .qbox h2 { margin-bottom: 2.4mm; }
+  h2::after { content: ""; display: block; width: 18mm; height: 1.1mm; background: #12BBBE; margin-top: 2mm; }
+  .qbox h2::after { display: none; }
+  .note { font-size: 18pt; line-height: 1.25; margin-top: 2.2mm; color: #222; }
+
+  .refs { font-size: 15pt; line-height: 1.25; padding-left: 6.5mm; margin-top: 3mm; }
+  .refs li { margin-bottom: 1.1mm; }
+  .link { font-size: 24pt; font-style: italic; margin-top: 2.5mm; text-align: left; }
+
+  .footer { left: 25mm; top: 768mm; width: 545mm; height: 48mm; border-top: 0.6mm solid #9a9a9a; padding-top: 4mm;
+            display: grid; grid-template-columns: 185mm 135mm 1fr 40mm; column-gap: 6mm; align-items: start; }
+  .footer .t { font-size: 24pt; line-height: 1.25; }
+  .footer .logo img { height: 30mm; display: block; margin-left: auto; margin-top: 2mm; }
+  .qr { width: 40mm; height: 40mm; border: 0.4mm solid #222; display: flex; align-items: center; justify-content: center;
+        font-size: 18pt; text-align: center; }
+</style>
+</head>
+<body>
+<div class="sheet">
+  <div class="border"></div>
+
+  <!-- TITLE -->
+  <div class="abs title"><h1>Does the Architecture Matter? Retrieval-Augmented Generation<br>versus Agentic Systems for Questions on Indian Financial Reports</h1></div>
+  <div class="abs divider"></div>
+
+  <!-- ===== TOP TEXT BAND ===== -->
+  <div class="abs c1" style="top:70mm">
+    <h2>Abstract</h2>
+    <p>Indian listed companies and regulators publish long financial disclosures every year. These include annual reports and Business Responsibility and Sustainability Reports (BRSR). The Reserve Bank of India (RBI), the Securities and Exchange Board of India (SEBI) and the Competition Commission of India (CCI) also publish detailed reports. Retrieval-Augmented Generation (RAG) systems first retrieve relevant passages and then generate an answer with a cited source. We compared eleven such designs under identical conditions. Hybrid search with a re-ranker was the most accurate, at 74.7%.</p>
+  </div>
+
+  <div class="abs c2" style="top:70mm">
+    <h2>Introduction / Background</h2>
+    <p>One annual report of a NIFTY-50 company, one of the fifty largest companies on the National Stock Exchange, contains about 460 text passages. Many of its tables repeat from year to year. An accurate system must therefore locate the exact passage, not only the correct report. Earlier studies changed the search method, the large language model (LLM), the prompt and the grading at the same time. As a result, the source of any improvement remained unclear. Our study holds every component constant and varies only the architecture.</p>
+  </div>
+
+  <figure class="abs c3" style="top:70mm">
+    <div class="box qbox">
+      <h2>One Real Question</h2>
+      <p class="q">&ldquo;For how many consecutive years has ITC been &lsquo;solid waste recycling positive&rsquo;?&rdquo;</p>
+    <p class="ans">Correct answer: <b>18 years</b> (ITC Report and Accounts 2025)</p>
+    <table class="test">
+      <tr><th>System</th><th>Answer</th><th class="n">LLM calls</th></tr>
+      <tr><td><b>Hybrid + re-ranker</b></td><td class="ok">18 years</td><td class="n">1</td></tr>
+      <tr><td>Keyword search</td><td class="ok">18 years</td><td class="n">1</td></tr>
+      <tr><td>Vector search</td><td class="no">Declined</td><td class="n">1</td></tr>
+      <tr><td>Multi-agent debate</td><td class="no">Declined</td><td class="n">3</td></tr>
+      <tr><td>Corrective RAG</td><td class="no">Declined</td><td class="n">18</td></tr>
+      <tr><td>Self-reflective RAG</td><td class="no">Declined</td><td class="n">19</td></tr>
+    </table>
+    </div>
+    <figcaption>Image 01 : Actual outputs from our evaluation. Additional calls did not help, because the relevant passage was never retrieved</figcaption>
+  </figure>
+
+  <div class="abs band" style="top:249mm"></div>
+
+  <!-- ===== IMAGE BAND ===== -->
+  <figure class="abs c1" style="top:253mm">
+    <div class="box" style="height:170mm;background:#06102a"><img src="assets/webui_chat.png" alt="FinRAG-IN web chat"></div>
+    <figcaption>Image 02 : FinRAG-IN, our web chat interface for this project</figcaption>
+  </figure>
+
+  <figure class="abs c23" style="top:253mm">
+    <div class="box" style="height:170mm">
+      <div class="pipe">
+        <div class="st"><h3>1. Document collection</h3>481 public filings, 2021&ndash;22 to 2025&ndash;26: annual and BRSR reports, RBI, SEBI and CCI reports, review datasets.</div>
+        <div class="ar"><svg viewBox="0 0 14 18"><path d="M1 9h9M6 4l5 5-5 5" stroke="#333" stroke-width="1.8" fill="none"/></svg></div>
+        <div class="st"><h3>2. Parsing</h3>Portable Document Format (PDF) pages read with PyMuPDF; spreadsheets with pandas, one row per line.</div>
+        <div class="ar"><svg viewBox="0 0 14 18"><path d="M1 9h9M6 4l5 5-5 5" stroke="#333" stroke-width="1.8" fill="none"/></svg></div>
+        <div class="st"><h3>3. Chunking</h3>512-word passages with 10% overlap. All 141,606 passages keep their company and year.</div>
+        <div class="ar"><svg viewBox="0 0 14 18"><path d="M1 9h9M6 4l5 5-5 5" stroke="#333" stroke-width="1.8" fill="none"/></svg></div>
+        <div class="st"><h3>4. Embedding &amp; indexing</h3>Best Matching 25 (BM25) keyword index and vector index (bge-small-en-v1.5, 384 dimensions), built once.</div>
+        <div class="link-row"><svg viewBox="0 0 350 10"><path d="M309 0V4.5H41V8.6" stroke="#333" stroke-width=".5" fill="none"/><path d="M39.2 7L41 9.4 42.8 7" stroke="#333" stroke-width=".5" fill="none"/></svg></div>
+        <div class="st"><h3>5. Scoped retrieval</h3>An alias table finds the company and fiscal year in the question; search covers only matching documents.</div>
+        <div class="ar"><svg viewBox="0 0 14 18"><path d="M1 9h9M6 4l5 5-5 5" stroke="#333" stroke-width="1.8" fill="none"/></svg></div>
+        <div class="st"><h3>6. Re-ranking</h3>Top 32 keyword and top 32 vector results merged by Reciprocal Rank Fusion; a cross-encoder keeps the best 8.</div>
+        <div class="ar"><svg viewBox="0 0 14 18"><path d="M1 9h9M6 4l5 5-5 5" stroke="#333" stroke-width="1.8" fill="none"/></svg></div>
+        <div class="st"><h3>7. Answer generation</h3>LLM (Qwen3.8-27B, temperature 0) answers from the 8 passages with one shared prompt, citing its source.</div>
+        <div class="ar"><svg viewBox="0 0 14 18"><path d="M1 9h9M6 4l5 5-5 5" stroke="#333" stroke-width="1.8" fill="none"/></svg></div>
+        <div class="st"><h3>8. Evaluation</h3>103 verified questions; scored by an independent LLM judge (gpt-oss-120b), key-fact match and human review.</div>
+        <div class="designs"><b>The eleven designs compared.</b> <b>Simple search:</b> BM25 keyword search, dense vector search, hybrid search with re-ranking. <b>Structured:</b> Hypothetical Document Embeddings (HyDE), Recursive Abstractive Processing for Tree-Organized Retrieval (RAPTOR), Graph-based RAG (GraphRAG). <b>Self-checking:</b> Corrective RAG (CRAG), Self-Reflective RAG (Self-RAG), Adaptive-RAG. <b>Agentic:</b> Multi-Agent Debate, Program-of-Thought.</div>
+      </div>
+    </div>
+    <figcaption>Image 03 : End-to-end pipeline. Steps 1&ndash;5, the LLM and the prompt are shared by all systems; steps 6&ndash;7 show the best design</figcaption>
+  </figure>
+
+  <figure class="abs c1" style="top:435mm">
+    <div class="box" style="height:165mm"><img src="assets/img_accuracy.png" alt="Accuracy of each design"></div>
+    <figcaption>Image 04 : Accuracy of each design on 83 core questions</figcaption>
+  </figure>
+  <figure class="abs c2" style="top:435mm">
+    <div class="box" style="height:165mm"><img src="assets/img_recall.png" alt="Accuracy against passage and document recall"></div>
+    <figcaption>Image 05 : Accuracy versus passage and document recall</figcaption>
+  </figure>
+  <figure class="abs c3" style="top:435mm">
+    <div class="box" style="height:165mm"><img src="assets/img_cost.png" alt="Accuracy against cost"></div>
+    <figcaption>Image 06 : Accuracy against cost per correct answer</figcaption>
+  </figure>
+
+  <div class="abs band" style="top:612.5mm"></div>
+
+  <!-- ===== BOTTOM TEXT BAND ===== -->
+  <div class="abs c12" style="top:618.5mm">
+    <h2>Hypothesis / Method / Results</h2>
+    <div class="two">
+      <p><b>Hypothesis:</b> When all other components are held constant, retrieval quality determines accuracy more than additional reasoning steps by the language model.</p>
+      <p><b>Method:</b> All systems share the pipeline in Image 03. Only the retrieval and reasoning strategy changes. We scored more than 12,000 answers with an LLM judge, a key-fact match and human review.</p>
+      <p><b>Results:</b> Hybrid search with a re-ranker was the most accurate design, at 74.7%, with one LLM call (Image 04). Self-checking and agentic designs used up to 18 calls per question but did not perform better, because they often declined answerable questions.</p>
+      <p>Accuracy followed whether the correct passage was retrieved (correlation r = 0.98), not whether the correct document was found (r = 0.67) (Image 05). Extra calls raised cost but not accuracy (Image 06). Most remaining errors were numbers that were retrieved but ranked too low. One additional LLM re-ranking step raised accuracy to 85.5%.</p>
+    </div>
+  </div>
+
+  <div class="abs c3" style="top:618.5mm">
+    <h2>Conclusion / References</h2>
+    <p>For long financial reports, accurate passage retrieval matters more than complex reasoning. These findings held with a second LLM and 58 new questions. Future work will improve table extraction and add Hindi disclosures.</p>
+    <ol class="refs">
+      <li>P. Lewis <i>et al.</i>, &ldquo;Retrieval-augmented generation for knowledge-intensive NLP tasks,&rdquo; <i>NeurIPS</i>, 2020.</li>
+      <li>P. Islam <i>et al.</i>, &ldquo;FinanceBench: A new benchmark for financial question answering,&rdquo; arXiv:2311.11944, 2023.</li>
+      <li>G. V. Cormack <i>et al.</i>, &ldquo;Reciprocal rank fusion outperforms Condorcet and individual rank learning methods,&rdquo; <i>SIGIR</i>, 2009.</li>
+      <li>S. Kapoor <i>et al.</i>, &ldquo;AI agents that matter,&rdquo; <i>TMLR</i>, 2025.</li>
+    </ol>
+    <p class="link">project hyperlink : [add link]</p>
+  </div>
+
+  <!-- ===== FOOTER ===== -->
+  <div class="abs footer">
+    <div class="t">70382100032 | OJAS SHARMA<br>70382100022 | SHAMIKA DAGA<br>70382100026 | TANUSHA DAGA<br>MENTOR: DR. SIBA PANDA</div>
+    <div class="t">BACHELOR OF TECHNOLOGY<br>(INTEGRATED), DATA SCIENCE<br>CAPSTONE PROJECT 2026&ndash;27</div>
+    <div class="logo"><img src="assets/logo_mpstme.png" alt="SVKM's NMIMS Mukesh Patel School of Technology Management & Engineering"></div>
+    <div class="qr">QR<br>CODE</div>
+  </div>
+</div>
+</body>
+</html>

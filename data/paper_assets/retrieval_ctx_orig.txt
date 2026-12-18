@@ -1,0 +1,28 @@
+warning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+83 retrieval-required answerable questions (split=all)
+
+INDEX PYTHON: C:\Users\shami\anaconda3\python.exe
+TORCH: 2.13.0+cpu
+TORCH CUDA: None
+CUDA AVAILABLE: False
+CUDA is unavailable in the indexing process. Falling back to CPU.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 2390.16it/s]
+EMBEDDING DEVICE: cpu
+Loading cached embeddings/chunks from embeddings_0e3f3657a516c8bbc9c1cb642b21f69b.npy / chunks_0e3f3657a516c8bbc9c1cb642b21f69b.pkl
+INDEX VARIANT: ctx (context-header embeddings + BM25)
+bm25                 doc_recall=0.741 doc_mrr=0.582 uniq_prec=0.240 | EVIDENCE recall=0.542 mrr=0.411 | ev_recall dev=0.569 test=0.528
+dense                doc_recall=0.892 doc_mrr=0.865 uniq_prec=0.581 | EVIDENCE recall=0.633 mrr=0.533 | ev_recall dev=0.621 test=0.639
+Loading weights:   0%|          | 0/201 [00:00<?, ?it/s]Loading weights:  15%|█▌        | 31/201 [00:00<00:00, 309.40it/s]Loading weights:  32%|███▏      | 64/201 [00:00<00:00, 311.91it/s]Loading weights:  48%|████▊     | 96/201 [00:00<00:00, 268.38it/s]Loading weights: 100%|██████████| 201/201 [00:00<00:00, 578.09it/s]
+hybrid_rerank        doc_recall=0.910 doc_mrr=0.824 uniq_prec=0.376 | EVIDENCE recall=0.759 mrr=0.625 | ev_recall dev=0.793 test=0.741
+raptor               doc_recall=0.880 doc_mrr=0.822 uniq_prec=0.525 | EVIDENCE recall=0.639 mrr=0.517 | ev_recall dev=0.621 test=0.648
+bm25+scope           doc_recall=0.946 doc_mrr=0.884 uniq_prec=0.539 | EVIDENCE recall=0.753 mrr=0.617 | ev_recall dev=0.741 test=0.759
+dense+scope          doc_recall=0.982 doc_mrr=0.952 uniq_prec=0.683 | EVIDENCE recall=0.699 mrr=0.611 | ev_recall dev=0.724 test=0.685
+hybrid_rerank+scope  doc_recall=0.970 doc_mrr=0.861 uniq_prec=0.632 | EVIDENCE recall=0.813 mrr=0.654 | ev_recall dev=0.931 test=0.750
+raptor+scope         doc_recall=0.970 doc_mrr=0.910 uniq_prec=0.666 | EVIDENCE recall=0.699 mrr=0.562 | ev_recall dev=0.707 test=0.694
+
+evidence recall by source type (scoped):
+  bm25           {'annual_report': 0.674, 'review_dataset': 0.935, 'regulator': 0.692, 'brsr': 0.75}
+  dense          {'annual_report': 0.57, 'review_dataset': 0.891, 'regulator': 0.692, 'brsr': 1.0}
+  hybrid_rerank  {'annual_report': 0.733, 'review_dataset': 0.913, 'regulator': 0.846, 'brsr': 1.0}
+  raptor         {'annual_report': 0.57, 'review_dataset': 0.891, 'regulator': 0.692, 'brsr': 1.0}

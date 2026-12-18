@@ -1,0 +1,475 @@
+{
+ "companies": {
+  "columns": [
+   "Company folder",
+   "Annual reports (fiscal years)",
+   "BRSR reports (fiscal years)",
+   "Passages"
+  ],
+  "rows": [
+   [
+    "ADANIENT",
+    "5 (FY22–FY26)",
+    "4 (FY23–FY26)",
+    "3,238"
+   ],
+   [
+    "ADANIPORTS",
+    "5 (FY22–FY26)",
+    "5 (FY22–FY26)",
+    "3,602"
+   ],
+   [
+    "APOLLOHOSP",
+    "5 (FY22–FY26)",
+    "4 (FY23–FY26)",
+    "2,324"
+   ],
+   [
+    "ASIANPAINT",
+    "5 (FY22–FY26)",
+    "4 (FY22–FY26)",
+    "2,652"
+   ],
+   [
+    "AXISBANK",
+    "5 (FY22–FY26)",
+    "4 (FY23–FY26)",
+    "2,985"
+   ],
+   [
+    "BAJAJ-AUTO",
+    "5 (FY22–FY26)",
+    "3 (FY24–FY26)",
+    "1,538"
+   ],
+   [
+    "BAJAJFINSV",
+    "5 (FY22–FY26)",
+    "4 (FY22–FY26)",
+    "2,013"
+   ],
+   [
+    "BAJFINANCE",
+    "5 (FY22–FY26)",
+    "4 (FY22–FY26)",
+    "2,470"
+   ],
+   [
+    "BEL",
+    "5 (FY22–FY26)",
+    "4 (FY23–FY26)",
+    "2,393"
+   ],
+   [
+    "BHARTIARTL",
+    "5 (FY22–FY26)",
+    "5 (FY22–FY26)",
+    "2,759"
+   ],
+   [
+    "BPCL",
+    "5 (FY22–FY26)",
+    "4 (FY23–FY26)",
+    "2,670"
+   ],
+   [
+    "BRITANNIA",
+    "5 (FY22–FY26)",
+    "4 (FY23–FY26)",
+    "1,806"
+   ],
+   [
+    "CIPLA",
+    "5 (FY22–FY26)",
+    "5 (FY22–FY26)",
+    "2,572"
+   ],
+   [
+    "COALINDIA",
+    "5 (FY22–FY26)",
+    "4 (FY22–FY26)",
+    "2,771"
+   ],
+   [
+    "DR REDDY LABORITORIES",
+    "5 (FY22–FY26)",
+    "5 (FY22–FY26)",
+    "2,681"
+   ],
+   [
+    "EICHERMOT",
+    "5 (FY22–FY26)",
+    "5 (FY22–FY26)",
+    "2,273"
+   ],
+   [
+    "ETERNAL",
+    "5 (FY22–FY26)",
+    "3 (FY24–FY26)",
+    "1,743"
+   ],
+   [
+    "GRASIM",
+    "5 (FY22–FY26)",
+    "4 (FY22–FY26)",
+    "3,280"
+   ],
+   [
+    "HCLTECH",
+    "5 (FY22–FY26)",
+    "5 (FY22–FY26)",
+    "2,716"
+   ],
+   [
+    "HDFCBANK",
+    "5 (FY22–FY26)",
+    "5 (FY22–FY26)",
+    "4,415"
+   ],
+   [
+    "HDFCLIFE",
+    "5 (FY22–FY26)",
+    "4 (FY23–FY26)",
+    "3,579"
+   ],
+   [
+    "HINDALCO",
+    "5 (FY22–FY26)",
+    "4 (FY23–FY26)",
+    "3,618"
+   ],
+   [
+    "HINDUNILVR",
+    "5 (FY22–FY26)",
+    "4 (FY23–FY26)",
+    "2,414"
+   ],
+   [
+    "ICICIBANK",
+    "5 (FY22–FY26)",
+    "4 (FY23–FY26)",
+    "3,941"
+   ],
+   [
+    "INDIGO",
+    "5 (FY22–FY26)",
+    "4 (FY23–FY26)",
+    "1,732"
+   ],
+   [
+    "INFY",
+    "5 (FY22–FY26)",
+    "4 (FY22–FY26)",
+    "3,354"
+   ],
+   [
+    "ITC",
+    "5 (FY22–FY26)",
+    "4 (FY22–FY26)",
+    "2,556"
+   ],
+   [
+    "JIOFIN",
+    "3 (FY24–FY26)",
+    "3 (FY24–FY26)",
+    "932"
+   ],
+   [
+    "JSWSTEEL",
+    "5 (FY22–FY26)",
+    "3 (FY24–FY26)",
+    "3,587"
+   ],
+   [
+    "KOTAKBANK",
+    "5 (FY22–FY26)",
+    "3 (FY24–FY26)",
+    "4,131"
+   ],
+   [
+    "LT",
+    "5 (FY22–FY26)",
+    "5 (FY22–FY26)",
+    "4,099"
+   ],
+   [
+    "M&M",
+    "5 (FY22–FY26)",
+    "3 (FY24–FY26)",
+    "3,504"
+   ],
+   [
+    "MARUTI",
+    "5 (FY22–FY26)",
+    "4 (FY23–FY26)",
+    "2,124"
+   ],
+   [
+    "MAXHEALTH",
+    "5 (FY22–FY26)",
+    "4 (FY23–FY26)",
+    "2,603"
+   ],
+   [
+    "NESTLEIND",
+    "4 (FY22–FY26)",
+    "3 (FY24–FY26)",
+    "1,320"
+   ],
+   [
+    "NTPC",
+    "5 (FY22–FY26)",
+    "4 (FY23–FY26)",
+    "3,424"
+   ],
+   [
+    "ONGC",
+    "5 (FY22–FY26)",
+    "4 (FY23–FY26)",
+    "3,753"
+   ],
+   [
+    "POWERGRID",
+    "5 (FY22–FY26)",
+    "4 (FY23–FY26)",
+    "2,151"
+   ],
+   [
+    "RELIANCE",
+    "5 (FY22–FY26)",
+    "4 (FY23–FY26)",
+    "2,542"
+   ],
+   [
+    "SBILIFE",
+    "5 (FY22–FY26)",
+    "4 (FY23–FY26)",
+    "2,292"
+   ],
+   [
+    "SBIN",
+    "5 (FY22–FY26)",
+    "4 (FY22–FY26)",
+    "3,118"
+   ],
+   [
+    "SHRIRAMFIN",
+    "5 (FY22–FY26)",
+    "3 (FY24–FY26)",
+    "2,650"
+   ],
+   [
+    "SUNPHARMA",
+    "5 (FY22–FY26)",
+    "5 (FY22–FY26)",
+    "1,978"
+   ],
+   [
+    "TATACONSUM",
+    "5 (FY22–FY26)",
+    "4 (FY22–FY26)",
+    "2,253"
+   ],
+   [
+    "TATAMOTORS",
+    "1 (FY26–FY26)",
+    "1 (FY26–FY26)",
+    "532"
+   ],
+   [
+    "TATASTEEL",
+    "5 (FY22–FY26)",
+    "3 (FY24–FY26)",
+    "3,344"
+   ],
+   [
+    "TCS",
+    "5 (FY22–FY26)",
+    "4 (FY22–FY26)",
+    "1,937"
+   ],
+   [
+    "TECHM",
+    "5 (FY22–FY26)",
+    "5 (FY22–FY26)",
+    "2,834"
+   ],
+   [
+    "TITAN",
+    "5 (FY22–FY26)",
+    "3 (FY24–FY26)",
+    "1,850"
+   ],
+   [
+    "TRENT",
+    "5 (FY22–FY26)",
+    "4 (FY22–FY26)",
+    "1,281"
+   ],
+   [
+    "ULTRACEMCO",
+    "5 (FY22–FY26)",
+    "5 (FY22–FY26)",
+    "2,338"
+   ],
+   [
+    "WIPRO",
+    "5 (FY22–FY26)",
+    "5 (FY22–FY26)",
+    "2,625"
+   ],
+   [
+    "Total",
+    "253",
+    "207",
+    "137,297"
+   ]
+  ]
+ },
+ "other_docs": {
+  "columns": [
+   "Document (path below the corpus folder)",
+   "Passages"
+  ],
+  "rows": [
+   [
+    "CCI/CCI_AR_2021_22.pdf",
+    "104"
+   ],
+   [
+    "CCI/CCI_AR_2022_23.pdf",
+    "103"
+   ],
+   [
+    "CCI/CCI_AR_2023_24.pdf",
+    "83"
+   ],
+   [
+    "RBI/ANNUAL REPORTS/RBI_AR_2021_22.pdf",
+    "338"
+   ],
+   [
+    "RBI/ANNUAL REPORTS/RBI_AR_2022_23.pdf",
+    "317"
+   ],
+   [
+    "RBI/ANNUAL REPORTS/RBI_AR_2023_24.pdf",
+    "283"
+   ],
+   [
+    "RBI/ANNUAL REPORTS/RBI_AR_2024_25.pdf",
+    "286"
+   ],
+   [
+    "RBI/ANNUAL REPORTS/RBI_AR_2025_26.pdf",
+    "218"
+   ],
+   [
+    "RBI/FINANCIAL STABILITY REPORTS/RBI_FSR_Dec_2023.pdf",
+    "140"
+   ],
+   [
+    "RBI/FINANCIAL STABILITY REPORTS/RBI_FSR_Dec_2025.pdf",
+    "167"
+   ],
+   [
+    "RBI/FINANCIAL STABILITY REPORTS/RBI_FSR_June_2024.pdf",
+    "142"
+   ],
+   [
+    "RBI/FINANCIAL STABILITY REPORTS/RBI_FSR_June_2025.pdf",
+    "154"
+   ],
+   [
+    "RBI/FINANCIAL STABILITY REPORTS/RBI_FSR_June_2026.pdf",
+    "176"
+   ],
+   [
+    "SEBI/SEBI_AR_2022_23.pdf",
+    "231"
+   ],
+   [
+    "SEBI/SEBI_AR_2023_24.pdf",
+    "240"
+   ],
+   [
+    "SEBI/SEBI_AR_2024_25.pdf",
+    "240"
+   ],
+   [
+    "SEBI/SEBI_AR_2025_26.pdf",
+    "231"
+   ],
+   [
+    "1_Top_Indian_Companies_Dataset/ambitionbox_companies.xls",
+    "1"
+   ],
+   [
+    "1_Top_Indian_Companies_Dataset/ambitionbox_companies.xlsx",
+    "293"
+   ],
+   [
+    "2_AmbitionBox/output.csv",
+    "560"
+   ],
+   [
+    "3_Indian_Startup_Layoff/Layoffs_Dataset.csv",
+    "2"
+   ]
+  ]
+ },
+ "gold_source": {
+  "columns": [
+   "Source type",
+   "Development",
+   "Test",
+   "Extension (test_ext)",
+   "Total"
+  ],
+  "rows": [
+   [
+    "annual report",
+    "26",
+    "25",
+    "20",
+    "71"
+   ],
+   [
+    "brsr",
+    "0",
+    "4",
+    "3",
+    "7"
+   ],
+   [
+    "none",
+    "5",
+    "6",
+    "7",
+    "18"
+   ],
+   [
+    "regulator",
+    "4",
+    "10",
+    "8",
+    "22"
+   ],
+   [
+    "review dataset",
+    "5",
+    "18",
+    "20",
+    "43"
+   ],
+   [
+    "Total",
+    "40",
+    "63",
+    "58",
+    "161"
+   ]
+  ]
+ }
+}

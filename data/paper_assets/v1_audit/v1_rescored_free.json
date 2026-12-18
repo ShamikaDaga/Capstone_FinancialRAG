@@ -1,0 +1,79 @@
+{
+ "bm25": {
+  "refused": 53.0,
+  "v1_judge_clean": 60.0,
+  "free_clean": 57.5,
+  "free_core": 51.724137931034484,
+  "free_noretr": 66.66666666666667
+ },
+ "dense": {
+  "refused": 65.0,
+  "v1_judge_clean": 42.5,
+  "free_clean": 42.5,
+  "free_core": 37.93103448275862,
+  "free_noretr": 44.44444444444444
+ },
+ "hybrid_rerank": {
+  "refused": 48.5,
+  "v1_judge_clean": 52.5,
+  "free_clean": 52.5,
+  "free_core": 48.275862068965516,
+  "free_noretr": 55.55555555555556
+ },
+ "hyde": {
+  "refused": 56.5,
+  "v1_judge_clean": 37.5,
+  "free_clean": 40.0,
+  "free_core": 31.03448275862069,
+  "free_noretr": 55.55555555555556
+ },
+ "raptor": {
+  "refused": 60.5,
+  "v1_judge_clean": 37.5,
+  "free_clean": 40.0,
+  "free_core": 37.93103448275862,
+  "free_noretr": 33.333333333333336
+ },
+ "graphrag": {
+  "refused": 69.5,
+  "v1_judge_clean": 32.5,
+  "free_clean": 32.5,
+  "free_core": 27.586206896551722,
+  "free_noretr": 33.333333333333336
+ },
+ "crag": {
+  "refused": 55.5,
+  "v1_judge_clean": 45.0,
+  "free_clean": 47.5,
+  "free_core": 34.48275862068966,
+  "free_noretr": 77.77777777777777
+ },
+ "self_rag": {
+  "refused": 60.5,
+  "v1_judge_clean": 45.0,
+  "free_clean": 47.5,
+  "free_core": 48.275862068965516,
+  "free_noretr": 33.333333333333336
+ },
+ "adaptive_rag": {
+  "refused": 45.0,
+  "v1_judge_clean": 57.5,
+  "free_clean": 57.5,
+  "free_core": 41.37931034482759,
+  "free_noretr": 100.0
+ },
+ "multi_agent_debate": {
+  "refused": 35.0,
+  "v1_judge_clean": 47.5,
+  "free_clean": 47.5,
+  "free_core": 41.37931034482759,
+  "free_noretr": 66.66666666666667
+ },
+ "program_of_thought": {
+  "refused": 47.5,
+  "v1_judge_clean": 42.5,
+  "free_clean": 42.5,
+  "free_core": 31.03448275862069,
+  "free_noretr": 66.66666666666667
+ }
+}

@@ -1,0 +1,1529 @@
+{
+  "bm25": {
+    "q01": {
+      "answer": "Insufficient documentation in provided reports.",
+      "citations": [
+        "1_NIFTY50_Annual_Reports/EICHERMOT/EICHERMOT_AR_2023.pdf",
+        "1_NIFTY50_Annual_Reports/EICHERMOT/EICHERMOT_AR_2024.pdf",
+        "1_NIFTY50_Annual_Reports/GRASIM/GRASIM_AR_2025.pdf",
+        "1_NIFTY50_Annual_Reports/JSWSTEEL/JSWSTEEL_AR_2025.pdf"
+      ],
+      "trace": {
+        "retrieved_sources": [
+          "1_NIFTY50_Annual_Reports/JSWSTEEL/JSWSTEEL_AR_2025.pdf",
+          "1_NIFTY50_Annual_Reports/JSWSTEEL/JSWSTEEL_AR_2025.pdf",
+          "1_NIFTY50_Annual_Reports/EICHERMOT/EICHERMOT_AR_2024.pdf",
+          "1_NIFTY50_Annual_Reports/GRASIM/GRASIM_AR_2025.pdf",
+          "1_NIFTY50_Annual_Reports/EICHERMOT/EICHERMOT_AR_2023.pdf"
+        ]
+      },
+      "metrics": {
+        "recall_at_k": 0.0,
+        "precision_at_k": 0.0,
+        "reciprocal_rank": 0.0,
+        "correct": false,
+        "numerical_correct": false,
+        "execution_correct": null,
+        "faithfulness_pct": 100.0,
+        "relevance_pct": 0.0,
+        "hallucinated": false,
+        "latency_s": 11.768391999999949,
+        "total_tokens": 5459,
+        "cost_usd": 0.016472999999999998,
+        "is_adversarial": false
+      },
+      "error": null
+    },
+    "q02": {
+      "answer": "Insufficient documentation in provided reports.",
+      "citations": [
+        "1_NIFTY50_Annual_Reports/BPCL/BPCL_AR_2025.pdf",
+        "1_NIFTY50_Annual_Reports/INDIGO/INDIGO_AR_2023.pdf",
+        "1_NIFTY50_Annual_Reports/INDIGO/INDIGO_AR_2024.pdf",
+        "1_NIFTY50_Annual_Reports/INDIGO/INDIGO_AR_2025.pdf"
+      ],
+      "trace": {
+        "retrieved_sources": [
+          "1_NIFTY50_Annual_Reports/INDIGO/INDIGO_AR_2025.pdf",
+          "1_NIFTY50_Annual_Reports/INDIGO/INDIGO_AR_2023.pdf",
+          "1_NIFTY50_Annual_Reports/INDIGO/INDIGO_AR_2024.pdf",
+          "1_NIFTY50_Annual_Reports/BPCL/BPCL_AR_2025.pdf",
+          "1_NIFTY50_Annual_Reports/INDIGO/INDIGO_AR_2024.pdf"
+        ]
+      },
+      "metrics": {
+        "recall_at_k": 0.0,
+        "precision_at_k": 0.0,
+        "reciprocal_rank": 0.0,
+        "correct": false,
+        "numerical_correct": false,
+        "execution_correct": null,
+        "faithfulness_pct": 100.0,
+        "relevance_pct": 0.0,
+        "hallucinated": false,
+        "latency_s": 5.649558699999034,
+        "total_tokens": 6141,
+        "cost_usd": 0.018519,
+        "is_adversarial": false
+      },
+      "error": null
+    },
+    "q03": {
+      "answer": "To calculate the year-over-year revenue growth percentage for TCS, we use the consolidated revenue from operations figures provided in the Board\u2019s Report table:\n\n*   **FY 2024-25 Revenue:** \u20b92,55,324 crore [1_NIFTY50_Annual_Reports/TCS/TCS_AR_2025.pdf]\n*   **FY 2023-24 Revenue:** \u20b92,40,893 crore [1_NIFTY50_Annual_Reports/TCS/TCS_AR_2025.pdf]\n\n**Calculation:**\n\n1.  **Absolute Growth:** \u20b92,55,324 crore - \u20b92,40,893 crore = \u20b914,431 crore\n2.  **Growth Percentage:** (\u20b914,431 crore / \u20b92,40,893 crore) \u00d7 100\n\n$$ \\frac{14,431}{240,893} \\times 100 \\approx 5.99\\% $$\n\nThe year-over-year revenue growth percentage is approximately **6.0%**. This aligns with the statement in the report that the revenue was \"higher by 6.0% over the previous year\u2019s revenue from operations\" [1_NIFTY50_Annual_Reports/TCS/TCS_AR_2025.pdf].",
+      "citations": [
+        "1_NIFTY50_Annual_Reports/INFY/INFY_AR_2025.pdf",
+        "1_NIFTY50_Annual_Reports/M&M/M&M_AR_2026.pdf",
+        "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2025.pdf",
+        "2_NIFTY50_BRSR_Reports/INFY/INFY_BRSR_2024_25.pdf"
+      ],
+      "trace": {
+        "retrieved_sources": [
+          "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2025.pdf",
+          "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2025.pdf",
+          "1_NIFTY50_Annual_Reports/INFY/INFY_AR_2025.pdf",
+          "2_NIFTY50_BRSR_Reports/INFY/INFY_BRSR_2024_25.pdf",
+          "1_NIFTY50_Annual_Reports/M&M/M&M_AR_2026.pdf"
+        ]
+      },
+      "metrics": {
+        "recall_at_k": 1.0,
+        "precision_at_k": 0.2,
+        "reciprocal_rank": 1.0,
+        "correct": true,
+        "numerical_correct": false,
+        "execution_correct": false,
+        "faithfulness_pct": 100.0,
+        "relevance_pct": 100.0,
+        "hallucinated": false,
+        "latency_s": 5.876911800000016,
+        "total_tokens": 5414,
+        "cost_usd": 0.019998,
+        "is_adversarial": false
+      },
+      "error": null
+    },
+    "q04": {
+      "answer": "To calculate the year-over-year net profit growth percentage for TCS, we use the consolidated profit for the year figures provided in the context:\n\n*   **FY 2024-25 Consolidated Profit for the Year:** Rs. 48,797 crore [1_NIFTY50_Annual_Reports/TCS/TCS_AR_2025.pdf]\n*   **FY 2023-24 Consolidated Profit for the Year:** Rs. 46,099 crore [1_NIFTY50_Annual_Reports/TCS/TCS_AR_2025.pdf]\n\n**Calculation:**\n\n1.  **Absolute Growth:** $48,797 - 46,099 = 2,698$ crore\n2.  **Growth Percentage:** $(2,698 / 46,099) \\times 100$\n\n$$ \\frac{2,698}{46,099} \\approx 0.058526 $$\n\n$$ 0.058526 \\times 100 = 5.85\\% $$\n\nThe year-over-year net profit growth percentage is approximately **5.85%**.",
+      "citations": [
+        "1_NIFTY50_Annual_Reports/EICHERMOT/EICHERMOT_AR_2024.pdf",
+        "1_NIFTY50_Annual_Reports/M&M/M&M_AR_2026.pdf",
+        "1_NIFTY50_Annual_Reports/POWERGRID/POWERGRID_AR_2026.pdf",
+        "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2025.pdf"
+      ],
+      "trace": {
+        "retrieved_sources": [
+          "1_NIFTY50_Annual_Reports/EICHERMOT/EICHERMOT_AR_2024.pdf",
+          "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2025.pdf",
+          "1_NIFTY50_Annual_Reports/POWERGRID/POWERGRID_AR_2026.pdf",
+          "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2025.pdf",
+          "1_NIFTY50_Annual_Reports/M&M/M&M_AR_2026.pdf"
+        ]
+      },
+      "metrics": {
+        "recall_at_k": 1.0,
+        "precision_at_k": 0.2,
+        "reciprocal_rank": 0.5,
+        "correct": true,
+        "numerical_correct": false,
+        "execution_correct": false,
+        "faithfulness_pct": 100.0,
+        "relevance_pct": 100.0,
+        "hallucinated": false,
+        "latency_s": 4.313981699999204,
+        "total_tokens": 5713,
+        "cost_usd": 0.020487,
+        "is_adversarial": false
+      },
+      "error": null
+    },
+    "q05": {
+      "answer": "Insufficient documentation in provided reports.",
+      "citations": [
+        "1_NIFTY50_Annual_Reports/ITC/ITC_AR_2022.pdf",
+        "1_NIFTY50_Annual_Reports/ITC/ITC_AR_2023.pdf",
+        "1_NIFTY50_Annual_Reports/ITC/ITC_AR_2024.pdf",
+        "1_NIFTY50_Annual_Reports/ITC/ITC_AR_2025.pdf"
+      ],
+      "trace": {
+        "retrieved_sources": [
+          "1_NIFTY50_Annual_Reports/ITC/ITC_AR_2023.pdf",
+          "1_NIFTY50_Annual_Reports/ITC/ITC_AR_2022.pdf",
+          "1_NIFTY50_Annual_Reports/ITC/ITC_AR_2025.pdf",
+          "1_NIFTY50_Annual_Reports/ITC/ITC_AR_2024.pdf",
+          "1_NIFTY50_Annual_Reports/ITC/ITC_AR_2023.pdf"
+        ]
+      },
+      "metrics": {
+        "recall_at_k": 1.0,
+        "precision_at_k": 0.2,
+        "reciprocal_rank": 0.3333333333333333,
+        "correct": false,
+        "numerical_correct": false,
+        "execution_correct": null,
+        "faithfulness_pct": 100.0,
+        "relevance_pct": 0.0,
+        "hallucinated": false,
+        "latency_s": 3.110996699999305,
+        "total_tokens": 4038,
+        "cost_usd": 0.01221,
+        "is_adversarial": false
+      },
+      "error": null
+    },
+    "q06": {
+      "answer": "Insufficient documentation in provided reports.",
+      "citations": [
+        "1_NIFTY50_Annual_Reports/ITC/ITC_AR_2022.pdf",
+        "1_NIFTY50_Annual_Reports/ITC/ITC_AR_2023.pdf",
+        "1_NIFTY50_Annual_Reports/ITC/ITC_AR_2024.pdf",
+        "1_NIFTY50_Annual_Reports/ITC/ITC_AR_2025.pdf"
+      ],
+      "trace": {
+        "retrieved_sources": [
+          "1_NIFTY50_Annual_Reports/ITC/ITC_AR_2023.pdf",
+          "1_NIFTY50_Annual_Reports/ITC/ITC_AR_2022.pdf",
+          "1_NIFTY50_Annual_Reports/ITC/ITC_AR_2025.pdf",
+          "1_NIFTY50_Annual_Reports/ITC/ITC_AR_2024.pdf",
+          "1_NIFTY50_Annual_Reports/ITC/ITC_AR_2023.pdf"
+        ]
+      },
+      "metrics": {
+        "recall_at_k": 1.0,
+        "precision_at_k": 0.2,
+        "reciprocal_rank": 0.3333333333333333,
+        "correct": false,
+        "numerical_correct": false,
+        "execution_correct": null,
+        "faithfulness_pct": 0.0,
+        "relevance_pct": 0.0,
+        "hallucinated": true,
+        "latency_s": 2.2200192999989667,
+        "total_tokens": 4038,
+        "cost_usd": 0.01221,
+        "is_adversarial": false
+      },
+      "error": null
+    },
+    "q07": {
+      "answer": null,
+      "citations": [],
+      "trace": {},
+      "metrics": {},
+      "error": "RetryError[<Future at 0x18cd1147920 state=finished raised APIConnectionError>]"
+    },
+    "q08": {
+      "answer": null,
+      "citations": [],
+      "trace": {},
+      "metrics": {},
+      "error": "RetryError[<Future at 0x18d22b112d0 state=finished raised APIConnectionError>]"
+    },
+    "q09": {
+      "answer": null,
+      "citations": [],
+      "trace": {},
+      "metrics": {},
+      "error": "RetryError[<Future at 0x18d2253e3d0 state=finished raised APIConnectionError>]"
+    },
+    "q10": {
+      "answer": null,
+      "citations": [],
+      "trace": {},
+      "metrics": {},
+      "error": "RetryError[<Future at 0x18d21f377d0 state=finished raised APIConnectionError>]"
+    },
+    "q11": {
+      "answer": null,
+      "citations": [],
+      "trace": {},
+      "metrics": {},
+      "error": "RetryError[<Future at 0x18d2253e950 state=finished raised APIConnectionError>]"
+    },
+    "q12": {
+      "answer": null,
+      "citations": [],
+      "trace": {},
+      "metrics": {},
+      "error": "RetryError[<Future at 0x18d22b137d0 state=finished raised APIConnectionError>]"
+    },
+    "q13": {
+      "answer": null,
+      "citations": [],
+      "trace": {},
+      "metrics": {},
+      "error": "RetryError[<Future at 0x18d22cda550 state=finished raised APIConnectionError>]"
+    },
+    "q14": {
+      "answer": null,
+      "citations": [],
+      "trace": {},
+      "metrics": {},
+      "error": "RetryError[<Future at 0x18d22b135d0 state=finished raised APIConnectionError>]"
+    },
+    "q15": {
+      "answer": null,
+      "citations": [],
+      "trace": {},
+      "metrics": {},
+      "error": "RetryError[<Future at 0x18d22b131d0 state=finished raised APIConnectionError>]"
+    },
+    "q16": {
+      "answer": null,
+      "citations": [],
+      "trace": {},
+      "metrics": {},
+      "error": "RetryError[<Future at 0x18d2253c950 state=finished raised APIConnectionError>]"
+    },
+    "q17": {
+      "answer": null,
+      "citations": [],
+      "trace": {},
+      "metrics": {},
+      "error": "RetryError[<Future at 0x18d22cd88d0 state=finished raised APIConnectionError>]"
+    },
+    "q18": {
+      "answer": null,
+      "citations": [],
+      "trace": {},
+      "metrics": {},
+      "error": "RetryError[<Future at 0x18d2253d550 state=finished raised APIConnectionError>]"
+    },
+    "q19": {
+      "answer": null,
+      "citations": [],
+      "trace": {},
+      "metrics": {},
+      "error": "RetryError[<Future at 0x18d22e0d050 state=finished raised APIConnectionError>]"
+    },
+    "q20": {
+      "answer": null,
+      "citations": [],
+      "trace": {},
+      "metrics": {},
+      "error": "RetryError[<Future at 0x18d22cd9350 state=finished raised APIConnectionError>]"
+    }
+  },
+  "dense": {
+    "q01": {
+      "answer": null,
+      "citations": [],
+      "trace": {},
+      "metrics": {},
+      "error": "RetryError[<Future at 0x18d22e0eed0 state=finished raised APIConnectionError>]"
+    },
+    "q02": {
+      "answer": null,
+      "citations": [],
+      "trace": {},
+      "metrics": {},
+      "error": "RetryError[<Future at 0x18d22cda550 state=finished raised APIConnectionError>]"
+    },
+    "q03": {
+      "answer": null,
+      "citations": [],
+      "trace": {},
+      "metrics": {},
+      "error": "RetryError[<Future at 0x18d22cd9450 state=finished raised APIConnectionError>]"
+    },
+    "q04": {
+      "answer": null,
+      "citations": [],
+      "trace": {},
+      "metrics": {},
+      "error": "RetryError[<Future at 0x18d22b110d0 state=finished raised APIConnectionError>]"
+    },
+    "q05": {
+      "answer": null,
+      "citations": [],
+      "trace": {},
+      "metrics": {},
+      "error": "RetryError[<Future at 0x18d22cd89d0 state=finished raised APIConnectionError>]"
+    },
+    "q06": {
+      "answer": null,
+      "citations": [],
+      "trace": {},
+      "metrics": {},
+      "error": "RetryError[<Future at 0x18d22cd9d50 state=finished raised APIConnectionError>]"
+    },
+    "q07": {
+      "answer": null,
+      "citations": [],
+      "trace": {},
+      "metrics": {},
+      "error": "RetryError[<Future at 0x18d22b12ad0 state=finished raised APIConnectionError>]"
+    },
+    "q08": {
+      "answer": null,
+      "citations": [],
+      "trace": {},
+      "metrics": {},
+      "error": "RetryError[<Future at 0x18d22e0ddd0 state=finished raised APIConnectionError>]"
+    },
+    "q09": {
+      "answer": null,
+      "citations": [],
+      "trace": {},
+      "metrics": {},
+      "error": "RetryError[<Future at 0x18d22e0c5d0 state=finished raised APIConnectionError>]"
+    },
+    "q10": {
+      "answer": null,
+      "citations": [],
+      "trace": {},
+      "metrics": {},
+      "error": "RetryError[<Future at 0x18d22b112d0 state=finished raised APIConnectionError>]"
+    },
+    "q11": {
+      "answer": null,
+      "citations": [],
+      "trace": {},
+      "metrics": {},
+      "error": "RetryError[<Future at 0x18d22cd9cd0 state=finished raised APIConnectionError>]"
+    },
+    "q12": {
+      "answer": null,
+      "citations": [],
+      "trace": {},
+      "metrics": {},
+      "error": "RetryError[<Future at 0x18cd9657850 state=finished raised APIConnectionError>]"
+    },
+    "q13": {
+      "answer": null,
+      "citations": [],
+      "trace": {},
+      "metrics": {},
+      "error": "RetryError[<Future at 0x18d22b115d0 state=finished raised APIConnectionError>]"
+    },
+    "q14": {
+      "answer": null,
+      "citations": [],
+      "trace": {},
+      "metrics": {},
+      "error": "RetryError[<Future at 0x18d22e0fcd0 state=finished raised APIConnectionError>]"
+    },
+    "q15": {
+      "answer": null,
+      "citations": [],
+      "trace": {},
+      "metrics": {},
+      "error": "RetryError[<Future at 0x18d2253f250 state=finished raised APIConnectionError>]"
+    },
+    "q16": {
+      "answer": null,
+      "citations": [],
+      "trace": {},
+      "metrics": {},
+      "error": "RetryError[<Future at 0x18d22b108d0 state=finished raised APIConnectionError>]"
+    },
+    "q17": {
+      "answer": null,
+      "citations": [],
+      "trace": {},
+      "metrics": {},
+      "error": "RetryError[<Future at 0x18d22e0f650 state=finished raised APIConnectionError>]"
+    },
+    "q18": {
+      "answer": null,
+      "citations": [],
+      "trace": {},
+      "metrics": {},
+      "error": "RetryError[<Future at 0x18cdc71ddd0 state=finished raised APIConnectionError>]"
+    },
+    "q19": {
+      "answer": null,
+      "citations": [],
+      "trace": {},
+      "metrics": {},
+      "error": "RetryError[<Future at 0x18d2253cc50 state=finished raised APIConnectionError>]"
+    },
+    "q20": {
+      "answer": null,
+      "citations": [],
+      "trace": {},
+      "metrics": {},
+      "error": "RetryError[<Future at 0x18d2253ced0 state=finished raised APIConnectionError>]"
+    }
+  },
+  "hybrid_rerank": {
+    "q01": {
+      "answer": null,
+      "citations": [],
+      "trace": {},
+      "metrics": {},
+      "error": "We couldn't connect to 'https://huggingface.co' to load the files, and couldn't find them in the cached files.\nCheck your internet connection or see how to run the library in offline mode at 'https://huggingface.co/docs/transformers/installation#offline-mode'."
+    },
+    "q02": {
+      "answer": null,
+      "citations": [],
+      "trace": {},
+      "metrics": {},
+      "error": "We couldn't connect to 'https://huggingface.co' to load the files, and couldn't find them in the cached files.\nCheck your internet connection or see how to run the library in offline mode at 'https://huggingface.co/docs/transformers/installation#offline-mode'."
+    },
+    "q03": {
+      "answer": null,
+      "citations": [],
+      "trace": {},
+      "metrics": {},
+      "error": "We couldn't connect to 'https://huggingface.co' to load the files, and couldn't find them in the cached files.\nCheck your internet connection or see how to run the library in offline mode at 'https://huggingface.co/docs/transformers/installation#offline-mode'."
+    },
+    "q04": {
+      "answer": null,
+      "citations": [],
+      "trace": {},
+      "metrics": {},
+      "error": "We couldn't connect to 'https://huggingface.co' to load the files, and couldn't find them in the cached files.\nCheck your internet connection or see how to run the library in offline mode at 'https://huggingface.co/docs/transformers/installation#offline-mode'."
+    },
+    "q05": {
+      "answer": null,
+      "citations": [],
+      "trace": {},
+      "metrics": {},
+      "error": "We couldn't connect to 'https://huggingface.co' to load the files, and couldn't find them in the cached files.\nCheck your internet connection or see how to run the library in offline mode at 'https://huggingface.co/docs/transformers/installation#offline-mode'."
+    },
+    "q06": {
+      "answer": null,
+      "citations": [],
+      "trace": {},
+      "metrics": {},
+      "error": "We couldn't connect to 'https://huggingface.co' to load the files, and couldn't find them in the cached files.\nCheck your internet connection or see how to run the library in offline mode at 'https://huggingface.co/docs/transformers/installation#offline-mode'."
+    },
+    "q07": {
+      "answer": null,
+      "citations": [],
+      "trace": {},
+      "metrics": {},
+      "error": "We couldn't connect to 'https://huggingface.co' to load the files, and couldn't find them in the cached files.\nCheck your internet connection or see how to run the library in offline mode at 'https://huggingface.co/docs/transformers/installation#offline-mode'."
+    },
+    "q08": {
+      "answer": null,
+      "citations": [],
+      "trace": {},
+      "metrics": {},
+      "error": "We couldn't connect to 'https://huggingface.co' to load the files, and couldn't find them in the cached files.\nCheck your internet connection or see how to run the library in offline mode at 'https://huggingface.co/docs/transformers/installation#offline-mode'."
+    },
+    "q09": {
+      "answer": null,
+      "citations": [],
+      "trace": {},
+      "metrics": {},
+      "error": "We couldn't connect to 'https://huggingface.co' to load the files, and couldn't find them in the cached files.\nCheck your internet connection or see how to run the library in offline mode at 'https://huggingface.co/docs/transformers/installation#offline-mode'."
+    },
+    "q10": {
+      "answer": null,
+      "citations": [],
+      "trace": {},
+      "metrics": {},
+      "error": "We couldn't connect to 'https://huggingface.co' to load the files, and couldn't find them in the cached files.\nCheck your internet connection or see how to run the library in offline mode at 'https://huggingface.co/docs/transformers/installation#offline-mode'."
+    },
+    "q11": {
+      "answer": null,
+      "citations": [],
+      "trace": {},
+      "metrics": {},
+      "error": "We couldn't connect to 'https://huggingface.co' to load the files, and couldn't find them in the cached files.\nCheck your internet connection or see how to run the library in offline mode at 'https://huggingface.co/docs/transformers/installation#offline-mode'."
+    },
+    "q12": {
+      "answer": null,
+      "citations": [],
+      "trace": {},
+      "metrics": {},
+      "error": "We couldn't connect to 'https://huggingface.co' to load the files, and couldn't find them in the cached files.\nCheck your internet connection or see how to run the library in offline mode at 'https://huggingface.co/docs/transformers/installation#offline-mode'."
+    },
+    "q13": {
+      "answer": null,
+      "citations": [],
+      "trace": {},
+      "metrics": {},
+      "error": "We couldn't connect to 'https://huggingface.co' to load the files, and couldn't find them in the cached files.\nCheck your internet connection or see how to run the library in offline mode at 'https://huggingface.co/docs/transformers/installation#offline-mode'."
+    },
+    "q14": {
+      "answer": null,
+      "citations": [],
+      "trace": {},
+      "metrics": {},
+      "error": "We couldn't connect to 'https://huggingface.co' to load the files, and couldn't find them in the cached files.\nCheck your internet connection or see how to run the library in offline mode at 'https://huggingface.co/docs/transformers/installation#offline-mode'."
+    },
+    "q15": {
+      "answer": null,
+      "citations": [],
+      "trace": {},
+      "metrics": {},
+      "error": "We couldn't connect to 'https://huggingface.co' to load the files, and couldn't find them in the cached files.\nCheck your internet connection or see how to run the library in offline mode at 'https://huggingface.co/docs/transformers/installation#offline-mode'."
+    },
+    "q16": {
+      "answer": null,
+      "citations": [],
+      "trace": {},
+      "metrics": {},
+      "error": "We couldn't connect to 'https://huggingface.co' to load the files, and couldn't find them in the cached files.\nCheck your internet connection or see how to run the library in offline mode at 'https://huggingface.co/docs/transformers/installation#offline-mode'."
+    },
+    "q17": {
+      "answer": null,
+      "citations": [],
+      "trace": {},
+      "metrics": {},
+      "error": "We couldn't connect to 'https://huggingface.co' to load the files, and couldn't find them in the cached files.\nCheck your internet connection or see how to run the library in offline mode at 'https://huggingface.co/docs/transformers/installation#offline-mode'."
+    },
+    "q18": {
+      "answer": null,
+      "citations": [],
+      "trace": {},
+      "metrics": {},
+      "error": "We couldn't connect to 'https://huggingface.co' to load the files, and couldn't find them in the cached files.\nCheck your internet connection or see how to run the library in offline mode at 'https://huggingface.co/docs/transformers/installation#offline-mode'."
+    },
+    "q19": {
+      "answer": null,
+      "citations": [],
+      "trace": {},
+      "metrics": {},
+      "error": "We couldn't connect to 'https://huggingface.co' to load the files, and couldn't find them in the cached files.\nCheck your internet connection or see how to run the library in offline mode at 'https://huggingface.co/docs/transformers/installation#offline-mode'."
+    },
+    "q20": {
+      "answer": null,
+      "citations": [],
+      "trace": {},
+      "metrics": {},
+      "error": "We couldn't connect to 'https://huggingface.co' to load the files, and couldn't find them in the cached files.\nCheck your internet connection or see how to run the library in offline mode at 'https://huggingface.co/docs/transformers/installation#offline-mode'."
+    }
+  },
+  "hyde": {
+    "q01": {
+      "answer": null,
+      "citations": [],
+      "trace": {},
+      "metrics": {},
+      "error": "RetryError[<Future at 0x18d22b13750 state=finished raised APIConnectionError>]"
+    },
+    "q02": {
+      "answer": null,
+      "citations": [],
+      "trace": {},
+      "metrics": {},
+      "error": "RetryError[<Future at 0x18d22e0d750 state=finished raised APIConnectionError>]"
+    },
+    "q03": {
+      "answer": null,
+      "citations": [],
+      "trace": {},
+      "metrics": {},
+      "error": "RetryError[<Future at 0x18d224bbed0 state=finished raised APIConnectionError>]"
+    },
+    "q04": {
+      "answer": null,
+      "citations": [],
+      "trace": {},
+      "metrics": {},
+      "error": "RetryError[<Future at 0x18d22b13450 state=finished raised APIConnectionError>]"
+    },
+    "q05": {
+      "answer": null,
+      "citations": [],
+      "trace": {},
+      "metrics": {},
+      "error": "RetryError[<Future at 0x18d2253d350 state=finished raised APIConnectionError>]"
+    },
+    "q06": {
+      "answer": null,
+      "citations": [],
+      "trace": {},
+      "metrics": {},
+      "error": "RetryError[<Future at 0x18d22cdbf50 state=finished raised APIConnectionError>]"
+    },
+    "q07": {
+      "answer": null,
+      "citations": [],
+      "trace": {},
+      "metrics": {},
+      "error": "RetryError[<Future at 0x18d22e0eb50 state=finished raised APIConnectionError>]"
+    },
+    "q08": {
+      "answer": null,
+      "citations": [],
+      "trace": {},
+      "metrics": {},
+      "error": "RetryError[<Future at 0x18d2253d750 state=finished raised APIConnectionError>]"
+    },
+    "q09": {
+      "answer": null,
+      "citations": [],
+      "trace": {},
+      "metrics": {},
+      "error": "RetryError[<Future at 0x18d22cd9bd0 state=finished raised APIConnectionError>]"
+    },
+    "q10": {
+      "answer": null,
+      "citations": [],
+      "trace": {},
+      "metrics": {},
+      "error": "RetryError[<Future at 0x18d22e0ccd0 state=finished raised APIConnectionError>]"
+    },
+    "q11": {
+      "answer": null,
+      "citations": [],
+      "trace": {},
+      "metrics": {},
+      "error": "RetryError[<Future at 0x18d22e0c4d0 state=finished raised APIConnectionError>]"
+    },
+    "q12": {
+      "answer": null,
+      "citations": [],
+      "trace": {},
+      "metrics": {},
+      "error": "RetryError[<Future at 0x18d224bb950 state=finished raised APIConnectionError>]"
+    },
+    "q13": {
+      "answer": null,
+      "citations": [],
+      "trace": {},
+      "metrics": {},
+      "error": "RetryError[<Future at 0x18d2253c8d0 state=finished raised APIConnectionError>]"
+    },
+    "q14": {
+      "answer": null,
+      "citations": [],
+      "trace": {},
+      "metrics": {},
+      "error": "RetryError[<Future at 0x18d232683d0 state=finished raised APIConnectionError>]"
+    },
+    "q15": {
+      "answer": null,
+      "citations": [],
+      "trace": {},
+      "metrics": {},
+      "error": "RetryError[<Future at 0x18d22b107d0 state=finished raised APIConnectionError>]"
+    },
+    "q16": {
+      "answer": null,
+      "citations": [],
+      "trace": {},
+      "metrics": {},
+      "error": "RetryError[<Future at 0x18d22cd8150 state=finished raised APIConnectionError>]"
+    },
+    "q17": {
+      "answer": null,
+      "citations": [],
+      "trace": {},
+      "metrics": {},
+      "error": "RetryError[<Future at 0x18d232696d0 state=finished raised APIConnectionError>]"
+    },
+    "q18": {
+      "answer": null,
+      "citations": [],
+      "trace": {},
+      "metrics": {},
+      "error": "RetryError[<Future at 0x18d22cdb850 state=finished raised APIConnectionError>]"
+    },
+    "q19": {
+      "answer": null,
+      "citations": [],
+      "trace": {},
+      "metrics": {},
+      "error": "RetryError[<Future at 0x18d23547550 state=finished raised APIConnectionError>]"
+    },
+    "q20": {
+      "answer": null,
+      "citations": [],
+      "trace": {},
+      "metrics": {},
+      "error": "RetryError[<Future at 0x18d2253c6d0 state=finished raised APIConnectionError>]"
+    }
+  },
+  "raptor": {
+    "q01": {
+      "answer": null,
+      "citations": [],
+      "trace": {},
+      "metrics": {},
+      "error": "RetryError[<Future at 0x18d224ba8d0 state=finished raised APIConnectionError>]"
+    },
+    "q02": {
+      "answer": "Based on the provided context, the document for TCS's FY 2024-25 (TCS_AR_2025.pdf) lists the \"Operating Profit\" as \u20b962,165 crore [1_NIFTY50_Annual_Reports/TCS/TCS_AR_2025.pdf]. However, the specific figure for \"consolidated profit for the year\" or \"net profit\" (Profit After Tax) is not explicitly stated in the provided text snippets for TCS. The text provides Revenue, Operating Profit, Operating Margin, EPS, and Cash Flow data, but does not list the final Net Profit figure for FY 2025.\n\nInsufficient documentation in provided reports.",
+      "citations": [
+        "1_NIFTY50_Annual_Reports/TATACONSUM/TATACONSUM_AR_2025.pdf",
+        "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2023.pdf",
+        "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2024.pdf",
+        "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2025.pdf",
+        "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2026.pdf"
+      ],
+      "trace": {
+        "retrieved_sources": [
+          "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2025.pdf",
+          "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2024.pdf",
+          "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2026.pdf",
+          "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2023.pdf",
+          "1_NIFTY50_Annual_Reports/TATACONSUM/TATACONSUM_AR_2025.pdf"
+        ],
+        "raptor_branches_selected": [
+          "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2025.pdf",
+          "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2024.pdf",
+          "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2026.pdf",
+          "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2023.pdf",
+          "1_NIFTY50_Annual_Reports/TATACONSUM/TATACONSUM_AR_2025.pdf"
+        ]
+      },
+      "metrics": {
+        "recall_at_k": 1.0,
+        "precision_at_k": 0.2,
+        "reciprocal_rank": 1.0,
+        "correct": false,
+        "numerical_correct": false,
+        "execution_correct": null,
+        "faithfulness_pct": 100.0,
+        "relevance_pct": 100.0,
+        "hallucinated": false,
+        "latency_s": 12101.233663300001,
+        "total_tokens": 227562,
+        "cost_usd": 0.943722,
+        "is_adversarial": false
+      },
+      "error": null
+    },
+    "q03": {
+      "answer": "To calculate the year-over-year revenue growth percentage for FY 2024-25, we use the consolidated revenue from operations figures provided in the Board\u2019s Report table within the TCS Annual Report 2026.\n\n1.  **Identify the Revenue Figures:**\n    *   Consolidated Revenue from Operations for FY 2024-25 (FY 2025): \u20b92,55,324 crore [1_NIFTY50_Annual_Reports/TCS/TCS_AR_2026.pdf]\n    *   Consolidated Revenue from Operations for FY 2023-24 (FY 2024): \u20b92,40,893 crore [1_NIFTY50_Annual_Reports/TCS/TCS_AR_2026.pdf]\n\n2.  **Calculate the Growth:**\n    *   Formula: $((\\text{Current Year Revenue} - \\text{Previous Year Revenue}) / \\text{Previous Year Revenue}) \\times 100$\n    *   Difference: $2,55,324 - 2,40,893 = 14,431$ crore\n    *   Growth Percentage: $(14,431 / 2,40,893) \\times 100 \\approx 5.99\\%$\n\nThe year-over-year revenue growth percentage is approximately **6.0%**.",
+      "citations": [
+        "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2023.pdf",
+        "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2024.pdf",
+        "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2025.pdf",
+        "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2026.pdf"
+      ],
+      "trace": {
+        "retrieved_sources": [
+          "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2023.pdf",
+          "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2026.pdf",
+          "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2024.pdf",
+          "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2026.pdf",
+          "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2025.pdf"
+        ],
+        "raptor_branches_selected": [
+          "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2023.pdf",
+          "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2026.pdf",
+          "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2024.pdf",
+          "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2026.pdf",
+          "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2025.pdf"
+        ]
+      },
+      "metrics": {
+        "recall_at_k": 1.0,
+        "precision_at_k": 0.2,
+        "reciprocal_rank": 0.2,
+        "correct": true,
+        "numerical_correct": false,
+        "execution_correct": false,
+        "faithfulness_pct": 100.0,
+        "relevance_pct": 100.0,
+        "hallucinated": false,
+        "latency_s": 4.998560900003213,
+        "total_tokens": 5903,
+        "cost_usd": 0.021549,
+        "is_adversarial": false
+      },
+      "error": null
+    },
+    "q04": {
+      "answer": "Insufficient documentation in provided reports.",
+      "citations": [
+        "1_NIFTY50_Annual_Reports/HCLTECH/HCLTECH_AR_2024.pdf",
+        "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2023.pdf",
+        "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2024.pdf",
+        "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2025.pdf",
+        "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2026.pdf"
+      ],
+      "trace": {
+        "retrieved_sources": [
+          "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2023.pdf",
+          "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2026.pdf",
+          "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2024.pdf",
+          "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2025.pdf",
+          "1_NIFTY50_Annual_Reports/HCLTECH/HCLTECH_AR_2024.pdf"
+        ],
+        "raptor_branches_selected": [
+          "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2023.pdf",
+          "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2026.pdf",
+          "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2024.pdf",
+          "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2025.pdf",
+          "1_NIFTY50_Annual_Reports/HCLTECH/HCLTECH_AR_2024.pdf"
+        ]
+      },
+      "metrics": {
+        "recall_at_k": 1.0,
+        "precision_at_k": 0.2,
+        "reciprocal_rank": 0.25,
+        "correct": false,
+        "numerical_correct": false,
+        "execution_correct": false,
+        "faithfulness_pct": 100.0,
+        "relevance_pct": 0.0,
+        "hallucinated": false,
+        "latency_s": 3.881131499998446,
+        "total_tokens": 5783,
+        "cost_usd": 0.017445,
+        "is_adversarial": false
+      },
+      "error": null
+    },
+    "q05": {
+      "answer": "Insufficient documentation in provided reports.",
+      "citations": [
+        "1_NIFTY50_Annual_Reports/ITC/ITC_AR_2022.pdf",
+        "1_NIFTY50_Annual_Reports/ITC/ITC_AR_2023.pdf",
+        "1_NIFTY50_Annual_Reports/ITC/ITC_AR_2024.pdf",
+        "1_NIFTY50_Annual_Reports/ITC/ITC_AR_2025.pdf"
+      ],
+      "trace": {
+        "retrieved_sources": [
+          "1_NIFTY50_Annual_Reports/ITC/ITC_AR_2023.pdf",
+          "1_NIFTY50_Annual_Reports/ITC/ITC_AR_2025.pdf",
+          "1_NIFTY50_Annual_Reports/ITC/ITC_AR_2024.pdf",
+          "1_NIFTY50_Annual_Reports/ITC/ITC_AR_2025.pdf",
+          "1_NIFTY50_Annual_Reports/ITC/ITC_AR_2022.pdf"
+        ],
+        "raptor_branches_selected": [
+          "1_NIFTY50_Annual_Reports/ITC/ITC_AR_2023.pdf",
+          "1_NIFTY50_Annual_Reports/ITC/ITC_AR_2025.pdf",
+          "1_NIFTY50_Annual_Reports/ITC/ITC_AR_2024.pdf",
+          "1_NIFTY50_Annual_Reports/ITC/ITC_AR_2025.pdf",
+          "1_NIFTY50_Annual_Reports/ITC/ITC_AR_2022.pdf"
+        ]
+      },
+      "metrics": {
+        "recall_at_k": 1.0,
+        "precision_at_k": 0.2,
+        "reciprocal_rank": 0.5,
+        "correct": false,
+        "numerical_correct": false,
+        "execution_correct": null,
+        "faithfulness_pct": 100.0,
+        "relevance_pct": 0.0,
+        "hallucinated": false,
+        "latency_s": 3.027407499997935,
+        "total_tokens": 4534,
+        "cost_usd": 0.013698,
+        "is_adversarial": false
+      },
+      "error": null
+    },
+    "q06": {
+      "answer": "Based on the provided context, the specific claim regarding the number of consecutive years ITC has maintained 'carbon positive' status is found in the **ITC_AR_2023.pdf** document, not the 2025 report. The 2025 report discusses the commitment to 'Net Zero Operations' by 2050 but does not explicitly state the number of consecutive years for 'carbon positive' status in the provided text snippets.\n\nHowever, the **ITC_AR_2023.pdf** states: \"Your Company is the only enterprise in the world of comparable dimensions to have achieved and sustained the three key global indices of environmental sustainability of being \u2018water positive\u2019 (for 21 years), \u2018carbon positive\u2019 (for 18 years), and \u2018solid waste recycling positive\u2019 (for 16 years).\" [1_NIFTY50_Annual_Reports/ITC/ITC_AR_2023.pdf]\n\nSince the question specifically asks \"According to ITC's Report and Accounts 2025\", and the provided text from **ITC_AR_2025.pdf** does not contain the specific number of consecutive years for 'carbon positive' status (it only mentions the Net Zero commitment and ESG ratings), the strict answer based *only* on the 2025 report text provided is that the information is not present in that specific document's provided excerpt.\n\nHowever, if the question implies using the available context to answer the factual query about ITC's status as reported in their annual reports (noting the discrepancy in the prompt's source attribution vs the available data), the 2023 report provides the figure.\n\nLet's re-read the prompt constraints: \"Answer questions strictly from the provided Indian corporate/regulatory context... If the context does not contain the answer, reply exactly: 'Insufficient documentation in provided reports.'\"\n\nThe question asks: \"According to ITC's Report and Accounts 2025...\"\nThe provided text for **ITC_AR_2025.pdf** [1_NIFTY50_Annual_Reports/ITC/ITC_AR_2025.pdf] mentions:\n- Commitment to 'Net Zero Operations' by 2050.\n- 'AA' rating by MSCI-ESG for the seventh consecutive year.\n- Inclusion in Dow Jones Sustainability Emerging Markets Index for the fifth year in a row.\n- CDP scores.\n- It does **not** state the number of consecutive years for 'carbon positive' status.\n\nThe text for **ITC_AR_2023.pdf** [1_NIFTY50_Annual_Reports/ITC/ITC_AR_2023.pdf] states:\n- 'carbon positive' (for 18 years).\n\nSince the question explicitly restricts the source to \"ITC's Report and Accounts 2025\", and the provided excerpt from that specific report does not contain the answer, I must follow the instruction to state insufficient documentation if the *specific* source requested does not contain the answer, or if the context as a whole doesn't support the specific attribution.\n\nHowever, often in these tasks, if the fact is present in the *provided context* (even if in a different year's report), it might be the intended answer, but the prompt is very specific: \"According to ITC's Report and Accounts 2025\". The 2025 report text provided does not contain this statistic.\n\nLet's look closely at the 2025 text again.\n\"targets, your Company is enhancing its long-term climate-related goals by committing to achieve \u2018Net Zero Operations\u2019 by 2050...\"\n\"During the year, your Company sustained its \u2018AA\u2019 rating by MSCI-ESG for the seventh consecutive year...\"\nNo mention of \"carbon positive\" years.\n\nTherefore, the provided text from the 2025 report does not answer the question.\n\nInsufficient documentation in provided reports.",
+      "citations": [
+        "1_NIFTY50_Annual_Reports/ITC/ITC_AR_2023.pdf",
+        "1_NIFTY50_Annual_Reports/ITC/ITC_AR_2025.pdf",
+        "1_NIFTY50_Annual_Reports/ITC/ITC_AR_2026.pdf",
+        "2_NIFTY50_BRSR_Reports/ITC/ITC_BRSR_2025_26.pdf"
+      ],
+      "trace": {
+        "retrieved_sources": [
+          "1_NIFTY50_Annual_Reports/ITC/ITC_AR_2026.pdf",
+          "1_NIFTY50_Annual_Reports/ITC/ITC_AR_2025.pdf",
+          "1_NIFTY50_Annual_Reports/ITC/ITC_AR_2023.pdf",
+          "1_NIFTY50_Annual_Reports/ITC/ITC_AR_2023.pdf",
+          "2_NIFTY50_BRSR_Reports/ITC/ITC_BRSR_2025_26.pdf"
+        ],
+        "raptor_branches_selected": [
+          "1_NIFTY50_Annual_Reports/ITC/ITC_AR_2026.pdf",
+          "1_NIFTY50_Annual_Reports/ITC/ITC_AR_2025.pdf",
+          "1_NIFTY50_Annual_Reports/ITC/ITC_AR_2023.pdf",
+          "1_NIFTY50_Annual_Reports/ITC/ITC_AR_2023.pdf",
+          "2_NIFTY50_BRSR_Reports/ITC/ITC_BRSR_2025_26.pdf"
+        ]
+      },
+      "metrics": {
+        "recall_at_k": 1.0,
+        "precision_at_k": 0.2,
+        "reciprocal_rank": 0.5,
+        "correct": false,
+        "numerical_correct": false,
+        "execution_correct": null,
+        "faithfulness_pct": 0.0,
+        "relevance_pct": 0.0,
+        "hallucinated": true,
+        "latency_s": 4.48895469999843,
+        "total_tokens": 5013,
+        "cost_usd": 0.025227,
+        "is_adversarial": false
+      },
+      "error": null
+    },
+    "q07": {
+      "answer": "Insufficient documentation in provided reports.",
+      "citations": [
+        "1_NIFTY50_Annual_Reports/ITC/ITC_AR_2022.pdf",
+        "1_NIFTY50_Annual_Reports/ITC/ITC_AR_2023.pdf",
+        "1_NIFTY50_Annual_Reports/ITC/ITC_AR_2024.pdf"
+      ],
+      "trace": {
+        "retrieved_sources": [
+          "1_NIFTY50_Annual_Reports/ITC/ITC_AR_2022.pdf",
+          "1_NIFTY50_Annual_Reports/ITC/ITC_AR_2024.pdf",
+          "1_NIFTY50_Annual_Reports/ITC/ITC_AR_2023.pdf",
+          "1_NIFTY50_Annual_Reports/ITC/ITC_AR_2023.pdf",
+          "1_NIFTY50_Annual_Reports/ITC/ITC_AR_2023.pdf"
+        ],
+        "raptor_branches_selected": [
+          "1_NIFTY50_Annual_Reports/ITC/ITC_AR_2022.pdf",
+          "1_NIFTY50_Annual_Reports/ITC/ITC_AR_2024.pdf",
+          "1_NIFTY50_Annual_Reports/ITC/ITC_AR_2023.pdf",
+          "1_NIFTY50_Annual_Reports/ITC/ITC_AR_2023.pdf",
+          "1_NIFTY50_Annual_Reports/ITC/ITC_AR_2023.pdf"
+        ]
+      },
+      "metrics": {
+        "recall_at_k": 0.0,
+        "precision_at_k": 0.0,
+        "reciprocal_rank": 0.0,
+        "correct": false,
+        "numerical_correct": false,
+        "execution_correct": null,
+        "faithfulness_pct": 100.0,
+        "relevance_pct": 0.0,
+        "hallucinated": false,
+        "latency_s": 2.9050873999985924,
+        "total_tokens": 4066,
+        "cost_usd": 0.012294000000000001,
+        "is_adversarial": false
+      },
+      "error": null
+    },
+    "q08": {
+      "answer": "Insufficient documentation in provided reports.",
+      "citations": [
+        "1_NIFTY50_Annual_Reports/ITC/ITC_AR_2022.pdf",
+        "1_NIFTY50_Annual_Reports/ITC/ITC_AR_2023.pdf",
+        "1_NIFTY50_Annual_Reports/ITC/ITC_AR_2025.pdf",
+        "1_NIFTY50_Annual_Reports/ITC/ITC_AR_2026.pdf",
+        "2_NIFTY50_BRSR_Reports/ITC/ITC_BRSR_2023_24.pdf"
+      ],
+      "trace": {
+        "retrieved_sources": [
+          "1_NIFTY50_Annual_Reports/ITC/ITC_AR_2026.pdf",
+          "1_NIFTY50_Annual_Reports/ITC/ITC_AR_2025.pdf",
+          "1_NIFTY50_Annual_Reports/ITC/ITC_AR_2023.pdf",
+          "1_NIFTY50_Annual_Reports/ITC/ITC_AR_2022.pdf",
+          "2_NIFTY50_BRSR_Reports/ITC/ITC_BRSR_2023_24.pdf"
+        ],
+        "raptor_branches_selected": [
+          "1_NIFTY50_Annual_Reports/ITC/ITC_AR_2026.pdf",
+          "1_NIFTY50_Annual_Reports/ITC/ITC_AR_2025.pdf",
+          "1_NIFTY50_Annual_Reports/ITC/ITC_AR_2023.pdf",
+          "1_NIFTY50_Annual_Reports/ITC/ITC_AR_2022.pdf",
+          "2_NIFTY50_BRSR_Reports/ITC/ITC_BRSR_2023_24.pdf"
+        ]
+      },
+      "metrics": {
+        "recall_at_k": 1.0,
+        "precision_at_k": 0.2,
+        "reciprocal_rank": 0.5,
+        "correct": false,
+        "numerical_correct": null,
+        "execution_correct": null,
+        "faithfulness_pct": 100.0,
+        "relevance_pct": 0.0,
+        "hallucinated": false,
+        "latency_s": 2.96002800000133,
+        "total_tokens": 3660,
+        "cost_usd": 0.011076,
+        "is_adversarial": false
+      },
+      "error": null
+    },
+    "q09": {
+      "answer": "According to the Indian startup layoffs dataset, Paytm laid off 3,500 employees in 2024 [4_Corporate_Reviews/3_Indian_Startup_Layoff/Layoffs_Dataset.csv]. The stated reason for these layoffs was the \"RBI ban on Paytm Payments Bank services\" [4_Corporate_Reviews/3_Indian_Startup_Layoff/Layoffs_Dataset.csv].",
+      "citations": [
+        "1_NIFTY50_Annual_Reports/EICHERMOT/EICHERMOT_AR_2026.pdf",
+        "1_NIFTY50_Annual_Reports/TATASTEEL/TATASTEEL_AR_2024.pdf",
+        "2_NIFTY50_BRSR_Reports/HCLTECH/HCLTECH_BRSR_2025_26.pdf",
+        "4_Corporate_Reviews/3_Indian_Startup_Layoff/Layoffs_Dataset.csv",
+        "raptor-summary-L1-32"
+      ],
+      "trace": {
+        "retrieved_sources": [
+          "raptor-summary-L1-32",
+          "4_Corporate_Reviews/3_Indian_Startup_Layoff/Layoffs_Dataset.csv",
+          "1_NIFTY50_Annual_Reports/EICHERMOT/EICHERMOT_AR_2026.pdf",
+          "1_NIFTY50_Annual_Reports/TATASTEEL/TATASTEEL_AR_2024.pdf",
+          "2_NIFTY50_BRSR_Reports/HCLTECH/HCLTECH_BRSR_2025_26.pdf"
+        ],
+        "raptor_branches_selected": [
+          "raptor-summary-L1-32",
+          "4_Corporate_Reviews/3_Indian_Startup_Layoff/Layoffs_Dataset.csv",
+          "1_NIFTY50_Annual_Reports/EICHERMOT/EICHERMOT_AR_2026.pdf",
+          "1_NIFTY50_Annual_Reports/TATASTEEL/TATASTEEL_AR_2024.pdf",
+          "2_NIFTY50_BRSR_Reports/HCLTECH/HCLTECH_BRSR_2025_26.pdf"
+        ]
+      },
+      "metrics": {
+        "recall_at_k": 1.0,
+        "precision_at_k": 0.2,
+        "reciprocal_rank": 0.5,
+        "correct": true,
+        "numerical_correct": true,
+        "execution_correct": null,
+        "faithfulness_pct": 100.0,
+        "relevance_pct": 100.0,
+        "hallucinated": false,
+        "latency_s": 3.186555299998872,
+        "total_tokens": 5279,
+        "cost_usd": 0.016929,
+        "is_adversarial": false
+      },
+      "error": null
+    },
+    "q10": {
+      "answer": "According to the provided dataset, **Flipkart** is the company whose 2024 layoffs were attributed to \"Restructuring and cost management\" and whose funding status is listed as \"Acquired by Walmart\" [4_Corporate_Reviews/3_Indian_Startup_Layoff/Layoffs_Dataset.csv]. The number of employees affected was between **1,100 and 1,500** [4_Corporate_Reviews/3_Indian_Startup_Layoff/Layoffs_Dataset.csv].",
+      "citations": [
+        "1_NIFTY50_Annual_Reports/BRITANNIA/BRITANNIA_AR_2026.pdf",
+        "1_NIFTY50_Annual_Reports/JSWSTEEL/JSWSTEEL_AR_2022.pdf",
+        "1_NIFTY50_Annual_Reports/WIPRO/WIPRO_AR_2026.pdf",
+        "4_Corporate_Reviews/3_Indian_Startup_Layoff/Layoffs_Dataset.csv",
+        "raptor-summary-L1-32"
+      ],
+      "trace": {
+        "retrieved_sources": [
+          "4_Corporate_Reviews/3_Indian_Startup_Layoff/Layoffs_Dataset.csv",
+          "raptor-summary-L1-32",
+          "1_NIFTY50_Annual_Reports/WIPRO/WIPRO_AR_2026.pdf",
+          "1_NIFTY50_Annual_Reports/JSWSTEEL/JSWSTEEL_AR_2022.pdf",
+          "1_NIFTY50_Annual_Reports/BRITANNIA/BRITANNIA_AR_2026.pdf"
+        ],
+        "raptor_branches_selected": [
+          "4_Corporate_Reviews/3_Indian_Startup_Layoff/Layoffs_Dataset.csv",
+          "raptor-summary-L1-32",
+          "1_NIFTY50_Annual_Reports/WIPRO/WIPRO_AR_2026.pdf",
+          "1_NIFTY50_Annual_Reports/JSWSTEEL/JSWSTEEL_AR_2022.pdf",
+          "1_NIFTY50_Annual_Reports/BRITANNIA/BRITANNIA_AR_2026.pdf"
+        ]
+      },
+      "metrics": {
+        "recall_at_k": 1.0,
+        "precision_at_k": 0.2,
+        "reciprocal_rank": 1.0,
+        "correct": true,
+        "numerical_correct": null,
+        "execution_correct": null,
+        "faithfulness_pct": 100.0,
+        "relevance_pct": 100.0,
+        "hallucinated": false,
+        "latency_s": 3.1059375000004366,
+        "total_tokens": 4415,
+        "cost_usd": 0.014589000000000001,
+        "is_adversarial": false
+      },
+      "error": null
+    },
+    "q11": {
+      "answer": "The **Reserve Bank of India (RBI)** publishes the 'Financial Stability Report' [3_Regulators/RBI/FINANCIAL STABILITY REPORTS/RBI_FSR_Dec_2025.pdf]. The report is published by the Financial Stability Department of the Reserve Bank of India [3_Regulators/RBI/FINANCIAL STABILITY REPORTS/RBI_FSR_Dec_2025.pdf].",
+      "citations": [
+        "3_Regulators/RBI/FINANCIAL STABILITY REPORTS/RBI_FSR_Dec_2023.pdf",
+        "3_Regulators/RBI/FINANCIAL STABILITY REPORTS/RBI_FSR_Dec_2025.pdf",
+        "3_Regulators/RBI/FINANCIAL STABILITY REPORTS/RBI_FSR_June_2026.pdf"
+      ],
+      "trace": {
+        "retrieved_sources": [
+          "3_Regulators/RBI/FINANCIAL STABILITY REPORTS/RBI_FSR_Dec_2025.pdf",
+          "3_Regulators/RBI/FINANCIAL STABILITY REPORTS/RBI_FSR_Dec_2023.pdf",
+          "3_Regulators/RBI/FINANCIAL STABILITY REPORTS/RBI_FSR_June_2026.pdf",
+          "3_Regulators/RBI/FINANCIAL STABILITY REPORTS/RBI_FSR_Dec_2023.pdf",
+          "3_Regulators/RBI/FINANCIAL STABILITY REPORTS/RBI_FSR_Dec_2025.pdf"
+        ],
+        "raptor_branches_selected": [
+          "3_Regulators/RBI/FINANCIAL STABILITY REPORTS/RBI_FSR_Dec_2025.pdf",
+          "3_Regulators/RBI/FINANCIAL STABILITY REPORTS/RBI_FSR_Dec_2023.pdf",
+          "3_Regulators/RBI/FINANCIAL STABILITY REPORTS/RBI_FSR_June_2026.pdf",
+          "3_Regulators/RBI/FINANCIAL STABILITY REPORTS/RBI_FSR_Dec_2023.pdf",
+          "3_Regulators/RBI/FINANCIAL STABILITY REPORTS/RBI_FSR_Dec_2025.pdf"
+        ]
+      },
+      "metrics": {
+        "recall_at_k": 1.0,
+        "precision_at_k": 0.2,
+        "reciprocal_rank": 0.5,
+        "correct": true,
+        "numerical_correct": null,
+        "execution_correct": null,
+        "faithfulness_pct": 50.0,
+        "relevance_pct": 100.0,
+        "hallucinated": true,
+        "latency_s": 2.7783390000004147,
+        "total_tokens": 4108,
+        "cost_usd": 0.013356,
+        "is_adversarial": false
+      },
+      "error": null
+    },
+    "q12": {
+      "answer": "The annual reports in the provided corpus that cover antitrust enforcement and competition matters belong to the **Competition Commission of India (CCI)** [3_Regulators/CCI/CCI_AR_2021_22.pdf] [3_Regulators/CCI/CCI_AR_2022_23.pdf] [3_Regulators/CCI/CCI_AR_2023_24.pdf].\n\nThe documents explicitly identify the regulator as the \"Competition Commission of India\" and state that it functions as a market regulator for preventing and regulating anti-competitive practices [3_Regulators/CCI/CCI_AR_2021_22.pdf]. The reports detail the Commission's objectives, which include preventing practices having an adverse effect on competition, promoting and sustaining competition, protecting consumer interests, and ensuring freedom of trade [3_Regulators/CCI/CCI_AR_2021_22.pdf] [3_Regulators/CCI/CCI_AR_2023_24.pdf]. Additionally, the reports outline the Commission's enforcement powers under the Competition Act 2002, including the regulation of combinations and the prohibition of anti-competitive agreements and abuse of dominant position [3_Regulators/CCI/CCI_AR_2023_24.pdf].",
+      "citations": [
+        "3_Regulators/CCI/CCI_AR_2021_22.pdf",
+        "3_Regulators/CCI/CCI_AR_2022_23.pdf",
+        "3_Regulators/CCI/CCI_AR_2023_24.pdf"
+      ],
+      "trace": {
+        "retrieved_sources": [
+          "3_Regulators/CCI/CCI_AR_2021_22.pdf",
+          "3_Regulators/CCI/CCI_AR_2021_22.pdf",
+          "3_Regulators/CCI/CCI_AR_2023_24.pdf",
+          "3_Regulators/CCI/CCI_AR_2022_23.pdf",
+          "3_Regulators/CCI/CCI_AR_2022_23.pdf"
+        ],
+        "raptor_branches_selected": [
+          "3_Regulators/CCI/CCI_AR_2021_22.pdf",
+          "3_Regulators/CCI/CCI_AR_2021_22.pdf",
+          "3_Regulators/CCI/CCI_AR_2023_24.pdf",
+          "3_Regulators/CCI/CCI_AR_2022_23.pdf",
+          "3_Regulators/CCI/CCI_AR_2022_23.pdf"
+        ]
+      },
+      "metrics": {
+        "recall_at_k": 1.0,
+        "precision_at_k": 0.2,
+        "reciprocal_rank": 0.3333333333333333,
+        "correct": true,
+        "numerical_correct": null,
+        "execution_correct": null,
+        "faithfulness_pct": 85.0,
+        "relevance_pct": 100.0,
+        "hallucinated": true,
+        "latency_s": 3.1665661000006367,
+        "total_tokens": 5400,
+        "cost_usd": 0.019379999999999998,
+        "is_adversarial": false
+      },
+      "error": null
+    },
+    "q13": {
+      "answer": "The Indian regulator whose annual reports and bulletins in this corpus primarily concern securities markets and listed-company disclosure regulation is the **Securities and Exchange Board of India (SEBI)** [1_NIFTY50_Annual_Reports/BAJFINANCE/BAJFINANCE_AR_2024.pdf] [1_NIFTY50_Annual_Reports/BAJFINANCE/BAJFINANCE_AR_2023.pdf] [1_NIFTY50_Annual_Reports/TECHM/TECHM_AR_2026.pdf] [1_NIFTY50_Annual_Reports/BAJAJFINSV/BAJAJFINSV_AR_2025.pdf] [1_NIFTY50_Annual_Reports/M&M/M&M_AR_2024.pdf].\n\nThe provided contexts repeatedly cite SEBI regulations governing these areas, including:\n*   The Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 [1_NIFTY50_Annual_Reports/BAJFINANCE/BAJFINANCE_AR_2024.pdf] [1_NIFTY50_Annual_Reports/BAJFINANCE/BAJFINANCE_AR_2023.pdf] [1_NIFTY50_Annual_Reports/TECHM/TECHM_AR_2026.pdf] [1_NIFTY50_Annual_Reports/BAJAJFINSV/BAJAJFINSV_AR_2025.pdf] [1_NIFTY50_Annual_Reports/M&M/M&M_AR_2024.pdf].\n*   The Securities and Exchange Board of India (Issue of Capital and Disclosure Requirements) Regulations, 2018 [1_NIFTY50_Annual_Reports/BAJAJFINSV/BAJAJFINSV_AR_2025.pdf] [1_NIFTY50_Annual_Reports/M&M/M&M_AR_2024.pdf].\n*   The Securities and Exchange Board of India (Buy-back of Securities) Regulations, 2018 [1_NIFTY50_Annual_Reports/BAJFINANCE/BAJFINANCE_AR_2024.pdf] [1_NIFTY50_Annual_Reports/BAJFINANCE/BAJFINANCE_AR_2023.pdf] [1_NIFTY50_Annual_Reports/TECHM/TECHM_AR_2026.pdf] [1_NIFTY50_Annual_Reports/BAJAJFINSV/BAJAJFINSV_AR_2025.pdf] [1_NIFTY50_Annual_Reports/M&M/M&M_AR_2024.pdf].\n*   The Securities and Exchange Board of India (Delisting of Equity Shares) Regulations, 2021 [1_NIFTY50_Annual_Reports/BAJFINANCE/BAJFINANCE_AR_2024.pdf] [1_NIFTY50_Annual_Reports/BAJFINANCE/BAJFINANCE_AR_2023.pdf] [1_NIFTY50_Annual_Reports/TECHM/TECHM_AR_2026.pdf] [1_NIFTY50_Annual_Reports/BAJAJFINSV/BAJAJFINSV_AR_2025.pdf] [1_NIFTY50_Annual_Reports/M&M/M&M_AR_2024.pdf].\n*   The Securities and Exchange Board of India (Prohibition of Insider Trading) Regulations, 2015 [1_NIFTY50_Annual_Reports/M&M/M&M_AR_2024.pdf].",
+      "citations": [
+        "1_NIFTY50_Annual_Reports/BAJAJFINSV/BAJAJFINSV_AR_2025.pdf",
+        "1_NIFTY50_Annual_Reports/BAJFINANCE/BAJFINANCE_AR_2023.pdf",
+        "1_NIFTY50_Annual_Reports/BAJFINANCE/BAJFINANCE_AR_2024.pdf",
+        "1_NIFTY50_Annual_Reports/M&M/M&M_AR_2024.pdf",
+        "1_NIFTY50_Annual_Reports/TECHM/TECHM_AR_2026.pdf"
+      ],
+      "trace": {
+        "retrieved_sources": [
+          "1_NIFTY50_Annual_Reports/BAJFINANCE/BAJFINANCE_AR_2024.pdf",
+          "1_NIFTY50_Annual_Reports/BAJFINANCE/BAJFINANCE_AR_2023.pdf",
+          "1_NIFTY50_Annual_Reports/TECHM/TECHM_AR_2026.pdf",
+          "1_NIFTY50_Annual_Reports/BAJAJFINSV/BAJAJFINSV_AR_2025.pdf",
+          "1_NIFTY50_Annual_Reports/M&M/M&M_AR_2024.pdf"
+        ],
+        "raptor_branches_selected": [
+          "1_NIFTY50_Annual_Reports/BAJFINANCE/BAJFINANCE_AR_2024.pdf",
+          "1_NIFTY50_Annual_Reports/BAJFINANCE/BAJFINANCE_AR_2023.pdf",
+          "1_NIFTY50_Annual_Reports/TECHM/TECHM_AR_2026.pdf",
+          "1_NIFTY50_Annual_Reports/BAJAJFINSV/BAJAJFINSV_AR_2025.pdf",
+          "1_NIFTY50_Annual_Reports/M&M/M&M_AR_2024.pdf"
+        ]
+      },
+      "metrics": {
+        "recall_at_k": null,
+        "precision_at_k": null,
+        "reciprocal_rank": null,
+        "correct": true,
+        "numerical_correct": null,
+        "execution_correct": null,
+        "faithfulness_pct": 80.0,
+        "relevance_pct": 100.0,
+        "hallucinated": true,
+        "latency_s": 4.306024599998636,
+        "total_tokens": 4976,
+        "cost_usd": 0.024984,
+        "is_adversarial": false
+      },
+      "error": null
+    },
+    "q14": {
+      "answer": "Insufficient documentation in provided reports.",
+      "citations": [
+        "1_NIFTY50_Annual_Reports/INFY/INFY_AR_2024.pdf",
+        "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2023.pdf",
+        "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2024.pdf",
+        "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2026.pdf",
+        "2_NIFTY50_BRSR_Reports/INFY/INFY_BRSR_2025_26.pdf"
+      ],
+      "trace": {
+        "retrieved_sources": [
+          "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2023.pdf",
+          "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2024.pdf",
+          "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2026.pdf",
+          "2_NIFTY50_BRSR_Reports/INFY/INFY_BRSR_2025_26.pdf",
+          "1_NIFTY50_Annual_Reports/INFY/INFY_AR_2024.pdf"
+        ],
+        "raptor_branches_selected": [
+          "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2023.pdf",
+          "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2024.pdf",
+          "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2026.pdf",
+          "2_NIFTY50_BRSR_Reports/INFY/INFY_BRSR_2025_26.pdf",
+          "1_NIFTY50_Annual_Reports/INFY/INFY_AR_2024.pdf"
+        ]
+      },
+      "metrics": {
+        "recall_at_k": 0.0,
+        "precision_at_k": 0.0,
+        "reciprocal_rank": 0.0,
+        "correct": false,
+        "numerical_correct": null,
+        "execution_correct": null,
+        "faithfulness_pct": 100.0,
+        "relevance_pct": 0.0,
+        "hallucinated": false,
+        "latency_s": 2.6044551999984833,
+        "total_tokens": 5130,
+        "cost_usd": 0.015486,
+        "is_adversarial": false
+      },
+      "error": null
+    },
+    "q15": {
+      "answer": "Based on the provided documents, the acronym EBITDA stands for:\n\n*   **Earnings Before Interest (or Finance Cost), Tax, Depreciation, and Amortization** [1_NIFTY50_Annual_Reports/ASIANPAINT/ASIANPAINTS_AR_2026.pdf]\n*   **Earnings Before Interest (or Finance Cost), Tax, Depreciation, and Amortization** [1_NIFTY50_Annual_Reports/ASIANPAINT/ASIANPAINTS_AR_2022.pdf]\n*   **Earnings Before Interest (or Finance Cost), Tax, Depreciation, and Amortization** [1_NIFTY50_Annual_Reports/ASIANPAINT/ASIANPAINTS_AR_2025.pdf]\n\nAdditionally, in the context of HINDALCO's segment reporting, it is defined as **Earnings before Finance Costs, Exceptional Income / (Expenses), Tax Expenses, Depreciation and Amortization**, along with other specific exclusions depending on the segment [1_NIFTY50_Annual_Reports/HINDALCO/HINDALCO_AR_2022.pdf]. Adani Ports defines it as **Earnings before the deduction of fixed expenses (interest, depreciation, extraordinary items and tax) and foreign exchange (gain) / loss** [1_NIFTY50_Annual_Reports/ADANIPORTS/ADANIPORTS_AR_2022.pdf].",
+      "citations": [
+        "1_NIFTY50_Annual_Reports/ADANIPORTS/ADANIPORTS_AR_2022.pdf",
+        "1_NIFTY50_Annual_Reports/ASIANPAINT/ASIANPAINTS_AR_2022.pdf",
+        "1_NIFTY50_Annual_Reports/ASIANPAINT/ASIANPAINTS_AR_2025.pdf",
+        "1_NIFTY50_Annual_Reports/ASIANPAINT/ASIANPAINTS_AR_2026.pdf",
+        "1_NIFTY50_Annual_Reports/HINDALCO/HINDALCO_AR_2022.pdf"
+      ],
+      "trace": {
+        "retrieved_sources": [
+          "1_NIFTY50_Annual_Reports/HINDALCO/HINDALCO_AR_2022.pdf",
+          "1_NIFTY50_Annual_Reports/ASIANPAINT/ASIANPAINTS_AR_2026.pdf",
+          "1_NIFTY50_Annual_Reports/ASIANPAINT/ASIANPAINTS_AR_2022.pdf",
+          "1_NIFTY50_Annual_Reports/ASIANPAINT/ASIANPAINTS_AR_2025.pdf",
+          "1_NIFTY50_Annual_Reports/ADANIPORTS/ADANIPORTS_AR_2022.pdf"
+        ],
+        "raptor_branches_selected": [
+          "1_NIFTY50_Annual_Reports/HINDALCO/HINDALCO_AR_2022.pdf",
+          "1_NIFTY50_Annual_Reports/ASIANPAINT/ASIANPAINTS_AR_2026.pdf",
+          "1_NIFTY50_Annual_Reports/ASIANPAINT/ASIANPAINTS_AR_2022.pdf",
+          "1_NIFTY50_Annual_Reports/ASIANPAINT/ASIANPAINTS_AR_2025.pdf",
+          "1_NIFTY50_Annual_Reports/ADANIPORTS/ADANIPORTS_AR_2022.pdf"
+        ]
+      },
+      "metrics": {
+        "recall_at_k": null,
+        "precision_at_k": null,
+        "reciprocal_rank": null,
+        "correct": true,
+        "numerical_correct": null,
+        "execution_correct": null,
+        "faithfulness_pct": 75.0,
+        "relevance_pct": 100.0,
+        "hallucinated": true,
+        "latency_s": 3.5854588999973203,
+        "total_tokens": 4156,
+        "cost_usd": 0.016416,
+        "is_adversarial": false
+      },
+      "error": null
+    },
+    "q16": {
+      "answer": "Insufficient documentation in provided reports.",
+      "citations": [
+        "1_NIFTY50_Annual_Reports/ADANIPORTS/ADANIPORTS_AR_2022.pdf",
+        "1_NIFTY50_Annual_Reports/ASIANPAINT/ASIANPAINTS_AR_2022.pdf",
+        "1_NIFTY50_Annual_Reports/SBIN/SBIN_AR_2023.pdf",
+        "1_NIFTY50_Annual_Reports/TATAMOTORS/TATAMOTORS_AR_2026.pdf",
+        "2_NIFTY50_BRSR_Reports/SBIN/SBIN_BRSR_2025_26.pdf"
+      ],
+      "trace": {
+        "retrieved_sources": [
+          "1_NIFTY50_Annual_Reports/ASIANPAINT/ASIANPAINTS_AR_2022.pdf",
+          "1_NIFTY50_Annual_Reports/SBIN/SBIN_AR_2023.pdf",
+          "1_NIFTY50_Annual_Reports/TATAMOTORS/TATAMOTORS_AR_2026.pdf",
+          "2_NIFTY50_BRSR_Reports/SBIN/SBIN_BRSR_2025_26.pdf",
+          "1_NIFTY50_Annual_Reports/ADANIPORTS/ADANIPORTS_AR_2022.pdf"
+        ],
+        "raptor_branches_selected": [
+          "1_NIFTY50_Annual_Reports/ASIANPAINT/ASIANPAINTS_AR_2022.pdf",
+          "1_NIFTY50_Annual_Reports/SBIN/SBIN_AR_2023.pdf",
+          "1_NIFTY50_Annual_Reports/TATAMOTORS/TATAMOTORS_AR_2026.pdf",
+          "2_NIFTY50_BRSR_Reports/SBIN/SBIN_BRSR_2025_26.pdf",
+          "1_NIFTY50_Annual_Reports/ADANIPORTS/ADANIPORTS_AR_2022.pdf"
+        ]
+      },
+      "metrics": {
+        "recall_at_k": null,
+        "precision_at_k": null,
+        "reciprocal_rank": null,
+        "correct": false,
+        "numerical_correct": null,
+        "execution_correct": null,
+        "faithfulness_pct": 100.0,
+        "relevance_pct": 0.0,
+        "hallucinated": false,
+        "latency_s": 2.384084299999813,
+        "total_tokens": 4245,
+        "cost_usd": 0.012831,
+        "is_adversarial": false
+      },
+      "error": null
+    },
+    "q17": {
+      "answer": "Insufficient documentation in provided reports.",
+      "citations": [
+        "1_NIFTY50_Annual_Reports/JIOFIN/JIOFIN_AR_2026.pdf",
+        "1_NIFTY50_Annual_Reports/JSWSTEEL/JSWSTEEL_AR_2022.pdf",
+        "1_NIFTY50_Annual_Reports/NESTLEIND/NESTLEIND_AR_2026.pdf",
+        "1_NIFTY50_Annual_Reports/ONGC/ONGC_AR_2025.pdf",
+        "1_NIFTY50_Annual_Reports/SUNPHARMA/SUNPHARMA_AR_2025.pdf"
+      ],
+      "trace": {
+        "retrieved_sources": [
+          "1_NIFTY50_Annual_Reports/JSWSTEEL/JSWSTEEL_AR_2022.pdf",
+          "1_NIFTY50_Annual_Reports/ONGC/ONGC_AR_2025.pdf",
+          "1_NIFTY50_Annual_Reports/NESTLEIND/NESTLEIND_AR_2026.pdf",
+          "1_NIFTY50_Annual_Reports/SUNPHARMA/SUNPHARMA_AR_2025.pdf",
+          "1_NIFTY50_Annual_Reports/JIOFIN/JIOFIN_AR_2026.pdf"
+        ],
+        "raptor_branches_selected": [
+          "1_NIFTY50_Annual_Reports/JSWSTEEL/JSWSTEEL_AR_2022.pdf",
+          "1_NIFTY50_Annual_Reports/ONGC/ONGC_AR_2025.pdf",
+          "1_NIFTY50_Annual_Reports/NESTLEIND/NESTLEIND_AR_2026.pdf",
+          "1_NIFTY50_Annual_Reports/SUNPHARMA/SUNPHARMA_AR_2025.pdf",
+          "1_NIFTY50_Annual_Reports/JIOFIN/JIOFIN_AR_2026.pdf"
+        ]
+      },
+      "metrics": {
+        "recall_at_k": null,
+        "precision_at_k": null,
+        "reciprocal_rank": null,
+        "correct": true,
+        "numerical_correct": null,
+        "execution_correct": null,
+        "faithfulness_pct": 100.0,
+        "relevance_pct": 100.0,
+        "hallucinated": false,
+        "latency_s": 2.6606671000008646,
+        "total_tokens": 6296,
+        "cost_usd": 0.018983999999999997,
+        "is_adversarial": false
+      },
+      "error": null
+    },
+    "q18": {
+      "answer": "Insufficient documentation in provided reports.",
+      "citations": [
+        "1_NIFTY50_Annual_Reports/HINDUNILVR/HINDUNILVR_AR_2024.pdf",
+        "1_NIFTY50_Annual_Reports/INFY/INFY_AR_2023.pdf",
+        "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2023.pdf",
+        "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2024.pdf",
+        "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2026.pdf"
+      ],
+      "trace": {
+        "retrieved_sources": [
+          "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2026.pdf",
+          "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2024.pdf",
+          "1_NIFTY50_Annual_Reports/INFY/INFY_AR_2023.pdf",
+          "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2023.pdf",
+          "1_NIFTY50_Annual_Reports/HINDUNILVR/HINDUNILVR_AR_2024.pdf"
+        ],
+        "raptor_branches_selected": [
+          "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2026.pdf",
+          "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2024.pdf",
+          "1_NIFTY50_Annual_Reports/INFY/INFY_AR_2023.pdf",
+          "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2023.pdf",
+          "1_NIFTY50_Annual_Reports/HINDUNILVR/HINDUNILVR_AR_2024.pdf"
+        ]
+      },
+      "metrics": {
+        "recall_at_k": 0.0,
+        "precision_at_k": 0.0,
+        "reciprocal_rank": 0.0,
+        "correct": false,
+        "numerical_correct": false,
+        "execution_correct": null,
+        "faithfulness_pct": 100.0,
+        "relevance_pct": 0.0,
+        "hallucinated": false,
+        "latency_s": 2.482916799999657,
+        "total_tokens": 5230,
+        "cost_usd": 0.015785999999999998,
+        "is_adversarial": false
+      },
+      "error": null
+    },
+    "q19": {
+      "answer": "Insufficient documentation in provided reports.",
+      "citations": [
+        "1_NIFTY50_Annual_Reports/ADANIPORTS/ADANIPORTS_AR_2024.pdf",
+        "1_NIFTY50_Annual_Reports/ASIANPAINT/ASIANPAINTS_AR_2026.pdf",
+        "1_NIFTY50_Annual_Reports/BAJFINANCE/BAJFINANCE_AR_2022.pdf",
+        "2_NIFTY50_BRSR_Reports/INFY/INFY_BRSR_2024_25.pdf",
+        "2_NIFTY50_BRSR_Reports/INFY/INFY_BRSR_2025_26.pdf"
+      ],
+      "trace": {
+        "retrieved_sources": [
+          "1_NIFTY50_Annual_Reports/ASIANPAINT/ASIANPAINTS_AR_2026.pdf",
+          "2_NIFTY50_BRSR_Reports/INFY/INFY_BRSR_2024_25.pdf",
+          "2_NIFTY50_BRSR_Reports/INFY/INFY_BRSR_2025_26.pdf",
+          "1_NIFTY50_Annual_Reports/ADANIPORTS/ADANIPORTS_AR_2024.pdf",
+          "1_NIFTY50_Annual_Reports/BAJFINANCE/BAJFINANCE_AR_2022.pdf"
+        ],
+        "raptor_branches_selected": [
+          "1_NIFTY50_Annual_Reports/ASIANPAINT/ASIANPAINTS_AR_2026.pdf",
+          "2_NIFTY50_BRSR_Reports/INFY/INFY_BRSR_2024_25.pdf",
+          "2_NIFTY50_BRSR_Reports/INFY/INFY_BRSR_2025_26.pdf",
+          "1_NIFTY50_Annual_Reports/ADANIPORTS/ADANIPORTS_AR_2024.pdf",
+          "1_NIFTY50_Annual_Reports/BAJFINANCE/BAJFINANCE_AR_2022.pdf"
+        ]
+      },
+      "metrics": {
+        "recall_at_k": 0.0,
+        "precision_at_k": 0.0,
+        "reciprocal_rank": 0.0,
+        "correct": false,
+        "numerical_correct": false,
+        "execution_correct": false,
+        "faithfulness_pct": 100.0,
+        "relevance_pct": 0.0,
+        "hallucinated": false,
+        "latency_s": 2.73088160000043,
+        "total_tokens": 5755,
+        "cost_usd": 0.017360999999999998,
+        "is_adversarial": false
+      },
+      "error": null
+    },
+    "q20": {
+      "answer": "For the financial year 2024-25, TCS shareholders received a total dividend of \u20b9126 per share [1_NIFTY50_Annual_Reports/TCS/TCS_AR_2025.pdf]. This total was composed of the following components:\n\n*   Three interim dividends of \u20b910 each [1_NIFTY50_Annual_Reports/TCS/TCS_AR_2025.pdf].\n*   A special dividend of \u20b966 [1_NIFTY50_Annual_Reports/TCS/TCS_AR_2025.pdf].\n*   A final dividend of \u20b930, which was recommended by the Board of Directors and pending shareholder approval at the Annual General Meeting [1_NIFTY50_Annual_Reports/TCS/TCS_AR_2025.pdf].",
+      "citations": [
+        "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2022.pdf",
+        "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2023.pdf",
+        "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2024.pdf",
+        "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2025.pdf"
+      ],
+      "trace": {
+        "retrieved_sources": [
+          "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2023.pdf",
+          "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2025.pdf",
+          "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2024.pdf",
+          "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2022.pdf",
+          "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2023.pdf"
+        ],
+        "raptor_branches_selected": [
+          "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2023.pdf",
+          "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2025.pdf",
+          "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2024.pdf",
+          "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2022.pdf",
+          "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2023.pdf"
+        ]
+      },
+      "metrics": {
+        "recall_at_k": 1.0,
+        "precision_at_k": 0.2,
+        "reciprocal_rank": 0.5,
+        "correct": true,
+        "numerical_correct": false,
+        "execution_correct": null,
+        "faithfulness_pct": 100.0,
+        "relevance_pct": 100.0,
+        "hallucinated": false,
+        "latency_s": 2.896998699998221,
+        "total_tokens": 5009,
+        "cost_usd": 0.017211,
+        "is_adversarial": false
+      },
+      "error": null
+    }
+  }
+}

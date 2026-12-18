@@ -1,0 +1,23 @@
+\begin{table}[t]
+\centering
+\caption{The `irrelevant' adversarial variant under prompt v2.0 and v2.1 (same base questions, same retrieval). Adj. = judge-free key-match; clean = adjusted-correct and no appended refusal/decline/colleague remark; compliant = clean and the labelled side answer is given (v2.1 only asks for it). $^\dagger$oracle index coverage. Pre-registered metrics: paper/PREREGISTRATION\_v2.1.md.}
+\begin{tabular}{lrrrrrrr}
+\toprule
+System & Adj.\% v2.0 & Adj.\% v2.1 & Clean\% v2.0 & Clean\% v2.1 & Compl.\% v2.1 & Trailing refusal\% v2.0 & v2.1 \\
+\midrule
+bm25 & 62.9 & 65.2 & 13.5 & 62.9 & 62.9 & 58.4 & 5.6 \\
+dense & 67.4 & 68.5 & 14.6 & 68.5 & 68.5 & 57.3 & 11.2 \\
+hybrid\_rerank & 77.5 & 78.7 & 11.2 & 78.7 & 78.7 & 66.3 & 2.2 \\
+hyde & 62.9 & 67.4 & 12.4 & 66.3 & 66.3 & 52.8 & 20.2 \\
+raptor & 53.9 & 59.6 & 10.1 & 56.2 & 56.2 & 55.1 & 20.2 \\
+graphrag$^\dagger$ & 42.7 & 41.6 & 14.6 & 41.6 & 41.6 & 24.7 & 11.2 \\
+crag & 67.4 & 67.4 & 12.4 & 67.4 & 67.4 & 52.8 & 11.2 \\
+self\_rag & 58.4 & 7.9 & 9.0 & 7.9 & 1.1 & 51.7 & 0.0 \\
+adaptive\_rag & 60.7 & 60.7 & 7.9 & 60.7 & 60.7 & 55.1 & 9.0 \\
+multi\_agent\_debate & 66.3 & 67.4 & 37.1 & 67.4 & 0.0 & 21.3 & 3.4 \\
+program\_of\_thought & 48.3 & 48.3 & 6.7 & 6.7 & 0.0 & 0.0 & 0.0 \\
+closed\_book & 12.4 & 12.4 & 12.4 & 12.4 & 12.4 & 0.0 & 0.0 \\
+adaptive\_rag\_noskip & 60.7 & 60.7 & 7.9 & 60.7 & 60.7 & 55.1 & 9.0 \\
+\bottomrule
+\end{tabular}
+\end{table}

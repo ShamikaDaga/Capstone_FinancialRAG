@@ -1,0 +1,90 @@
+@REFERENCES
+
+# Appendix A|Soft Code Flowcharts
+
+This appendix gives the flowcharts of the main software routines. Each flowchart was drawn from the source code of the corresponding module and uses the standard symbols: rounded terminators for start and end, parallelograms for input and output, rectangles for processing steps and diamonds for decisions. The flowcharts are drawn as editable shapes.
+
+[[DIAG:flow_harness|Benchmark harness (scripts/run_benchmark.py and evaluation/evaluator.py)|The spending cap is checked by the language-model wrapper on every call; an exceeded cap stops the run, and the run can be resumed later.]]
+
+[[DIAG:flow_scope|Shared entity- and year-scoped search (indexing/stores.py)|Applied inside both the BM25 and the dense search, so every pipeline inherits it.]]
+
+[[DIAG:flow_hybrid|Hybrid retrieval with cross-encoder re-ranking and the LLM re-ranking variant (pipelines/baselines.py)|The original hybrid uses a pool of 32 and keeps the cross-encoder's top 8; the labelled variant uses a pool of 64 and one extra LLM call.]]
+
+[[DIAG:flow_crag|Corrective RAG (pipelines/corrective.py)|The web search of the original CRAG is replaced by a second search of the same corpus.]]
+
+[[DIAG:flow_selfrag|Self-RAG with prompted critics (pipelines/corrective.py)|The relevance, support and usefulness judgements are prompted calls to the shared generator.]]
+
+[[DIAG:flow_adaptive|Adaptive-RAG and its no-skip control (pipelines/corrective.py)|In the no-skip control the "direct" route is sent to single-hop retrieval instead.]]
+
+[[DIAG:flow_debate|Multi-agent debate (pipelines/agentic.py)|Three calls per question: drafter, auditor and presiding judge.]]
+
+[[DIAG:flow_pot|Program-of-Thought (pipelines/agentic.py and core/sandbox.py)|The script runs in a separate process with a ten-second limit and no file or network access.]]
+
+[[DIAG:flow_scoring|Scoring of one run (evaluation/metrics_engine.py)|The audit-adjusted correctness uses key-match instead of the judge only for the irrelevant-question variant.]]
+
+# Appendix B|Data Sheets
+
+This appendix collects the data sheets of the models (B.1), the corpus (B.2), the question and run records (B.3) and the core prompts (B.4). The per-company document list, the remaining prompts and the supplementary statistical tables are in the release archive.
+
+## B.1 Model Data Sheet
+
+@tab:models lists every model used in the project, its role and its settings.
+
+[[TABLE:models|Data sheet of the models used|Prices are Groq list prices per million input / output tokens at the time of the runs. The ms-marco cross-encoder was evaluated on the development questions and not adopted.|L]]
+
+## B.2 Corpus Data Sheet
+
+The 53 company folders (named by NSE symbol) hold 253 annual reports and 207 BRSR reports, covering up to five fiscal years each, with 137,297 passages in all, counted from the cached chunk index. @tab:other_docs lists the regulator documents and datasets. Fiscal years are given by the year in which they end (FY25 = 2024–25).
+
+[[TABLE:other_docs|Regulator documents and datasets in the corpus|Paths are below the regulator (3_Regulators) or review-dataset (4_Corporate_Reviews) folders. The .xls file is a duplicate of the .xlsx file that parses to a single stub passage.]]
+
+@tab:gold_source shows how the 161 questions of the original set and the extension are spread over source types and splits.
+
+[[TABLE:gold_source|Questions by source type and split|"none" = questions that need no retrieval or are unanswerable from the corpus.]]
+
+## B.3 Question Record and Run Record Formats
+
+Each question of the gold set is stored as one JSON object. The following record is question q71 of the test split, quoted from the gold file:
+
+[[ALGO:Example gold question record (data/testsets/indian_fin_qa_gold.json)]]
+{ "id": "q71", "category": "regulatory", "split": "test",
+  "source_type": "regulator",
+  "question": "According to RBI's Financial Stability Report (December
+      2023), what were the SCBs' CRAR and CET1 ratios in September 2023?",
+  "gold_answer": "CRAR 16.8 per cent and CET1 13.7 per cent",
+  "relevant_sources": ["3_Regulators/RBI/FINANCIAL STABILITY REPORTS/
+      RBI_FSR_Dec_2023.pdf"],
+  "requires_retrieval": true, "answerable": true, "is_numerical": false,
+  "evidence": [["16.8 per cent"], ["13.7 per cent"]],
+  "answer_keys": [["16.8"], ["13.7"]] }
+[[/ALGO]]
+
+Every run is appended to a JSON-lines file as one record with the following fields: the system name and question identifier; the variant type (clean or one of the four adversarial types); the question text; the answer; the retrieved passages with their sources, ranks and scores; the citations; the trace of intermediate decisions (for example the router's route, the critics' verdicts or the re-ranking fallback flag); the input and output tokens, number of calls, cost and latency; the judge verdict and the judge-free metrics; the prompt version and index variant; and an error field, which is empty for every scored run.
+
+## B.4 Core Prompts
+
+@tab:prompts_core reproduces, verbatim from the released code, the shared grounded prompt used by every system that generates from context, the rules added in v2.1 and the judge prompt. The prompts of the individual architectures (HyDE, RAPTOR, GraphRAG, CRAG, Self-RAG, Adaptive-RAG, the debate, Program-of-Thought, the closed-book control and the LLM re-ranker) are in release/prompts.json.
+
+[[TABLE:prompts_core|Shared grounded prompt, v2.1 additions and judge prompt|The debate's drafter also uses the shared rules of row 1.]]
+
+# Appendix C|List of Components
+
+This appendix lists the hardware, software and code components of the project; the data files and artefacts are listed in the release archive.
+
+## C.1 Hardware and Services
+
+[[TABLE:comp_hw|Hardware components and external services|No sensors, microcontrollers or other electronic components were used.]]
+
+## C.2 Software Libraries
+
+The software libraries (requirements.txt), with the versions used for every reported result, are those listed in @tab:software in Chapter 3: groq, tenacity, sentence-transformers, torch, numpy, scipy, scikit-learn, networkx, PyMuPDF, pandas, openpyxl, xlrd, matplotlib, seaborn, fastapi, uvicorn, pydantic, streamlit, plotly and requests, all installed in the Anaconda Python 3.13 environment. The web chat interface needs no additional package, and the tools used to produce this report are not part of the benchmark.
+
+## C.3 Source Code Modules
+
+[[TABLE:comp_code|Source code modules of the benchmark|Lines = lines of code, including comments (Python, or JavaScript for the web chat interface). Scripts that only regenerate figures or tables for documents, and the style sheets of the web interface, are omitted.]]
+
+# Appendix D|List of Papers Presented and Published
+
+The following research paper has been prepared from the work reported here.
+
+[[TABLE:papers|Research papers from this project|The status will be updated when the paper is submitted or accepted; the draft is attached as Annexure 5.]]

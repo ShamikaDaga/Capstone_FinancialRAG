@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>India Financial RAG</title>
+  <meta name="description" content="Ask questions about Indian annual reports, BRSR filings and regulator reports and compare eleven retrieval-augmented generation architectures.">
+  <meta name="theme-color" content="#050b1f">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/home.css">
+  <link rel="stylesheet" href="css/chat.css">
+</head>
+<body>
+  <div class="backdrop" aria-hidden="true"></div>
+  <div id="app"></div>
+  <div id="toasts" class="toasts" aria-live="polite"></div>
+  <noscript>This interface needs JavaScript.</noscript>
+  <script>
+    // Opened straight from disk? Browsers block ES modules on file://, so say how to start it instead of showing a blank page.
+    if (location.protocol === "file:") {
+      document.getElementById("app").innerHTML =
+        '<div style="max-width:560px;margin:14vh auto;padding:0 24px;font:16px/1.6 system-ui,sans-serif;color:#eaf1ff">' +
+        '<h1 style="font-weight:500;font-size:28px;margin:0 0 12px">Start the web UI from its server</h1>' +
+        '<p style="color:#a9b8d6">This page cannot run when opened as a file. Double-click <b>start.bat</b> in the webui folder, ' +
+        'or run <code>python webui/serve.py</code> and open <b>http://127.0.0.1:5173</b>.</p>' +
+        '<p style="color:#a9b8d6">For a preview without the backend, open <b>http://127.0.0.1:5173/?mock=1</b>.</p></div>';
+    }
+  </script>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

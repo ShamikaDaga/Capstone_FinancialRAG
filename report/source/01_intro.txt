@@ -1,0 +1,56 @@
+# Chapter 1|Introduction
+
+This chapter introduces the documents that Indian companies and regulators publish and the use of large language models to read them, explains why choosing a retrieval-augmented generation (RAG) architecture is harder than it looks, states the problem, objectives and research questions, lists the contributions and outlines the report.
+
+## 1.1 Background
+
+**Financial disclosures in India.** Every NIFTY-50 company publishes an annual report each year, combining the directors' report, management discussion and analysis, corporate governance disclosures and audited standalone and consolidated financial statements. Since the Securities and Exchange Board of India (SEBI) made the Business Responsibility and Sustainability Report (BRSR) mandatory for the top 1,000 listed entities from 2022–23, the same companies also file a sustainability disclosure on energy, emissions, water, waste, employees and governance [@sebi2021]. Regulators add a further layer: the Reserve Bank of India (RBI) publishes an annual report and two Financial Stability Reports (FSR) a year, SEBI an annual report, and the Competition Commission of India (CCI) an annual report on combinations, investigations and orders, while review platforms such as AmbitionBox add structured employee ratings. The material is large and repetitive: in this project's corpus one annual report yields about 460 passages of 512 words, and the same tables reappear with small changes in five consecutive years, so an analyst, auditor, student or supervisor looking for one figure, such as a bank's capital adequacy ratio in a given year, must find it among many near-duplicates.
+
+**Language models and RAG.** Large language models (LLMs) answer fluently, but an answer from parametric memory cannot be traced to a page and may be wrong or out of date. RAG retrieves passages at question time and asks the model to answer from them, so the answer can cite its source and the knowledge base can be updated without retraining [@lewis2020]. RAG has grown into a family of designs [@gaoy2023; @singh2025]: hybrid retrievers combine lexical and dense rankings and re-rank them; structural methods build summary trees or entity graphs; corrective and self-reflective methods grade the evidence and the draft answer; adaptive methods decide whether to retrieve; and agentic methods split the work among several calls that draft, audit or write code (Chapter 2).
+
+## 1.2 Motivation and Scope
+
+**Motivation.** Each new architecture is usually tested against a plain baseline with a different retriever, prompt, generator or grader, so a reported gain cannot be assigned to the architecture alone. This happened in our own first protocol, in which every architecture had its own prompt: Adaptive-RAG appeared best only because its no-retrieval route was the one path without a strict refusal instruction. On the 27 single-hop questions it sent to retrieval it matched the dense baseline exactly (48.1% each), while on the nine it answered directly it scored 100% against 44.4%. This is the main motivation for the controlled design of the project. Three further concerns apply: LLM judges are sensitive to answer order and model family while string matching misses reworded answers; multi-call designs can cost several times more than one retrieve-and-read pass, yet cost is rarely reported; and we found no financial QA benchmark built on Indian annual reports, BRSR disclosures and regulator publications.
+
+**Scope.**
+
+- **Documents:** English annual reports and BRSR reports of the NIFTY-50 companies for up to five fiscal years (2021–22 to 2025–26), seventeen RBI, SEBI and CCI reports, and three company-review and layoff datasets.
+- **Task:** answering a question that asks for a figure, a fact or a short comparison from the documents with a citation, or refusing when the documents do not contain the answer.
+- **Systems:** eleven RAG and agentic architectures, two controls, and five labelled variants added after the main results.
+- **Evaluation:** accuracy, retrieval quality, refusal, faithfulness, cost, latency and robustness, with statistical tests and human validation of the automatic scores.
+- **Out of scope:** charts and images in PDFs, Hindi and regional-language disclosures, real-time market data, fine-tuning, and security attacks on the retrieval store.
+
+The project is a research benchmark and a working software system, not a commercial product, but its findings are meant to guide anyone who builds one.
+
+## 1.3 Problem Statement
+
+*When the corpus, chunking, embedding model, language model, prompt, number of passages and retrieval scoping are held fixed, does the choice of RAG or agentic architecture change how accurately, cheaply and reliably questions about Indian financial disclosures are answered, and how far can the automatic evaluation of such systems be trusted?*
+
+Here an *architecture* is the control flow that decides which passages are retrieved, how many times the model is called and how its output is checked; everything else is a shared control.
+
+**Objectives.** 1) Assemble and parse a corpus of Indian financial disclosures and build shared lexical, dense, tree and graph indexes. 2) Write a question set whose gold answers and evidence strings are verified against the source text before any system runs, with answer-preserving adversarial variants and a held-out extension. 3) Implement eleven architectures and two controls on a common code base with shared controls. 4) Measure accuracy, retrieval quality, refusal, faithfulness, cost, latency and robustness with confidence intervals and corrected tests. 5) Check the automatic grading against human labels and correct it where it is wrong. 6) Locate the remaining errors and test targeted improvements without disturbing the controlled comparison.
+
+**Research questions.**
+
+1) **RQ1.** Under shared controls, are elaborate RAG and agentic architectures more accurate than single-pass retrieval?
+2) **RQ2.** How much of the variation in accuracy is explained by retrieval quality measured at the level of passages rather than documents?
+3) **RQ3.** What does each architecture cost in calls, tokens and latency per correct answer?
+4) **RQ4.** How robust are the architectures to perturbations that leave the answer unchanged, and how far can automatic grading of those perturbations be trusted?
+5) **RQ5.** Do the conclusions hold with another generator and on held-out questions, and where does the remaining error come from?
+
+## 1.4 Salient Contribution
+
+1) **A controlled comparison** of eleven architectures and two controls under one protocol in which only the architecture varies, with five labelled variants reported beside, never in place of, the originals.
+2) **A verified benchmark of Indian disclosures:** 481 documents and 141,606 passages, 103 questions with machine-checked evidence strings, a 58-question held-out extension and 356 answer-preserving adversarial variants.
+3) **Passage-level evidence recall as a diagnostic:** document-level retrieval scores overstate how often the answer reaches the generator, and passage-level evidence recall explains almost all accuracy differences between architectures.
+4) **Direct measurement of grader error** through a 150-run human audit and a 60-run blind validation, and a pre-registered prompt revision with its amendments disclosed.
+5) **Cost, latency and failure analysis** linking accuracy to calls, tokens, list-price cost and unloaded latency, and tracing the remaining failures to re-ranking; one extra LLM re-ranking call (a labelled variant) raised core accuracy from 74.7% to 85.5%.
+6) **A reproducible software system:** code, question sets, prompts, alias table and all 12,317 scored run records in a release archive, a REST API, a web chat interface and a results dashboard, and a research manuscript (Annexure 5).
+
+The software was designed and tested with reference to IEEE Std 1016 (design description), IEEE Std 1012 (verification and validation), ISO/IEC/IEEE 29119 (test terminology), ISO/IEC 25010 (quality characteristics) and IEEE Std 754 (floating-point arithmetic) [@ieee1016; @ieee1012; @iso29119; @iso25010; @ieee754]; Section 3.4 explains how each was used.
+
+## 1.5 Organization of Report
+
+Chapter 2 reviews RAG and its structural and agentic extensions, financial QA benchmarks and RAG evaluation, and identifies the research gaps. Chapter 3 describes the block diagram, hardware, software stack, corpus, question sets, architectures, metrics, statistics and standards. Chapter 4 answers the research questions, including robustness, grading validity, the prompt revision, generalisation and error analysis. Chapter 5 gives the advantages, limitations and applications, and Chapter 6 the conclusion and future scope. The references, Appendices A–D (flowcharts, data sheets, list of components, list of papers) and Annexures 1–5 (registration form, topic approval form, log book, plagiarism report, draft paper) follow.
+
+**Summary.** Indian financial disclosures are long and repetitive, and many RAG architectures exist to read them, but their reported gains are confounded by differences in prompts, models and graders. This project compares them under shared controls, measures cost and robustness beside accuracy, and checks the evaluation itself against human judgement.

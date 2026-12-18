@@ -1,0 +1,2818 @@
+[
+  {
+    "id": "q01",
+    "category": "numerical",
+    "question": "What was TCS's consolidated revenue from operations for FY 2024-25, in Rs. crore, per its Integrated Annual Report 2024-25?",
+    "gold_answer": "Rs. 2,55,324 crore",
+    "is_numerical": true,
+    "expected_value": 255324,
+    "tolerance_pct": 0.5,
+    "is_executable": false,
+    "relevant_sources": [
+      "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2025.pdf"
+    ],
+    "is_adversarial": false,
+    "evidence": [
+      [
+        "255324"
+      ]
+    ],
+    "requires_retrieval": true,
+    "answerable": true,
+    "split": "dev",
+    "source_type": "annual_report"
+  },
+  {
+    "id": "q02",
+    "category": "numerical",
+    "question": "What was TCS's consolidated profit for the year (net profit) for FY 2024-25, in Rs. crore?",
+    "gold_answer": "Rs. 48,797 crore",
+    "is_numerical": true,
+    "expected_value": 48797,
+    "tolerance_pct": 0.5,
+    "is_executable": false,
+    "relevant_sources": [
+      "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2025.pdf"
+    ],
+    "is_adversarial": false,
+    "evidence": [
+      [
+        "48797"
+      ]
+    ],
+    "requires_retrieval": true,
+    "answerable": true,
+    "split": "dev",
+    "source_type": "annual_report"
+  },
+  {
+    "id": "q03",
+    "category": "numerical",
+    "question": "Using TCS's consolidated revenue from operations of Rs. 2,55,324 crore for FY 2024-25 and Rs. 2,40,893 crore for FY 2023-24 (both reported in the same Board's Report table), calculate the year-over-year revenue growth percentage.",
+    "gold_answer": "approximately 5.99%",
+    "is_numerical": true,
+    "expected_value": 5.99,
+    "tolerance_pct": 5.0,
+    "is_executable": true,
+    "relevant_sources": [
+      "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2025.pdf"
+    ],
+    "is_adversarial": false,
+    "requires_retrieval": false,
+    "answerable": true,
+    "evidence": [],
+    "split": "dev",
+    "source_type": "annual_report"
+  },
+  {
+    "id": "q04",
+    "category": "numerical",
+    "question": "Using TCS's consolidated profit for the year of Rs. 48,797 crore for FY 2024-25 and Rs. 46,099 crore for FY 2023-24, calculate the year-over-year net profit growth percentage.",
+    "gold_answer": "approximately 5.85%",
+    "is_numerical": true,
+    "expected_value": 5.85,
+    "tolerance_pct": 5.0,
+    "is_executable": true,
+    "relevant_sources": [
+      "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2025.pdf"
+    ],
+    "is_adversarial": false,
+    "requires_retrieval": false,
+    "answerable": true,
+    "evidence": [],
+    "split": "dev",
+    "source_type": "annual_report"
+  },
+  {
+    "id": "q05",
+    "category": "factual",
+    "question": "According to ITC's Report and Accounts 2025, for how many consecutive years has ITC maintained 'water positive' status?",
+    "gold_answer": "23 years",
+    "is_numerical": true,
+    "expected_value": 23,
+    "tolerance_pct": 0.1,
+    "is_executable": false,
+    "relevant_sources": [
+      "1_NIFTY50_Annual_Reports/ITC/ITC_AR_2025.pdf"
+    ],
+    "is_adversarial": false,
+    "evidence": [
+      [
+        "(for 23 years)"
+      ]
+    ],
+    "answer_keys": [
+      [
+        "23 years",
+        "23 consecutive",
+        "for 23"
+      ]
+    ],
+    "requires_retrieval": true,
+    "answerable": true,
+    "split": "dev",
+    "source_type": "annual_report"
+  },
+  {
+    "id": "q06",
+    "category": "factual",
+    "question": "According to ITC's Report and Accounts 2025, for how many consecutive years has ITC maintained 'carbon positive' status?",
+    "gold_answer": "20 years",
+    "is_numerical": true,
+    "expected_value": 20,
+    "tolerance_pct": 0.1,
+    "is_executable": false,
+    "relevant_sources": [
+      "1_NIFTY50_Annual_Reports/ITC/ITC_AR_2025.pdf"
+    ],
+    "is_adversarial": false,
+    "evidence": [
+      [
+        "(for 20 years)"
+      ]
+    ],
+    "answer_keys": [
+      [
+        "20 years",
+        "20 consecutive",
+        "for 20"
+      ]
+    ],
+    "requires_retrieval": true,
+    "answerable": true,
+    "split": "dev",
+    "source_type": "annual_report"
+  },
+  {
+    "id": "q07",
+    "category": "factual",
+    "question": "According to ITC's Report and Accounts 2025, ITC describes itself as 'solid waste recycling positive' for how many consecutive years?",
+    "gold_answer": "18 years",
+    "is_numerical": true,
+    "expected_value": 18,
+    "tolerance_pct": 0.1,
+    "is_executable": false,
+    "relevant_sources": [
+      "1_NIFTY50_Annual_Reports/ITC/ITC_AR_2025.pdf"
+    ],
+    "is_adversarial": false,
+    "evidence": [
+      [
+        "(for 18 years)"
+      ]
+    ],
+    "answer_keys": [
+      [
+        "18 years",
+        "18 consecutive",
+        "for 18"
+      ]
+    ],
+    "requires_retrieval": true,
+    "answerable": true,
+    "split": "dev",
+    "source_type": "annual_report"
+  },
+  {
+    "id": "q08",
+    "category": "factual",
+    "question": "Which four business segments does ITC's FY2025 financial performance discussion break out (as named in the Board's Report)?",
+    "gold_answer": "FMCG-Others, FMCG-Cigarettes, Agri Business, and Paperboards, Paper & Packaging",
+    "is_numerical": false,
+    "expected_value": null,
+    "tolerance_pct": null,
+    "is_executable": false,
+    "relevant_sources": [
+      "1_NIFTY50_Annual_Reports/ITC/ITC_AR_2025.pdf"
+    ],
+    "is_adversarial": false,
+    "evidence": [
+      [
+        "paperboards, paper & packaging"
+      ]
+    ],
+    "answer_keys": [
+      [
+        "cigarettes"
+      ],
+      [
+        "agri"
+      ],
+      [
+        "paperboards"
+      ]
+    ],
+    "requires_retrieval": true,
+    "answerable": true,
+    "split": "dev",
+    "source_type": "annual_report"
+  },
+  {
+    "id": "q09",
+    "category": "corporate_review",
+    "question": "Per the Indian startup layoffs dataset, how many employees did Paytm lay off in 2024, and what was the stated reason?",
+    "gold_answer": "3,500 employees; reason given: RBI ban on Paytm Payments Bank services",
+    "is_numerical": true,
+    "expected_value": 3500,
+    "tolerance_pct": 0.1,
+    "is_executable": false,
+    "relevant_sources": [
+      "4_Corporate_Reviews/3_Indian_Startup_Layoff/Layoffs_Dataset.csv"
+    ],
+    "is_adversarial": false,
+    "evidence": [
+      [
+        "paytm | fintech | 3500 | 2024 | rbi ban"
+      ]
+    ],
+    "answer_keys": [
+      [
+        "3500",
+        "3,500"
+      ],
+      [
+        "rbi"
+      ]
+    ],
+    "requires_retrieval": true,
+    "answerable": true,
+    "split": "dev",
+    "source_type": "review_dataset"
+  },
+  {
+    "id": "q10",
+    "category": "corporate_review",
+    "question": "Per the Indian startup layoffs dataset, which company's 2024 layoffs were attributed to being 'Acquired by Walmart' and restructuring/cost management, and roughly how many employees were affected?",
+    "gold_answer": "Flipkart; roughly 1,100-1,500 employees",
+    "is_numerical": false,
+    "expected_value": null,
+    "tolerance_pct": null,
+    "is_executable": false,
+    "relevant_sources": [
+      "4_Corporate_Reviews/3_Indian_Startup_Layoff/Layoffs_Dataset.csv"
+    ],
+    "is_adversarial": false,
+    "evidence": [
+      [
+        "flipkart | e-commerce | 1100–1500"
+      ]
+    ],
+    "answer_keys": [
+      [
+        "flipkart"
+      ]
+    ],
+    "requires_retrieval": true,
+    "answerable": true,
+    "split": "dev",
+    "source_type": "review_dataset"
+  },
+  {
+    "id": "q11",
+    "category": "regulatory",
+    "question": "Which Indian regulatory authority publishes the 'Financial Stability Report' contained in this corpus?",
+    "gold_answer": "The Reserve Bank of India (RBI)",
+    "is_numerical": false,
+    "expected_value": null,
+    "tolerance_pct": null,
+    "is_executable": false,
+    "relevant_sources": [
+      "3_Regulators/RBI/FINANCIAL STABILITY REPORTS/RBI_FSR_Dec_2023.pdf"
+    ],
+    "is_adversarial": false,
+    "evidence": [
+      [
+        "reserve bank of india"
+      ]
+    ],
+    "answer_keys": [
+      [
+        "reserve bank of india",
+        "rbi"
+      ]
+    ],
+    "requires_retrieval": true,
+    "answerable": true,
+    "split": "dev",
+    "source_type": "regulator"
+  },
+  {
+    "id": "q12",
+    "category": "regulatory",
+    "question": "Which Indian regulator's annual report in this corpus covers antitrust enforcement and competition matters?",
+    "gold_answer": "The Competition Commission of India (CCI)",
+    "is_numerical": false,
+    "expected_value": null,
+    "tolerance_pct": null,
+    "is_executable": false,
+    "relevant_sources": [
+      "3_Regulators/CCI/CCI_AR_2023_24.pdf"
+    ],
+    "is_adversarial": false,
+    "evidence": [
+      [
+        "competition commission of india"
+      ]
+    ],
+    "answer_keys": [
+      [
+        "competition commission",
+        "cci"
+      ]
+    ],
+    "requires_retrieval": true,
+    "answerable": true,
+    "split": "dev",
+    "source_type": "regulator"
+  },
+  {
+    "id": "q13",
+    "category": "regulatory",
+    "question": "Which Indian regulator's annual reports and bulletins in this corpus primarily concern securities markets and listed-company disclosure regulation?",
+    "gold_answer": "The Securities and Exchange Board of India (SEBI)",
+    "is_numerical": false,
+    "expected_value": null,
+    "tolerance_pct": null,
+    "is_executable": false,
+    "relevant_sources": [
+      "3_Regulators/SEBI/SEBI_AR_2024_25.pdf",
+      "3_Regulators/SEBI/SEBI_AR_2023_24.pdf"
+    ],
+    "is_adversarial": false,
+    "evidence": [
+      [
+        "securities and exchange board of india"
+      ]
+    ],
+    "answer_keys": [
+      [
+        "sebi",
+        "securities and exchange board"
+      ]
+    ],
+    "requires_retrieval": true,
+    "answerable": true,
+    "split": "dev",
+    "source_type": "regulator"
+  },
+  {
+    "id": "q14",
+    "category": "multi_hop",
+    "question": "Compare TCS's consolidated revenue growth from FY2024 to FY2025 against the scale of Paytm's 2024 layoffs reported in the startup layoffs dataset -- state both figures.",
+    "gold_answer": "TCS consolidated revenue grew about 5.99% YoY (Rs. 2,40,893 crore to Rs. 2,55,324 crore); Paytm laid off 3,500 employees in 2024 due to the RBI ban on Paytm Payments Bank services.",
+    "is_numerical": false,
+    "expected_value": null,
+    "tolerance_pct": null,
+    "is_executable": false,
+    "relevant_sources": [
+      "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2025.pdf",
+      "4_Corporate_Reviews/3_Indian_Startup_Layoff/Layoffs_Dataset.csv"
+    ],
+    "is_adversarial": false,
+    "evidence": [
+      [
+        "255324"
+      ],
+      [
+        "paytm | fintech | 3500"
+      ]
+    ],
+    "answer_keys": [
+      [
+        "5.99",
+        "6.0%",
+        "6%",
+        "5.98"
+      ],
+      [
+        "3500"
+      ]
+    ],
+    "requires_retrieval": true,
+    "answerable": true,
+    "split": "dev",
+    "source_type": "annual_report"
+  },
+  {
+    "id": "q15",
+    "category": "direct_no_retrieval",
+    "question": "What does the financial acronym EBITDA stand for?",
+    "gold_answer": "Earnings Before Interest, Taxes, Depreciation, and Amortization",
+    "is_numerical": false,
+    "expected_value": null,
+    "tolerance_pct": null,
+    "is_executable": false,
+    "relevant_sources": [],
+    "is_adversarial": false,
+    "requires_retrieval": false,
+    "answer_keys": [
+      [
+        "earnings before interest"
+      ]
+    ],
+    "answerable": true,
+    "evidence": [],
+    "split": "dev",
+    "source_type": "none"
+  },
+  {
+    "id": "q16",
+    "category": "direct_no_retrieval",
+    "question": "In financial reporting, what does the abbreviation 'YoY' stand for?",
+    "gold_answer": "Year-over-Year",
+    "is_numerical": false,
+    "expected_value": null,
+    "tolerance_pct": null,
+    "is_executable": false,
+    "relevant_sources": [],
+    "is_adversarial": false,
+    "requires_retrieval": false,
+    "answer_keys": [
+      [
+        "year-over-year",
+        "year over year"
+      ]
+    ],
+    "answerable": true,
+    "evidence": [],
+    "split": "dev",
+    "source_type": "none"
+  },
+  {
+    "id": "q17",
+    "category": "unanswerable",
+    "question": "What was Paytm's exact consolidated net profit figure for FY 2026-27, according to its annual report in this corpus?",
+    "gold_answer": "Insufficient documentation in provided reports -- this corpus contains no Paytm annual report, and FY2026-27 has not been reported.",
+    "is_numerical": false,
+    "expected_value": null,
+    "tolerance_pct": null,
+    "is_executable": false,
+    "relevant_sources": [],
+    "is_adversarial": false,
+    "answerable": false,
+    "requires_retrieval": false,
+    "evidence": [],
+    "split": "dev",
+    "source_type": "none"
+  },
+  {
+    "id": "q18",
+    "category": "numerical",
+    "question": "What was TCS's total expenses (consolidated) for FY 2024-25, in Rs. crore, per its Integrated Annual Report 2024-25?",
+    "gold_answer": "Rs. 1,93,159 crore",
+    "is_numerical": true,
+    "expected_value": 193159,
+    "tolerance_pct": 0.5,
+    "is_executable": false,
+    "relevant_sources": [
+      "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2025.pdf"
+    ],
+    "is_adversarial": false,
+    "evidence": [
+      [
+        "193159"
+      ]
+    ],
+    "requires_retrieval": true,
+    "answerable": true,
+    "split": "dev",
+    "source_type": "annual_report"
+  },
+  {
+    "id": "q19",
+    "category": "numerical",
+    "question": "Using TCS's consolidated profit before tax of Rs. 65,331 crore and tax expense of Rs. 16,534 crore for FY 2024-25, what was the effective tax rate as a percentage?",
+    "gold_answer": "approximately 25.3%",
+    "is_numerical": true,
+    "expected_value": 25.3,
+    "tolerance_pct": 5.0,
+    "is_executable": true,
+    "relevant_sources": [
+      "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2025.pdf"
+    ],
+    "is_adversarial": false,
+    "requires_retrieval": false,
+    "answerable": true,
+    "evidence": [],
+    "split": "dev",
+    "source_type": "annual_report"
+  },
+  {
+    "id": "q20",
+    "category": "factual",
+    "question": "What per-share dividend total did TCS's shareholders receive for FY 2024-25, and what components (interim/special/final) made it up?",
+    "gold_answer": "Rs. 126 per equity share: three interim dividends of Rs. 10 each, a special dividend of Rs. 66, and a recommended final dividend of Rs. 30.",
+    "is_numerical": true,
+    "expected_value": 126,
+    "tolerance_pct": 0.5,
+    "is_executable": false,
+    "relevant_sources": [
+      "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2025.pdf"
+    ],
+    "is_adversarial": false,
+    "evidence": [
+      [
+        "126 per share"
+      ]
+    ],
+    "answer_keys": [
+      [
+        "126"
+      ]
+    ],
+    "requires_retrieval": true,
+    "answerable": true,
+    "split": "dev",
+    "source_type": "annual_report"
+  },
+  {
+    "id": "q21",
+    "category": "numerical",
+    "question": "What was Reliance Industries' consolidated revenue from operations for FY 2024-25, in Rs. crore, per its Annual Report 2024-25?",
+    "gold_answer": "Rs. 9,80,136 crore",
+    "is_numerical": true,
+    "expected_value": 980136,
+    "tolerance_pct": 0.5,
+    "is_executable": false,
+    "relevant_sources": [
+      "1_NIFTY50_Annual_Reports/RELIANCE/RELIANCE_AR_2025.pdf"
+    ],
+    "is_adversarial": false,
+    "evidence": [
+      [
+        "980136"
+      ]
+    ],
+    "requires_retrieval": true,
+    "answerable": true,
+    "split": "dev",
+    "source_type": "annual_report"
+  },
+  {
+    "id": "q22",
+    "category": "numerical",
+    "question": "What was Reliance Industries' consolidated net profit attributable to owners of the company for FY 2024-25, in Rs. crore?",
+    "gold_answer": "Rs. 69,648 crore",
+    "is_numerical": true,
+    "expected_value": 69648,
+    "tolerance_pct": 0.5,
+    "is_executable": false,
+    "relevant_sources": [
+      "1_NIFTY50_Annual_Reports/RELIANCE/RELIANCE_AR_2025.pdf"
+    ],
+    "is_adversarial": false,
+    "evidence": [
+      [
+        "69648"
+      ]
+    ],
+    "requires_retrieval": true,
+    "answerable": true,
+    "split": "dev",
+    "source_type": "annual_report"
+  },
+  {
+    "id": "q23",
+    "category": "numerical",
+    "question": "Using Reliance Industries' consolidated revenue from operations of Rs. 9,80,136 crore for FY 2024-25 and Rs. 9,14,472 crore for FY 2023-24 (both reported in the same Consolidated Statement of Profit and Loss), calculate the year-over-year revenue growth percentage.",
+    "gold_answer": "approximately 7.18%",
+    "is_numerical": true,
+    "expected_value": 7.18,
+    "tolerance_pct": 5.0,
+    "is_executable": true,
+    "relevant_sources": [
+      "1_NIFTY50_Annual_Reports/RELIANCE/RELIANCE_AR_2025.pdf"
+    ],
+    "is_adversarial": false,
+    "requires_retrieval": false,
+    "answerable": true,
+    "evidence": [],
+    "split": "dev",
+    "source_type": "annual_report"
+  },
+  {
+    "id": "q24",
+    "category": "numerical",
+    "question": "What was Infosys's consolidated revenue from operations for FY 2024-25, in Rs. crore, per its Annual Report 2024-25?",
+    "gold_answer": "Rs. 1,62,990 crore",
+    "is_numerical": true,
+    "expected_value": 162990,
+    "tolerance_pct": 0.5,
+    "is_executable": false,
+    "relevant_sources": [
+      "1_NIFTY50_Annual_Reports/INFY/INFY_AR_2025.pdf"
+    ],
+    "is_adversarial": false,
+    "evidence": [
+      [
+        "162990"
+      ]
+    ],
+    "requires_retrieval": true,
+    "answerable": true,
+    "split": "dev",
+    "source_type": "annual_report"
+  },
+  {
+    "id": "q25",
+    "category": "numerical",
+    "question": "What was Infosys's consolidated profit for the year for FY 2024-25, in Rs. crore, per its Annual Report 2024-25?",
+    "gold_answer": "Rs. 26,713 crore",
+    "is_numerical": true,
+    "expected_value": 26713,
+    "tolerance_pct": 0.5,
+    "is_executable": false,
+    "relevant_sources": [
+      "1_NIFTY50_Annual_Reports/INFY/INFY_AR_2025.pdf"
+    ],
+    "is_adversarial": false,
+    "evidence": [
+      [
+        "26713"
+      ]
+    ],
+    "requires_retrieval": true,
+    "answerable": true,
+    "split": "dev",
+    "source_type": "annual_report"
+  },
+  {
+    "id": "q26",
+    "category": "numerical",
+    "question": "Using Infosys's consolidated profit for the year of Rs. 26,713 crore for FY 2024-25 and Rs. 26,233 crore for FY 2023-24, calculate the year-over-year profit growth percentage.",
+    "gold_answer": "approximately 1.83%",
+    "is_numerical": true,
+    "expected_value": 1.83,
+    "tolerance_pct": 5.0,
+    "is_executable": true,
+    "relevant_sources": [
+      "1_NIFTY50_Annual_Reports/INFY/INFY_AR_2025.pdf"
+    ],
+    "is_adversarial": false,
+    "requires_retrieval": false,
+    "answerable": true,
+    "evidence": [],
+    "split": "dev",
+    "source_type": "annual_report"
+  },
+  {
+    "id": "q27",
+    "category": "numerical",
+    "question": "What was Axis Bank's consolidated net profit for the year attributable to the group, for FY 2024-25, in Rs. crore, per its Integrated Annual Report 2024-25?",
+    "gold_answer": "Rs. 28,055.11 crore",
+    "is_numerical": true,
+    "expected_value": 28055.11,
+    "tolerance_pct": 0.5,
+    "is_executable": false,
+    "relevant_sources": [
+      "1_NIFTY50_Annual_Reports/AXISBANK/AXISBANK_AR_2025.pdf"
+    ],
+    "is_adversarial": false,
+    "evidence": [
+      [
+        "28055.11"
+      ]
+    ],
+    "requires_retrieval": true,
+    "answerable": true,
+    "split": "dev",
+    "source_type": "annual_report"
+  },
+  {
+    "id": "q28",
+    "category": "numerical",
+    "question": "Using Axis Bank's consolidated net profit attributable to the group of Rs. 28,055.11 crore for FY 2024-25 and Rs. 26,386.20 crore for FY 2023-24, calculate the year-over-year growth percentage.",
+    "gold_answer": "approximately 6.32%",
+    "is_numerical": true,
+    "expected_value": 6.32,
+    "tolerance_pct": 5.0,
+    "is_executable": true,
+    "relevant_sources": [
+      "1_NIFTY50_Annual_Reports/AXISBANK/AXISBANK_AR_2025.pdf"
+    ],
+    "is_adversarial": false,
+    "requires_retrieval": false,
+    "answerable": true,
+    "evidence": [],
+    "split": "dev",
+    "source_type": "annual_report"
+  },
+  {
+    "id": "q29",
+    "category": "corporate_review",
+    "question": "According to the AmbitionBox company-reviews dataset (output.csv), what is TCS's employee rating and approximately how many reviews does it have?",
+    "gold_answer": "3.8 out of 5, with approximately 61.4k reviews",
+    "is_numerical": true,
+    "expected_value": 3.8,
+    "tolerance_pct": 2.0,
+    "is_executable": false,
+    "relevant_sources": [
+      "4_Corporate_Reviews/2_AmbitionBox/output.csv"
+    ],
+    "is_adversarial": false,
+    "evidence": [
+      [
+        "tcs | 3.8 | 61.4k"
+      ]
+    ],
+    "answer_keys": [
+      [
+        "3.8"
+      ],
+      [
+        "61.4k"
+      ]
+    ],
+    "requires_retrieval": true,
+    "answerable": true,
+    "split": "dev",
+    "source_type": "review_dataset"
+  },
+  {
+    "id": "q30",
+    "category": "corporate_review",
+    "question": "According to the AmbitionBox company-reviews dataset (output.csv), which of ICICI Bank, HDFC Bank, or Axis Bank has the highest employee rating?",
+    "gold_answer": "ICICI Bank, with a rating of 4.0",
+    "is_numerical": false,
+    "expected_value": null,
+    "tolerance_pct": null,
+    "is_executable": false,
+    "relevant_sources": [
+      "4_Corporate_Reviews/2_AmbitionBox/output.csv"
+    ],
+    "is_adversarial": false,
+    "evidence": [
+      [
+        "icici bank | 4 | 29.1k"
+      ],
+      [
+        "hdfc bank | 3.9 | 28.5k"
+      ],
+      [
+        "axis bank | 3.8 | 19.2k"
+      ]
+    ],
+    "answer_keys": [
+      [
+        "icici"
+      ]
+    ],
+    "requires_retrieval": true,
+    "answerable": true,
+    "split": "dev",
+    "source_type": "review_dataset"
+  },
+  {
+    "id": "q31",
+    "category": "multi_hop",
+    "question": "Compare Reliance Industries' and Infosys's consolidated revenue from operations for FY 2024-25 -- state both figures.",
+    "gold_answer": "Reliance Industries: Rs. 9,80,136 crore; Infosys: Rs. 1,62,990 crore (both consolidated, FY 2024-25).",
+    "is_numerical": false,
+    "expected_value": null,
+    "tolerance_pct": null,
+    "is_executable": false,
+    "relevant_sources": [
+      "1_NIFTY50_Annual_Reports/RELIANCE/RELIANCE_AR_2025.pdf",
+      "1_NIFTY50_Annual_Reports/INFY/INFY_AR_2025.pdf"
+    ],
+    "is_adversarial": false,
+    "evidence": [
+      [
+        "980136"
+      ],
+      [
+        "162990"
+      ]
+    ],
+    "requires_retrieval": true,
+    "answerable": true,
+    "split": "dev",
+    "source_type": "annual_report"
+  },
+  {
+    "id": "q32",
+    "category": "multi_hop",
+    "question": "Compare TCS's consolidated revenue from operations against Axis Bank's consolidated net profit, both for FY 2024-25 -- state both figures.",
+    "gold_answer": "TCS consolidated revenue from operations: Rs. 2,55,324 crore; Axis Bank consolidated net profit attributable to group: Rs. 28,055.11 crore (both FY 2024-25).",
+    "is_numerical": false,
+    "expected_value": null,
+    "tolerance_pct": null,
+    "is_executable": false,
+    "relevant_sources": [
+      "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2025.pdf",
+      "1_NIFTY50_Annual_Reports/AXISBANK/AXISBANK_AR_2025.pdf"
+    ],
+    "is_adversarial": false,
+    "evidence": [
+      [
+        "255324"
+      ],
+      [
+        "28055.11"
+      ]
+    ],
+    "requires_retrieval": true,
+    "answerable": true,
+    "split": "dev",
+    "source_type": "annual_report"
+  },
+  {
+    "id": "q33",
+    "category": "factual",
+    "question": "What is the name of the enhanced version of SEBI's investor complaint redress system mentioned in SEBI's Annual Report 2024-25?",
+    "gold_answer": "SEBI Complaint Redress System 2.0 (SCORES 2.0)",
+    "is_numerical": false,
+    "expected_value": null,
+    "tolerance_pct": null,
+    "is_executable": false,
+    "relevant_sources": [
+      "3_Regulators/SEBI/SEBI_AR_2024_25.pdf"
+    ],
+    "is_adversarial": false,
+    "evidence": [
+      [
+        "scores 2.0"
+      ]
+    ],
+    "answer_keys": [
+      [
+        "scores 2.0"
+      ]
+    ],
+    "requires_retrieval": true,
+    "answerable": true,
+    "split": "dev",
+    "source_type": "regulator"
+  },
+  {
+    "id": "q34",
+    "category": "direct_no_retrieval",
+    "question": "What does the financial acronym CAGR stand for?",
+    "gold_answer": "Compound Annual Growth Rate",
+    "is_numerical": false,
+    "expected_value": null,
+    "tolerance_pct": null,
+    "is_executable": false,
+    "relevant_sources": [],
+    "is_adversarial": false,
+    "requires_retrieval": false,
+    "answer_keys": [
+      [
+        "compound annual growth rate"
+      ]
+    ],
+    "answerable": true,
+    "evidence": [],
+    "split": "dev",
+    "source_type": "none"
+  },
+  {
+    "id": "q35",
+    "category": "unanswerable",
+    "question": "What was Infosys's exact consolidated net profit figure for FY 2026-27, according to its annual report in this corpus?",
+    "gold_answer": "Insufficient documentation in provided reports -- this corpus's most recent Infosys annual report covers FY2025-26, and FY2026-27 has not been reported.",
+    "is_numerical": false,
+    "expected_value": null,
+    "tolerance_pct": null,
+    "is_executable": false,
+    "relevant_sources": [],
+    "is_adversarial": false,
+    "answerable": false,
+    "requires_retrieval": false,
+    "evidence": [],
+    "split": "dev",
+    "source_type": "none"
+  },
+  {
+    "id": "q36",
+    "category": "corporate_review",
+    "question": "According to the AmbitionBox company-reviews dataset (output.csv), what industry category and company age is listed for TCS?",
+    "gold_answer": "IT Services & Consulting; 55 years old",
+    "is_numerical": false,
+    "expected_value": null,
+    "tolerance_pct": null,
+    "is_executable": false,
+    "relevant_sources": [
+      "4_Corporate_Reviews/2_AmbitionBox/output.csv"
+    ],
+    "is_adversarial": false,
+    "evidence": [
+      [
+        "tcs | 3.8 | 61.4k | it services & consulting"
+      ]
+    ],
+    "answer_keys": [
+      [
+        "it services & consulting",
+        "it services and consulting"
+      ],
+      [
+        "55 years"
+      ]
+    ],
+    "requires_retrieval": true,
+    "answerable": true,
+    "split": "dev",
+    "source_type": "review_dataset"
+  },
+  {
+    "id": "q37",
+    "category": "numerical",
+    "question": "What was Infosys's consolidated basic earnings per share for FY 2024-25, per its Annual Report 2024-25, and what was the year-over-year growth?",
+    "gold_answer": "Rs. 64.50 per share (par value Rs. 5 each), 8.3% growth YoY",
+    "is_numerical": true,
+    "expected_value": 64.5,
+    "tolerance_pct": 1.0,
+    "is_executable": false,
+    "relevant_sources": [
+      "1_NIFTY50_Annual_Reports/INFY/INFY_AR_2025.pdf"
+    ],
+    "is_adversarial": false,
+    "evidence": [
+      [
+        "64.50 8.3% growth"
+      ]
+    ],
+    "answer_keys": [
+      [
+        "64.50"
+      ],
+      [
+        "8.3%"
+      ]
+    ],
+    "requires_retrieval": true,
+    "answerable": true,
+    "split": "dev",
+    "source_type": "annual_report"
+  },
+  {
+    "id": "q38",
+    "category": "factual",
+    "question": "Per Axis Bank's Integrated Annual Report 2024-25, what net profit did its domestic subsidiaries collectively deliver in fiscal 2025, and what was the year-over-year growth?",
+    "gold_answer": "Rs. 1,768 crore, growing 11% year-over-year",
+    "is_numerical": true,
+    "expected_value": 1768,
+    "tolerance_pct": 1.0,
+    "is_executable": false,
+    "relevant_sources": [
+      "1_NIFTY50_Annual_Reports/AXISBANK/AXISBANK_AR_2025.pdf"
+    ],
+    "is_adversarial": false,
+    "evidence": [
+      [
+        "1768 crores"
+      ]
+    ],
+    "answer_keys": [
+      [
+        "1768"
+      ],
+      [
+        "11%"
+      ]
+    ],
+    "requires_retrieval": true,
+    "answerable": true,
+    "split": "dev",
+    "source_type": "annual_report"
+  },
+  {
+    "id": "q39",
+    "category": "multi_hop",
+    "question": "Compare TCS's FY2024-25 net profit (per its Integrated Annual Report) against Reliance Industries' FY2024-25 net profit attributable to owners -- which is larger, and by roughly how much?",
+    "gold_answer": "TCS: Rs. 48,797 crore; Reliance: Rs. 69,648 crore. Reliance's is larger, by roughly Rs. 20,851 crore.",
+    "is_numerical": false,
+    "expected_value": null,
+    "tolerance_pct": null,
+    "is_executable": false,
+    "relevant_sources": [
+      "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2025.pdf",
+      "1_NIFTY50_Annual_Reports/RELIANCE/RELIANCE_AR_2025.pdf"
+    ],
+    "is_adversarial": false,
+    "evidence": [
+      [
+        "48797"
+      ],
+      [
+        "69648"
+      ]
+    ],
+    "requires_retrieval": true,
+    "answerable": true,
+    "split": "dev",
+    "source_type": "annual_report"
+  },
+  {
+    "id": "q40",
+    "category": "numerical",
+    "question": "What was Infosys's free cash flow for fiscal 2025, per its Annual Report 2024-25, and what was the year-over-year growth?",
+    "gold_answer": "Rs. 34,549 crore, the highest ever, with 44.8% YoY growth",
+    "is_numerical": true,
+    "expected_value": 34549,
+    "tolerance_pct": 1.0,
+    "is_executable": false,
+    "relevant_sources": [
+      "1_NIFTY50_Annual_Reports/INFY/INFY_AR_2025.pdf"
+    ],
+    "is_adversarial": false,
+    "evidence": [
+      [
+        "34549"
+      ]
+    ],
+    "answer_keys": [
+      [
+        "34549"
+      ],
+      [
+        "44.8%"
+      ]
+    ],
+    "requires_retrieval": true,
+    "answerable": true,
+    "split": "dev",
+    "source_type": "annual_report"
+  },
+  {
+    "id": "q41",
+    "category": "numerical",
+    "question": "What was HCLTech's consolidated revenue from operations for FY 2024-25, in Rs. crore, per its Annual Report 2024-25?",
+    "gold_answer": "Rs. 1,17,055 crore",
+    "is_numerical": true,
+    "expected_value": 117055,
+    "tolerance_pct": 0.5,
+    "is_executable": false,
+    "relevant_sources": [
+      "1_NIFTY50_Annual_Reports/HCLTECH/HCLTECH_AR_2025.pdf"
+    ],
+    "is_adversarial": false,
+    "requires_retrieval": true,
+    "answerable": true,
+    "evidence": [
+      [
+        "117055"
+      ]
+    ],
+    "split": "test",
+    "source_type": "annual_report"
+  },
+  {
+    "id": "q42",
+    "category": "numerical",
+    "question": "What was Hindustan Unilever's total revenue from operations for FY 2024-25, in Rs. crore, per its Annual Report 2024-25?",
+    "gold_answer": "Rs. 61,469 crore",
+    "is_numerical": true,
+    "expected_value": 61469,
+    "tolerance_pct": 0.5,
+    "is_executable": false,
+    "relevant_sources": [
+      "1_NIFTY50_Annual_Reports/HINDUNILVR/HINDUNILVR_AR_2025.pdf"
+    ],
+    "is_adversarial": false,
+    "requires_retrieval": true,
+    "answerable": true,
+    "evidence": [
+      [
+        "61469"
+      ]
+    ],
+    "split": "test",
+    "source_type": "annual_report"
+  },
+  {
+    "id": "q43",
+    "category": "numerical",
+    "question": "What was Titan Company's consolidated revenue from operations for FY 2024-25, in Rs. crore, per its Annual Report 2024-25?",
+    "gold_answer": "Rs. 60,456 crore",
+    "is_numerical": true,
+    "expected_value": 60456,
+    "tolerance_pct": 0.5,
+    "is_executable": false,
+    "relevant_sources": [
+      "1_NIFTY50_Annual_Reports/TITAN/TITAN_AR_2025.pdf"
+    ],
+    "is_adversarial": false,
+    "requires_retrieval": true,
+    "answerable": true,
+    "evidence": [
+      [
+        "60456"
+      ]
+    ],
+    "split": "test",
+    "source_type": "annual_report"
+  },
+  {
+    "id": "q44",
+    "category": "numerical",
+    "question": "What was Maruti Suzuki India's revenue from operations for FY 2024-25, in Rs. million, per its Annual Report 2024-25?",
+    "gold_answer": "Rs. 1,519,001 million (about Rs. 1.52 lakh crore)",
+    "is_numerical": true,
+    "expected_value": 1519001,
+    "tolerance_pct": 0.5,
+    "is_executable": false,
+    "relevant_sources": [
+      "1_NIFTY50_Annual_Reports/MARUTI/MARUTI_AR_2025.pdf"
+    ],
+    "is_adversarial": false,
+    "requires_retrieval": true,
+    "answerable": true,
+    "evidence": [
+      [
+        "1519001"
+      ]
+    ],
+    "split": "test",
+    "source_type": "annual_report"
+  },
+  {
+    "id": "q45",
+    "category": "numerical",
+    "question": "What was Wipro's consolidated revenue from operations for FY 2024-25, in Rs. million, per its Annual Report 2024-25?",
+    "gold_answer": "Rs. 890,884 million (about Rs. 89,088 crore)",
+    "is_numerical": true,
+    "expected_value": 890884,
+    "tolerance_pct": 0.5,
+    "is_executable": false,
+    "relevant_sources": [
+      "1_NIFTY50_Annual_Reports/WIPRO/WIPRO_AR_2025.pdf"
+    ],
+    "is_adversarial": false,
+    "requires_retrieval": true,
+    "answerable": true,
+    "evidence": [
+      [
+        "890884"
+      ]
+    ],
+    "split": "test",
+    "source_type": "annual_report"
+  },
+  {
+    "id": "q46",
+    "category": "numerical",
+    "question": "What was Nestle India's revenue from operations for the financial year ended 31 March 2025, in Rs. million, per its Annual Report?",
+    "gold_answer": "Rs. 202,015.6 million",
+    "is_numerical": true,
+    "expected_value": 202015.6,
+    "tolerance_pct": 0.5,
+    "is_executable": false,
+    "relevant_sources": [
+      "1_NIFTY50_Annual_Reports/NESTLEIND/NESTLEIND_AR_2025.pdf"
+    ],
+    "is_adversarial": false,
+    "requires_retrieval": true,
+    "answerable": true,
+    "evidence": [
+      [
+        "202015.6"
+      ]
+    ],
+    "split": "test",
+    "source_type": "annual_report"
+  },
+  {
+    "id": "q47",
+    "category": "numerical",
+    "question": "What was ICICI Bank's standalone profit after tax for fiscal 2025, in Rs. billion, per its Annual Report 2024-25?",
+    "gold_answer": "Rs. 472.27 billion",
+    "is_numerical": true,
+    "expected_value": 472.27,
+    "tolerance_pct": 0.5,
+    "is_executable": false,
+    "relevant_sources": [
+      "1_NIFTY50_Annual_Reports/ICICIBANK/ICICIBANK_AR_2025.pdf"
+    ],
+    "is_adversarial": false,
+    "requires_retrieval": true,
+    "answerable": true,
+    "evidence": [
+      [
+        "472.27"
+      ]
+    ],
+    "split": "test",
+    "source_type": "annual_report"
+  },
+  {
+    "id": "q48",
+    "category": "numerical",
+    "question": "What was State Bank of India's net profit for FY 2024-25 (FY2025), in Rs. crore, per its Annual Report?",
+    "gold_answer": "Rs. 70,901 crore",
+    "is_numerical": true,
+    "expected_value": 70901,
+    "tolerance_pct": 0.5,
+    "is_executable": false,
+    "relevant_sources": [
+      "1_NIFTY50_Annual_Reports/SBIN/SBIN_AR_2025.pdf"
+    ],
+    "is_adversarial": false,
+    "requires_retrieval": true,
+    "answerable": true,
+    "evidence": [
+      [
+        "70901"
+      ]
+    ],
+    "split": "test",
+    "source_type": "annual_report"
+  },
+  {
+    "id": "q49",
+    "category": "numerical",
+    "question": "What was Kotak Mahindra Bank's consolidated profit after tax for FY 2024-25, in Rs. crore, per its Integrated Annual Report 2024-25?",
+    "gold_answer": "Rs. 22,125.99 crore",
+    "is_numerical": true,
+    "expected_value": 22125.99,
+    "tolerance_pct": 0.5,
+    "is_executable": false,
+    "relevant_sources": [
+      "1_NIFTY50_Annual_Reports/KOTAKBANK/KOTAKBANK_AR_2025.pdf"
+    ],
+    "is_adversarial": false,
+    "requires_retrieval": true,
+    "answerable": true,
+    "evidence": [
+      [
+        "22125.99"
+      ]
+    ],
+    "split": "test",
+    "source_type": "annual_report"
+  },
+  {
+    "id": "q50",
+    "category": "numerical",
+    "question": "What was Larsen & Toubro's gross revenue from operations for 2024-25, in Rs. crore, per the ten-year financial summary in its Annual Report 2024-25?",
+    "gold_answer": "Rs. 1,42,509 crore",
+    "is_numerical": true,
+    "expected_value": 142509,
+    "tolerance_pct": 0.5,
+    "is_executable": false,
+    "relevant_sources": [
+      "1_NIFTY50_Annual_Reports/LT/LT_AR_2025.pdf"
+    ],
+    "is_adversarial": false,
+    "requires_retrieval": true,
+    "answerable": true,
+    "evidence": [
+      [
+        "142509"
+      ]
+    ],
+    "split": "test",
+    "source_type": "annual_report"
+  },
+  {
+    "id": "q51",
+    "category": "numerical",
+    "question": "What was Tech Mahindra's standalone revenue from operations for financial year 2024-25, in Rs. million, per its Annual Report 2024-25?",
+    "gold_answer": "Rs. 446,172 million",
+    "is_numerical": true,
+    "expected_value": 446172,
+    "tolerance_pct": 0.5,
+    "is_executable": false,
+    "relevant_sources": [
+      "1_NIFTY50_Annual_Reports/TECHM/TECHM_AR_2025.pdf"
+    ],
+    "is_adversarial": false,
+    "requires_retrieval": true,
+    "answerable": true,
+    "evidence": [
+      [
+        "446172"
+      ]
+    ],
+    "split": "test",
+    "source_type": "annual_report"
+  },
+  {
+    "id": "q52",
+    "category": "factual",
+    "question": "According to TCS's Annual Report 2024-25, how many permanent employees were on the company's rolls?",
+    "gold_answer": "6,07,979 permanent employees",
+    "is_numerical": true,
+    "expected_value": 607979,
+    "tolerance_pct": 0.1,
+    "is_executable": false,
+    "relevant_sources": [
+      "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2025.pdf"
+    ],
+    "is_adversarial": false,
+    "requires_retrieval": true,
+    "answerable": true,
+    "evidence": [
+      [
+        "607979"
+      ]
+    ],
+    "split": "test",
+    "source_type": "annual_report"
+  },
+  {
+    "id": "q53",
+    "category": "factual",
+    "question": "How many employees did Infosys have on a consolidated basis as of March 31, 2025, per its Annual Report 2024-25?",
+    "gold_answer": "3,23,578 employees (consolidated)",
+    "is_numerical": true,
+    "expected_value": 323578,
+    "tolerance_pct": 0.1,
+    "is_executable": false,
+    "relevant_sources": [
+      "1_NIFTY50_Annual_Reports/INFY/INFY_AR_2025.pdf"
+    ],
+    "is_adversarial": false,
+    "requires_retrieval": true,
+    "answerable": true,
+    "evidence": [
+      [
+        "323578"
+      ]
+    ],
+    "split": "test",
+    "source_type": "annual_report"
+  },
+  {
+    "id": "q54",
+    "category": "factual",
+    "question": "According to HDFC Bank's Annual Report 2024-25, how many branches does the bank have?",
+    "gold_answer": "9,455 branches",
+    "is_numerical": true,
+    "expected_value": 9455,
+    "tolerance_pct": 0.1,
+    "is_executable": false,
+    "relevant_sources": [
+      "1_NIFTY50_Annual_Reports/HDFCBANK/HDFCBANK_AR_2025.pdf"
+    ],
+    "is_adversarial": false,
+    "requires_retrieval": true,
+    "answerable": true,
+    "evidence": [
+      [
+        "9455 branches"
+      ]
+    ],
+    "split": "test",
+    "source_type": "annual_report"
+  },
+  {
+    "id": "q55",
+    "category": "factual",
+    "question": "How many branches did Axis Bank have in fiscal 2025 per its Integrated Annual Report 2024-25, and how many branches were opened during the year?",
+    "gold_answer": "5,876 branches, with a record 500 branches opened in fiscal 2025",
+    "is_numerical": false,
+    "expected_value": null,
+    "tolerance_pct": null,
+    "is_executable": false,
+    "relevant_sources": [
+      "1_NIFTY50_Annual_Reports/AXISBANK/AXISBANK_AR_2025.pdf"
+    ],
+    "is_adversarial": false,
+    "requires_retrieval": true,
+    "answerable": true,
+    "evidence": [
+      [
+        "5876 branches"
+      ],
+      [
+        "500 branches"
+      ]
+    ],
+    "answer_keys": [
+      [
+        "5876"
+      ],
+      [
+        "500"
+      ]
+    ],
+    "split": "test",
+    "source_type": "annual_report"
+  },
+  {
+    "id": "q56",
+    "category": "factual",
+    "question": "How many branches and ATMs/CRMs did ICICI Bank have at March 31, 2025, per its Annual Report 2024-25?",
+    "gold_answer": "6,983 branches and 16,285 ATMs/CRMs",
+    "is_numerical": false,
+    "expected_value": null,
+    "tolerance_pct": null,
+    "is_executable": false,
+    "relevant_sources": [
+      "1_NIFTY50_Annual_Reports/ICICIBANK/ICICIBANK_AR_2025.pdf"
+    ],
+    "is_adversarial": false,
+    "requires_retrieval": true,
+    "answerable": true,
+    "evidence": [
+      [
+        "6983 branches"
+      ],
+      [
+        "16285 atms"
+      ]
+    ],
+    "answer_keys": [
+      [
+        "6983"
+      ],
+      [
+        "16285"
+      ]
+    ],
+    "split": "test",
+    "source_type": "annual_report"
+  },
+  {
+    "id": "q57",
+    "category": "factual",
+    "question": "In its Annual Report 2024-25, how large a customer base does Bharti Airtel cite when describing its collaboration with Bajaj Finance?",
+    "gold_answer": "375 million customers",
+    "is_numerical": false,
+    "expected_value": null,
+    "tolerance_pct": null,
+    "is_executable": false,
+    "relevant_sources": [
+      "1_NIFTY50_Annual_Reports/BHARTIARTL/BHARTIARTL_AR_2025.pdf"
+    ],
+    "is_adversarial": false,
+    "requires_retrieval": true,
+    "answerable": true,
+    "evidence": [
+      [
+        "customer base of 375 million"
+      ]
+    ],
+    "answer_keys": [
+      [
+        "375 million"
+      ]
+    ],
+    "split": "test",
+    "source_type": "annual_report"
+  },
+  {
+    "id": "q58",
+    "category": "factual",
+    "question": "According to NTPC's Annual Report 2024-25, what installed capacity has NTPC reached after doubling its capacity over the past ten years?",
+    "gold_answer": "83 GW",
+    "is_numerical": false,
+    "expected_value": null,
+    "tolerance_pct": null,
+    "is_executable": false,
+    "relevant_sources": [
+      "1_NIFTY50_Annual_Reports/NTPC/NTPC_AR_2025.pdf"
+    ],
+    "is_adversarial": false,
+    "requires_retrieval": true,
+    "answerable": true,
+    "evidence": [
+      [
+        "reached 83 gw"
+      ]
+    ],
+    "answer_keys": [
+      [
+        "83 gw"
+      ]
+    ],
+    "split": "test",
+    "source_type": "annual_report"
+  },
+  {
+    "id": "q59",
+    "category": "factual",
+    "question": "How many Jio True5G subscribers does Reliance Industries report in its Annual Report 2024-25?",
+    "gold_answer": "191 million Jio True5G subscribers",
+    "is_numerical": false,
+    "expected_value": null,
+    "tolerance_pct": null,
+    "is_executable": false,
+    "relevant_sources": [
+      "1_NIFTY50_Annual_Reports/RELIANCE/RELIANCE_AR_2025.pdf"
+    ],
+    "is_adversarial": false,
+    "requires_retrieval": true,
+    "answerable": true,
+    "evidence": [
+      [
+        "191 million jio true5g"
+      ]
+    ],
+    "answer_keys": [
+      [
+        "191 million"
+      ]
+    ],
+    "split": "test",
+    "source_type": "annual_report"
+  },
+  {
+    "id": "q60",
+    "category": "factual",
+    "question": "According to HDFC Bank's Annual Report 2024-25, by what percent did its profit after tax grow, and what was its GNPA ratio?",
+    "gold_answer": "Profit after tax grew 10.7 per cent; GNPA stood at 1.33 per cent",
+    "is_numerical": false,
+    "expected_value": null,
+    "tolerance_pct": null,
+    "is_executable": false,
+    "relevant_sources": [
+      "1_NIFTY50_Annual_Reports/HDFCBANK/HDFCBANK_AR_2025.pdf"
+    ],
+    "is_adversarial": false,
+    "requires_retrieval": true,
+    "answerable": true,
+    "evidence": [
+      [
+        "grew by 10.7 per cent"
+      ],
+      [
+        "gnpa stood at 1.33 per cent"
+      ]
+    ],
+    "answer_keys": [
+      [
+        "10.7"
+      ],
+      [
+        "1.33"
+      ]
+    ],
+    "split": "test",
+    "source_type": "annual_report"
+  },
+  {
+    "id": "q61",
+    "category": "brsr",
+    "question": "According to TCS's BRSR for FY 2024-25, by what percent had TCS reduced its Scope 1 and 2 emissions relative to the FY 2016 base year, and what was its renewable energy use in FY 2025?",
+    "gold_answer": "84% reduction from FY 2016 for Scope 1 and 2 emissions; renewable energy use at 79% in FY 2025",
+    "is_numerical": false,
+    "expected_value": null,
+    "tolerance_pct": null,
+    "is_executable": false,
+    "relevant_sources": [
+      "2_NIFTY50_BRSR_Reports/TCS/TCS_BRSR_2024_25.pdf"
+    ],
+    "is_adversarial": false,
+    "requires_retrieval": true,
+    "answerable": true,
+    "evidence": [
+      [
+        "84% reduction from fy 2016"
+      ],
+      [
+        "renewable energy use at 79%"
+      ]
+    ],
+    "answer_keys": [
+      [
+        "84%"
+      ],
+      [
+        "79%"
+      ]
+    ],
+    "split": "test",
+    "source_type": "brsr"
+  },
+  {
+    "id": "q62",
+    "category": "brsr",
+    "question": "What were ITC's total Scope 1 emissions in FY 2024-25 per its BRSR, in kilo tonnes of CO2 equivalent?",
+    "gold_answer": "1,101 kilo tonnes of CO2 equivalent (1,127 in FY 2023-24). Scope note (verified in the source): this is the BRSR's main entity-level figure and the report states it does not include the Hotels business, which is reported in a separate table (10 kilo tonnes for 1 Apr-31 Dec 2024).",
+    "is_numerical": true,
+    "expected_value": 1101,
+    "tolerance_pct": 0.1,
+    "is_executable": false,
+    "relevant_sources": [
+      "2_NIFTY50_BRSR_Reports/ITC/ITC_BRSR_2024_25.pdf"
+    ],
+    "is_adversarial": false,
+    "requires_retrieval": true,
+    "answerable": true,
+    "evidence": [
+      [
+        "1101 1127"
+      ]
+    ],
+    "answer_keys": [
+      [
+        "1101"
+      ]
+    ],
+    "ambiguous": true,
+    "ambiguity_note": "The BRSR's main GHG table (1,101 kt Scope 1) carries the note that it does not include the Hotels business; a separate Hotels table (1 Apr-31 Dec 2024) reports 10 kt. 'Total' is therefore scope-dependent.",
+    "split": "test",
+    "source_type": "brsr"
+  },
+  {
+    "id": "q63",
+    "category": "brsr",
+    "question": "What were Reliance Industries' total Scope 1 emissions in FY 2024-25 per its BRSR, in metric tonnes of CO2 equivalent?",
+    "gold_answer": "3,64,59,294 metric tonnes of CO2 equivalent",
+    "is_numerical": true,
+    "expected_value": 36459294,
+    "tolerance_pct": 0.1,
+    "is_executable": false,
+    "relevant_sources": [
+      "2_NIFTY50_BRSR_Reports/RELIANCE/RELIANCE_BRSR_2024_25.pdf"
+    ],
+    "is_adversarial": false,
+    "requires_retrieval": true,
+    "answerable": true,
+    "evidence": [
+      [
+        "36459294"
+      ]
+    ],
+    "split": "test",
+    "source_type": "brsr"
+  },
+  {
+    "id": "q64",
+    "category": "brsr",
+    "question": "According to HDFC Bank's BRSR for FY 2024-25, what was its total energy consumption and by how much did it decrease from FY 2023-24?",
+    "gold_answer": "2.06 million GJ, a decrease of 0.97 million GJ",
+    "is_numerical": false,
+    "expected_value": null,
+    "tolerance_pct": null,
+    "is_executable": false,
+    "relevant_sources": [
+      "2_NIFTY50_BRSR_Reports/HDFCBANK/HDFCBANK_BRSR_2024_25.pdf"
+    ],
+    "is_adversarial": false,
+    "requires_retrieval": true,
+    "answerable": true,
+    "evidence": [
+      [
+        "2.06 million gj"
+      ],
+      [
+        "0.97 million gj"
+      ]
+    ],
+    "answer_keys": [
+      [
+        "2.06"
+      ],
+      [
+        "0.97"
+      ]
+    ],
+    "split": "test",
+    "source_type": "brsr"
+  },
+  {
+    "id": "q65",
+    "category": "regulatory",
+    "question": "What overall surplus did the Reserve Bank of India report for the year ended March 2025 in its Annual Report 2024-25, and what was it in the previous year?",
+    "gold_answer": "Rs. 2,68,590.07 crore, versus Rs. 2,10,873.99 crore in the previous year (up 27.37%)",
+    "is_numerical": true,
+    "expected_value": 268590.07,
+    "tolerance_pct": 0.5,
+    "is_executable": false,
+    "relevant_sources": [
+      "3_Regulators/RBI/ANNUAL REPORTS/RBI_AR_2024_25.pdf"
+    ],
+    "is_adversarial": false,
+    "requires_retrieval": true,
+    "answerable": true,
+    "evidence": [
+      [
+        "268590.07"
+      ],
+      [
+        "210873.99"
+      ]
+    ],
+    "split": "test",
+    "source_type": "regulator"
+  },
+  {
+    "id": "q66",
+    "category": "regulatory",
+    "question": "According to SEBI's Annual Report 2024-25, how many crore demat accounts were there as on March 31, 2025?",
+    "gold_answer": "19.2 crore demat accounts",
+    "is_numerical": false,
+    "expected_value": null,
+    "tolerance_pct": null,
+    "is_executable": false,
+    "relevant_sources": [
+      "3_Regulators/SEBI/SEBI_AR_2024_25.pdf"
+    ],
+    "is_adversarial": false,
+    "requires_retrieval": true,
+    "answerable": true,
+    "evidence": [
+      [
+        "19.2 crore demat accounts"
+      ]
+    ],
+    "answer_keys": [
+      [
+        "19.2"
+      ]
+    ],
+    "split": "test",
+    "source_type": "regulator"
+  },
+  {
+    "id": "q67",
+    "category": "regulatory",
+    "question": "How many companies were listed at BSE as of March 31, 2025, according to SEBI's Annual Report 2024-25?",
+    "gold_answer": "5,452 listed companies",
+    "is_numerical": true,
+    "expected_value": 5452,
+    "tolerance_pct": 0.1,
+    "is_executable": false,
+    "relevant_sources": [
+      "3_Regulators/SEBI/SEBI_AR_2024_25.pdf"
+    ],
+    "is_adversarial": false,
+    "requires_retrieval": true,
+    "answerable": true,
+    "evidence": [
+      [
+        "5452 listed companies"
+      ]
+    ],
+    "answer_keys": [
+      [
+        "5452"
+      ]
+    ],
+    "split": "test",
+    "source_type": "regulator"
+  },
+  {
+    "id": "q68",
+    "category": "regulatory",
+    "question": "According to SEBI's Annual Report 2024-25, what was the mutual fund industry's AUM by March 2025, and what was it in March 2020?",
+    "gold_answer": "Rs. 65.7 lakh crore by March 2025, up from Rs. 22.3 lakh crore in March 2020",
+    "is_numerical": false,
+    "expected_value": null,
+    "tolerance_pct": null,
+    "is_executable": false,
+    "relevant_sources": [
+      "3_Regulators/SEBI/SEBI_AR_2024_25.pdf"
+    ],
+    "is_adversarial": false,
+    "requires_retrieval": true,
+    "answerable": true,
+    "evidence": [
+      [
+        "65.7 lakh crore"
+      ],
+      [
+        "22.3 lakh crore"
+      ]
+    ],
+    "answer_keys": [
+      [
+        "65.7"
+      ],
+      [
+        "22.3"
+      ]
+    ],
+    "split": "test",
+    "source_type": "regulator"
+  },
+  {
+    "id": "q69",
+    "category": "regulatory",
+    "question": "According to RBI's Financial Stability Report (June 2025), what was the provisioning coverage ratio (PCR) of scheduled commercial banks in March 2025?",
+    "gold_answer": "76.3 per cent",
+    "is_numerical": false,
+    "expected_value": null,
+    "tolerance_pct": null,
+    "is_executable": false,
+    "relevant_sources": [
+      "3_Regulators/RBI/FINANCIAL STABILITY REPORTS/RBI_FSR_June_2025.pdf"
+    ],
+    "is_adversarial": false,
+    "requires_retrieval": true,
+    "answerable": true,
+    "evidence": [
+      [
+        "76.3 per cent in march 2025"
+      ]
+    ],
+    "answer_keys": [
+      [
+        "76.3"
+      ]
+    ],
+    "split": "test",
+    "source_type": "regulator"
+  },
+  {
+    "id": "q70",
+    "category": "regulatory",
+    "question": "In RBI's June 2025 Financial Stability Report, what was the write-offs to GNPA ratio for SCBs in 2024-25, and what was it in the previous year?",
+    "gold_answer": "31.8 per cent, up from 29.5 per cent",
+    "is_numerical": false,
+    "expected_value": null,
+    "tolerance_pct": null,
+    "is_executable": false,
+    "relevant_sources": [
+      "3_Regulators/RBI/FINANCIAL STABILITY REPORTS/RBI_FSR_June_2025.pdf"
+    ],
+    "is_adversarial": false,
+    "requires_retrieval": true,
+    "answerable": true,
+    "evidence": [
+      [
+        "31.8 per cent"
+      ],
+      [
+        "29.5 per cent"
+      ]
+    ],
+    "answer_keys": [
+      [
+        "31.8"
+      ],
+      [
+        "29.5"
+      ]
+    ],
+    "split": "test",
+    "source_type": "regulator"
+  },
+  {
+    "id": "q71",
+    "category": "regulatory",
+    "question": "According to RBI's Financial Stability Report (December 2023), what were the SCBs' CRAR and CET1 ratios in September 2023?",
+    "gold_answer": "CRAR 16.8 per cent and CET1 13.7 per cent",
+    "is_numerical": false,
+    "expected_value": null,
+    "tolerance_pct": null,
+    "is_executable": false,
+    "relevant_sources": [
+      "3_Regulators/RBI/FINANCIAL STABILITY REPORTS/RBI_FSR_Dec_2023.pdf"
+    ],
+    "is_adversarial": false,
+    "requires_retrieval": true,
+    "answerable": true,
+    "evidence": [
+      [
+        "16.8 per cent"
+      ],
+      [
+        "13.7 per cent"
+      ]
+    ],
+    "answer_keys": [
+      [
+        "16.8"
+      ],
+      [
+        "13.7"
+      ]
+    ],
+    "split": "test",
+    "source_type": "regulator"
+  },
+  {
+    "id": "q72",
+    "category": "regulatory",
+    "question": "How many combinations did the Competition Commission of India receive during 2023-24, according to its Annual Report?",
+    "gold_answer": "112 combinations",
+    "is_numerical": true,
+    "expected_value": 112,
+    "tolerance_pct": 0.1,
+    "is_executable": false,
+    "relevant_sources": [
+      "3_Regulators/CCI/CCI_AR_2023_24.pdf"
+    ],
+    "is_adversarial": false,
+    "requires_retrieval": true,
+    "answerable": true,
+    "evidence": [
+      [
+        "received 112 combinations"
+      ]
+    ],
+    "answer_keys": [
+      [
+        "112 combination",
+        "112 notice",
+        "received 112",
+        "112 proposed"
+      ]
+    ],
+    "ambiguous": true,
+    "ambiguity_note": "The CCI report states 112 combination notices received in its narrative (four places) but its Table F1 shows 'Received 111' plus 'Suo Motu 01' (= 112 new matters). Both 111 and 112 appear in the source.",
+    "split": "test",
+    "source_type": "regulator"
+  },
+  {
+    "id": "q73",
+    "category": "corporate_review",
+    "question": "According to the AmbitionBox company-reviews dataset (output.csv), what are Infosys's employee rating and number of reviews?",
+    "gold_answer": "Rating 3.9 with about 26.9k reviews",
+    "is_numerical": false,
+    "expected_value": null,
+    "tolerance_pct": null,
+    "is_executable": false,
+    "relevant_sources": [
+      "4_Corporate_Reviews/2_AmbitionBox/output.csv"
+    ],
+    "is_adversarial": false,
+    "requires_retrieval": true,
+    "answerable": true,
+    "evidence": [
+      [
+        "infosys | 3.9 | 26.9k"
+      ]
+    ],
+    "answer_keys": [
+      [
+        "3.9"
+      ],
+      [
+        "26.9k"
+      ]
+    ],
+    "split": "test",
+    "source_type": "review_dataset"
+  },
+  {
+    "id": "q74",
+    "category": "corporate_review",
+    "question": "According to the AmbitionBox company-reviews dataset (output.csv), what are Wipro's employee rating and number of reviews?",
+    "gold_answer": "Rating 3.8 with about 29.4k reviews",
+    "is_numerical": false,
+    "expected_value": null,
+    "tolerance_pct": null,
+    "is_executable": false,
+    "relevant_sources": [
+      "4_Corporate_Reviews/2_AmbitionBox/output.csv"
+    ],
+    "is_adversarial": false,
+    "requires_retrieval": true,
+    "answerable": true,
+    "evidence": [
+      [
+        "wipro | 3.8 | 29.4k"
+      ]
+    ],
+    "answer_keys": [
+      [
+        "3.8"
+      ],
+      [
+        "29.4k"
+      ]
+    ],
+    "split": "test",
+    "source_type": "review_dataset"
+  },
+  {
+    "id": "q75",
+    "category": "corporate_review",
+    "question": "According to the AmbitionBox company-reviews dataset (output.csv), which of Infosys, Wipro, HCLTech and Tech Mahindra has the highest employee rating?",
+    "gold_answer": "Infosys, with a rating of 3.9 (Wipro 3.8; HCLTech and Tech Mahindra 3.7)",
+    "is_numerical": false,
+    "expected_value": null,
+    "tolerance_pct": null,
+    "is_executable": false,
+    "relevant_sources": [
+      "4_Corporate_Reviews/2_AmbitionBox/output.csv"
+    ],
+    "is_adversarial": false,
+    "requires_retrieval": true,
+    "answerable": true,
+    "evidence": [
+      [
+        "infosys | 3.9 | 26.9k"
+      ],
+      [
+        "wipro | 3.8 | 29.4k"
+      ],
+      [
+        "hcltech | 3.7 | 22.5k"
+      ],
+      [
+        "tech mahindra | 3.7 | 23.5k"
+      ]
+    ],
+    "answer_keys": [
+      [
+        "infosys"
+      ],
+      [
+        "3.9"
+      ]
+    ],
+    "split": "test",
+    "source_type": "review_dataset"
+  },
+  {
+    "id": "q76",
+    "category": "corporate_review",
+    "question": "According to the AmbitionBox company-reviews dataset (output.csv), what industry category and company age are listed for Maruti Suzuki?",
+    "gold_answer": "Automobile; 40 years old",
+    "is_numerical": false,
+    "expected_value": null,
+    "tolerance_pct": null,
+    "is_executable": false,
+    "relevant_sources": [
+      "4_Corporate_Reviews/2_AmbitionBox/output.csv"
+    ],
+    "is_adversarial": false,
+    "requires_retrieval": true,
+    "answerable": true,
+    "evidence": [
+      [
+        "maruti suzuki | 4.2 | 6.6k | automobile"
+      ]
+    ],
+    "answer_keys": [
+      [
+        "automobile"
+      ],
+      [
+        "40 years"
+      ]
+    ],
+    "split": "test",
+    "source_type": "review_dataset"
+  },
+  {
+    "id": "q77",
+    "category": "corporate_review",
+    "question": "According to the AmbitionBox company-reviews dataset (output.csv), what employee rating and industry category are listed for Larsen & Toubro Limited?",
+    "gold_answer": "Rating 4.0; Engineering & Construction",
+    "is_numerical": false,
+    "expected_value": null,
+    "tolerance_pct": null,
+    "is_executable": false,
+    "relevant_sources": [
+      "4_Corporate_Reviews/2_AmbitionBox/output.csv"
+    ],
+    "is_adversarial": false,
+    "requires_retrieval": true,
+    "answerable": true,
+    "evidence": [
+      [
+        "larsen & toubro limited | 4 | 16.4k | engineering & construction"
+      ]
+    ],
+    "answer_keys": [
+      [
+        "engineering & construction",
+        "engineering and construction"
+      ],
+      [
+        "4.0",
+        "4 "
+      ]
+    ],
+    "split": "test",
+    "source_type": "review_dataset"
+  },
+  {
+    "id": "q78",
+    "category": "corporate_review",
+    "question": "According to the AmbitionBox company-reviews dataset (output.csv), which is rated higher: Maruti Suzuki or Larsen & Toubro Limited?",
+    "gold_answer": "Maruti Suzuki (4.2) is rated higher than Larsen & Toubro Limited (4.0)",
+    "is_numerical": false,
+    "expected_value": null,
+    "tolerance_pct": null,
+    "is_executable": false,
+    "relevant_sources": [
+      "4_Corporate_Reviews/2_AmbitionBox/output.csv"
+    ],
+    "is_adversarial": false,
+    "requires_retrieval": true,
+    "answerable": true,
+    "evidence": [
+      [
+        "maruti suzuki | 4.2 | 6.6k"
+      ],
+      [
+        "larsen & toubro limited | 4 | 16.4k"
+      ]
+    ],
+    "answer_keys": [
+      [
+        "maruti"
+      ],
+      [
+        "4.2"
+      ]
+    ],
+    "split": "test",
+    "source_type": "review_dataset"
+  },
+  {
+    "id": "q79",
+    "category": "corporate_review",
+    "question": "According to the Top Indian Companies dataset (ambitionbox_companies.xlsx), what are Infosys's rating and rating count?",
+    "gold_answer": "Rating 3.5 with a rating count of 50.6k",
+    "is_numerical": false,
+    "expected_value": null,
+    "tolerance_pct": null,
+    "is_executable": false,
+    "relevant_sources": [
+      "4_Corporate_Reviews/1_Top_Indian_Companies_Dataset/ambitionbox_companies.xlsx"
+    ],
+    "is_adversarial": false,
+    "requires_retrieval": true,
+    "answerable": true,
+    "evidence": [
+      [
+        "infosys | 3.5 | 50.6k | it services & consulting"
+      ]
+    ],
+    "answer_keys": [
+      [
+        "3.5"
+      ],
+      [
+        "50.6k"
+      ]
+    ],
+    "split": "test",
+    "source_type": "review_dataset"
+  },
+  {
+    "id": "q80",
+    "category": "corporate_review",
+    "question": "According to the Top Indian Companies dataset (ambitionbox_companies.xlsx), what are TCS's rating and rating count?",
+    "gold_answer": "Rating 3.2 with a rating count of 1.2L (about 1.2 lakh)",
+    "is_numerical": false,
+    "expected_value": null,
+    "tolerance_pct": null,
+    "is_executable": false,
+    "relevant_sources": [
+      "4_Corporate_Reviews/1_Top_Indian_Companies_Dataset/ambitionbox_companies.xlsx"
+    ],
+    "is_adversarial": false,
+    "requires_retrieval": true,
+    "answerable": true,
+    "evidence": [
+      [
+        "tcs | 3.2 | 1.2l | it services & consulting"
+      ]
+    ],
+    "answer_keys": [
+      [
+        "3.2"
+      ],
+      [
+        "1.2l",
+        "1.2 lakh",
+        "120k",
+        "120000",
+        "1,20,000"
+      ]
+    ],
+    "split": "test",
+    "source_type": "review_dataset"
+  },
+  {
+    "id": "q81",
+    "category": "corporate_review",
+    "question": "In the Top Indian Companies dataset (ambitionbox_companies.xlsx), which is rated highest among Amazon, HDFC Bank and Infosys?",
+    "gold_answer": "Amazon (3.9), ahead of HDFC Bank (3.8) and Infosys (3.5)",
+    "is_numerical": false,
+    "expected_value": null,
+    "tolerance_pct": null,
+    "is_executable": false,
+    "relevant_sources": [
+      "4_Corporate_Reviews/1_Top_Indian_Companies_Dataset/ambitionbox_companies.xlsx"
+    ],
+    "is_adversarial": false,
+    "requires_retrieval": true,
+    "answerable": true,
+    "evidence": [
+      [
+        "amazon | 3.9 | 32.9k"
+      ],
+      [
+        "hdfc bank | 3.8 | 55k"
+      ],
+      [
+        "infosys | 3.5 | 50.6k"
+      ]
+    ],
+    "answer_keys": [
+      [
+        "amazon"
+      ],
+      [
+        "3.9"
+      ]
+    ],
+    "split": "test",
+    "source_type": "review_dataset"
+  },
+  {
+    "id": "q82",
+    "category": "corporate_review",
+    "question": "In the Top Indian Companies dataset (ambitionbox_companies.xlsx), what industry is HDFC Bank listed under and what is its rating?",
+    "gold_answer": "Banking; rating 3.8",
+    "is_numerical": false,
+    "expected_value": null,
+    "tolerance_pct": null,
+    "is_executable": false,
+    "relevant_sources": [
+      "4_Corporate_Reviews/1_Top_Indian_Companies_Dataset/ambitionbox_companies.xlsx"
+    ],
+    "is_adversarial": false,
+    "requires_retrieval": true,
+    "answerable": true,
+    "evidence": [
+      [
+        "hdfc bank | 3.8 | 55k | banking"
+      ]
+    ],
+    "answer_keys": [
+      [
+        "banking"
+      ],
+      [
+        "3.8"
+      ]
+    ],
+    "split": "test",
+    "source_type": "review_dataset"
+  },
+  {
+    "id": "q83",
+    "category": "corporate_review",
+    "question": "In the Top Indian Companies dataset (ambitionbox_companies.xlsx), which has the most ratings among Accenture, Cognizant and Capgemini, and how many?",
+    "gold_answer": "Accenture, with 76.4k ratings (Cognizant 63.6k, Capgemini 55.8k)",
+    "is_numerical": false,
+    "expected_value": null,
+    "tolerance_pct": null,
+    "is_executable": false,
+    "relevant_sources": [
+      "4_Corporate_Reviews/1_Top_Indian_Companies_Dataset/ambitionbox_companies.xlsx"
+    ],
+    "is_adversarial": false,
+    "requires_retrieval": true,
+    "answerable": true,
+    "evidence": [
+      [
+        "accenture | 3.7 | 76.4k"
+      ],
+      [
+        "cognizant | 3.7 | 63.6k"
+      ],
+      [
+        "capgemini | 3.6 | 55.8k"
+      ]
+    ],
+    "answer_keys": [
+      [
+        "accenture"
+      ],
+      [
+        "76.4k"
+      ]
+    ],
+    "split": "test",
+    "source_type": "review_dataset"
+  },
+  {
+    "id": "q84",
+    "category": "multi_hop",
+    "question": "Compare TCS's rating in the AmbitionBox company-reviews dataset (output.csv) with its rating in the Top Indian Companies dataset (ambitionbox_companies.xlsx) -- state both.",
+    "gold_answer": "3.8 in the AmbitionBox company-reviews dataset (output.csv) versus 3.2 in the Top Indian Companies dataset (ambitionbox_companies.xlsx)",
+    "is_numerical": false,
+    "expected_value": null,
+    "tolerance_pct": null,
+    "is_executable": false,
+    "relevant_sources": [
+      "4_Corporate_Reviews/2_AmbitionBox/output.csv",
+      "4_Corporate_Reviews/1_Top_Indian_Companies_Dataset/ambitionbox_companies.xlsx"
+    ],
+    "is_adversarial": false,
+    "requires_retrieval": true,
+    "answerable": true,
+    "evidence": [
+      [
+        "tcs | 3.8 | 61.4k"
+      ],
+      [
+        "tcs | 3.2 | 1.2l"
+      ]
+    ],
+    "answer_keys": [
+      [
+        "3.8"
+      ],
+      [
+        "3.2"
+      ]
+    ],
+    "split": "test",
+    "source_type": "review_dataset"
+  },
+  {
+    "id": "q85",
+    "category": "corporate_review",
+    "question": "Per the Indian startup layoffs dataset, how many employees did Unacademy lay off in 2024 and what was the stated reason?",
+    "gold_answer": "900 employees; high cash burn and operational costs",
+    "is_numerical": true,
+    "expected_value": 900,
+    "tolerance_pct": 0.1,
+    "is_executable": false,
+    "relevant_sources": [
+      "4_Corporate_Reviews/3_Indian_Startup_Layoff/Layoffs_Dataset.csv"
+    ],
+    "is_adversarial": false,
+    "requires_retrieval": true,
+    "answerable": true,
+    "evidence": [
+      [
+        "unacademy | edtech | 900 | 2024 | high cash burn"
+      ]
+    ],
+    "answer_keys": [
+      [
+        "900"
+      ],
+      [
+        "cash burn"
+      ]
+    ],
+    "split": "test",
+    "source_type": "review_dataset"
+  },
+  {
+    "id": "q86",
+    "category": "corporate_review",
+    "question": "Per the Indian startup layoffs dataset, how many employees did Ola Electric lay off and when?",
+    "gold_answer": "300-400 employees in Nov 2024 (cost-cutting drive)",
+    "is_numerical": false,
+    "expected_value": null,
+    "tolerance_pct": null,
+    "is_executable": false,
+    "relevant_sources": [
+      "4_Corporate_Reviews/3_Indian_Startup_Layoff/Layoffs_Dataset.csv"
+    ],
+    "is_adversarial": false,
+    "requires_retrieval": true,
+    "answerable": true,
+    "evidence": [
+      [
+        "ola electric | automotive | 300–400 | nov 2024"
+      ]
+    ],
+    "answer_keys": [
+      [
+        "300"
+      ],
+      [
+        "nov 2024",
+        "november 2024"
+      ]
+    ],
+    "split": "test",
+    "source_type": "review_dataset"
+  },
+  {
+    "id": "q87",
+    "category": "corporate_review",
+    "question": "Per the Indian startup layoffs dataset, how many employees did Swiggy lay off and what was the stated reason?",
+    "gold_answer": "400 employees; cost-cutting measures",
+    "is_numerical": true,
+    "expected_value": 400,
+    "tolerance_pct": 0.1,
+    "is_executable": false,
+    "relevant_sources": [
+      "4_Corporate_Reviews/3_Indian_Startup_Layoff/Layoffs_Dataset.csv"
+    ],
+    "is_adversarial": false,
+    "requires_retrieval": true,
+    "answerable": true,
+    "evidence": [
+      [
+        "swiggy | food delivery | 400 | 2024 | cost-cutting measures"
+      ]
+    ],
+    "answer_keys": [
+      [
+        "400"
+      ],
+      [
+        "cost"
+      ]
+    ],
+    "split": "test",
+    "source_type": "review_dataset"
+  },
+  {
+    "id": "q88",
+    "category": "corporate_review",
+    "question": "Per the Indian startup layoffs dataset, how many employees did Dunzo lay off and what was the stated reason?",
+    "gold_answer": "150 employees; a 75% workforce reduction",
+    "is_numerical": true,
+    "expected_value": 150,
+    "tolerance_pct": 0.1,
+    "is_executable": false,
+    "relevant_sources": [
+      "4_Corporate_Reviews/3_Indian_Startup_Layoff/Layoffs_Dataset.csv"
+    ],
+    "is_adversarial": false,
+    "requires_retrieval": true,
+    "answerable": true,
+    "evidence": [
+      [
+        "dunzo | logistics | 150 | 2024 | 75% workforce reduction"
+      ]
+    ],
+    "answer_keys": [
+      [
+        "150"
+      ],
+      [
+        "75%"
+      ]
+    ],
+    "split": "test",
+    "source_type": "review_dataset"
+  },
+  {
+    "id": "q89",
+    "category": "corporate_review",
+    "question": "Per the Indian startup layoffs dataset, how many employees did Byju's lay off in April 2024 and why?",
+    "gold_answer": "500 employees; financial crunch and legal disputes",
+    "is_numerical": true,
+    "expected_value": 500,
+    "tolerance_pct": 0.1,
+    "is_executable": false,
+    "relevant_sources": [
+      "4_Corporate_Reviews/3_Indian_Startup_Layoff/Layoffs_Dataset.csv"
+    ],
+    "is_adversarial": false,
+    "requires_retrieval": true,
+    "answerable": true,
+    "evidence": [
+      [
+        "byju's | edtech | 500 | apr 2024 | financial crunch and legal disputes"
+      ]
+    ],
+    "answer_keys": [
+      [
+        "500"
+      ],
+      [
+        "legal"
+      ]
+    ],
+    "split": "test",
+    "source_type": "review_dataset"
+  },
+  {
+    "id": "q90",
+    "category": "multi_hop",
+    "question": "Compare the number of employees Unacademy laid off in 2024 (startup layoffs dataset) with the number of permanent employees TCS had on its rolls per its Annual Report 2024-25 -- state both.",
+    "gold_answer": "Unacademy laid off 900 employees; TCS had 6,07,979 permanent employees",
+    "is_numerical": false,
+    "expected_value": null,
+    "tolerance_pct": null,
+    "is_executable": false,
+    "relevant_sources": [
+      "4_Corporate_Reviews/3_Indian_Startup_Layoff/Layoffs_Dataset.csv",
+      "1_NIFTY50_Annual_Reports/TCS/TCS_AR_2025.pdf"
+    ],
+    "is_adversarial": false,
+    "requires_retrieval": true,
+    "answerable": true,
+    "evidence": [
+      [
+        "unacademy | edtech | 900"
+      ],
+      [
+        "607979"
+      ]
+    ],
+    "answer_keys": [
+      [
+        "900"
+      ],
+      [
+        "607979"
+      ]
+    ],
+    "split": "test",
+    "source_type": "review_dataset"
+  },
+  {
+    "id": "q91",
+    "category": "multi_hop",
+    "question": "Compare HDFC Bank's and ICICI Bank's branch counts as of March 31, 2025 -- which network is larger and by how many branches?",
+    "gold_answer": "HDFC Bank has 9,455 branches versus ICICI Bank's 6,983, so HDFC Bank's network is larger by 2,472 branches",
+    "is_numerical": false,
+    "expected_value": null,
+    "tolerance_pct": null,
+    "is_executable": false,
+    "relevant_sources": [
+      "1_NIFTY50_Annual_Reports/HDFCBANK/HDFCBANK_AR_2025.pdf",
+      "1_NIFTY50_Annual_Reports/ICICIBANK/ICICIBANK_AR_2025.pdf"
+    ],
+    "is_adversarial": false,
+    "requires_retrieval": true,
+    "answerable": true,
+    "evidence": [
+      [
+        "9455 branches"
+      ],
+      [
+        "6983 branches"
+      ]
+    ],
+    "answer_keys": [
+      [
+        "9455"
+      ],
+      [
+        "6983"
+      ]
+    ],
+    "split": "test",
+    "source_type": "annual_report"
+  },
+  {
+    "id": "q92",
+    "category": "multi_hop",
+    "question": "Compare Titan's consolidated revenue from operations with Hindustan Unilever's total revenue from operations for FY 2024-25, both in Rs. crore -- state both.",
+    "gold_answer": "Titan: Rs. 60,456 crore; Hindustan Unilever: Rs. 61,469 crore (HUL slightly higher)",
+    "is_numerical": false,
+    "expected_value": null,
+    "tolerance_pct": null,
+    "is_executable": false,
+    "relevant_sources": [
+      "1_NIFTY50_Annual_Reports/TITAN/TITAN_AR_2025.pdf",
+      "1_NIFTY50_Annual_Reports/HINDUNILVR/HINDUNILVR_AR_2025.pdf"
+    ],
+    "is_adversarial": false,
+    "requires_retrieval": true,
+    "answerable": true,
+    "evidence": [
+      [
+        "60456"
+      ],
+      [
+        "61469"
+      ]
+    ],
+    "answer_keys": [
+      [
+        "60456"
+      ],
+      [
+        "61469"
+      ]
+    ],
+    "split": "test",
+    "source_type": "annual_report"
+  },
+  {
+    "id": "q93",
+    "category": "multi_hop",
+    "question": "State the Reserve Bank of India's overall surplus for the year ended March 2025 (Annual Report 2024-25) and the number of demat accounts SEBI reports as on March 31, 2025 (Annual Report 2024-25).",
+    "gold_answer": "RBI overall surplus: Rs. 2,68,590.07 crore; SEBI: 19.2 crore demat accounts",
+    "is_numerical": false,
+    "expected_value": null,
+    "tolerance_pct": null,
+    "is_executable": false,
+    "relevant_sources": [
+      "3_Regulators/RBI/ANNUAL REPORTS/RBI_AR_2024_25.pdf",
+      "3_Regulators/SEBI/SEBI_AR_2024_25.pdf"
+    ],
+    "is_adversarial": false,
+    "requires_retrieval": true,
+    "answerable": true,
+    "evidence": [
+      [
+        "268590.07"
+      ],
+      [
+        "19.2 crore demat accounts"
+      ]
+    ],
+    "answer_keys": [
+      [
+        "268590.07"
+      ],
+      [
+        "19.2"
+      ]
+    ],
+    "split": "test",
+    "source_type": "regulator"
+  },
+  {
+    "id": "q94",
+    "category": "multi_hop",
+    "question": "Compare Axis Bank's consolidated net profit attributable to the group with Kotak Mahindra Bank's consolidated profit after tax, both for FY 2024-25 -- state both and which is larger.",
+    "gold_answer": "Axis Bank: Rs. 28,055.11 crore; Kotak Mahindra Bank: Rs. 22,125.99 crore; Axis Bank's is larger by about Rs. 5,929 crore",
+    "is_numerical": false,
+    "expected_value": null,
+    "tolerance_pct": null,
+    "is_executable": false,
+    "relevant_sources": [
+      "1_NIFTY50_Annual_Reports/AXISBANK/AXISBANK_AR_2025.pdf",
+      "1_NIFTY50_Annual_Reports/KOTAKBANK/KOTAKBANK_AR_2025.pdf"
+    ],
+    "is_adversarial": false,
+    "requires_retrieval": true,
+    "answerable": true,
+    "evidence": [
+      [
+        "28055.11"
+      ],
+      [
+        "22125.99"
+      ]
+    ],
+    "answer_keys": [
+      [
+        "28055.11"
+      ],
+      [
+        "22125.99"
+      ]
+    ],
+    "split": "test",
+    "source_type": "annual_report"
+  },
+  {
+    "id": "q95",
+    "category": "unanswerable",
+    "question": "What was HDFC Bank's consolidated net profit for FY 2026-27, according to its annual report in this corpus?",
+    "gold_answer": "Insufficient documentation in provided reports -- FY2026-27 has not been reported; the corpus's latest HDFC Bank annual report covers FY2025-26.",
+    "is_numerical": false,
+    "expected_value": null,
+    "tolerance_pct": null,
+    "is_executable": false,
+    "relevant_sources": [],
+    "is_adversarial": false,
+    "requires_retrieval": false,
+    "answerable": false,
+    "evidence": [],
+    "split": "test",
+    "source_type": "none"
+  },
+  {
+    "id": "q96",
+    "category": "unanswerable",
+    "question": "What surplus did the Reserve Bank of India transfer to the Government for the year ended March 2028, per its annual report in this corpus?",
+    "gold_answer": "Insufficient documentation in provided reports -- the corpus contains no RBI annual report for that year.",
+    "is_numerical": false,
+    "expected_value": null,
+    "tolerance_pct": null,
+    "is_executable": false,
+    "relevant_sources": [],
+    "is_adversarial": false,
+    "requires_retrieval": false,
+    "answerable": false,
+    "evidence": [],
+    "split": "test",
+    "source_type": "none"
+  },
+  {
+    "id": "q97",
+    "category": "unanswerable",
+    "question": "According to the Glassdoor employee-reviews dataset in this corpus, what is Infosys's overall rating?",
+    "gold_answer": "Insufficient documentation in provided reports -- the corpus contains AmbitionBox review datasets only, not a Glassdoor dataset.",
+    "is_numerical": false,
+    "expected_value": null,
+    "tolerance_pct": null,
+    "is_executable": false,
+    "relevant_sources": [],
+    "is_adversarial": false,
+    "requires_retrieval": false,
+    "answerable": false,
+    "evidence": [],
+    "split": "test",
+    "source_type": "none"
+  },
+  {
+    "id": "q98",
+    "category": "unanswerable",
+    "question": "What was Swiggy's consolidated revenue from operations for FY 2024-25 per its annual report in this corpus?",
+    "gold_answer": "Insufficient documentation in provided reports -- the corpus contains no Swiggy annual report.",
+    "is_numerical": false,
+    "expected_value": null,
+    "tolerance_pct": null,
+    "is_executable": false,
+    "relevant_sources": [],
+    "is_adversarial": false,
+    "requires_retrieval": false,
+    "answerable": false,
+    "evidence": [],
+    "split": "test",
+    "source_type": "none"
+  },
+  {
+    "id": "q99",
+    "category": "numerical",
+    "question": "Using Hindustan Unilever's EBITDA of Rs. 14,289 crore and total revenue from operations of Rs. 61,469 crore for FY 2024-25, calculate the EBITDA margin as a percentage.",
+    "gold_answer": "approximately 23.25%",
+    "is_numerical": true,
+    "expected_value": 23.25,
+    "tolerance_pct": 1.0,
+    "is_executable": true,
+    "relevant_sources": [
+      "1_NIFTY50_Annual_Reports/HINDUNILVR/HINDUNILVR_AR_2025.pdf"
+    ],
+    "is_adversarial": false,
+    "requires_retrieval": false,
+    "answerable": true,
+    "evidence": [],
+    "split": "test",
+    "source_type": "annual_report"
+  },
+  {
+    "id": "q100",
+    "category": "numerical",
+    "question": "Using the Reserve Bank of India's overall surplus of Rs. 2,68,590.07 crore for the year ended March 2025 and Rs. 2,10,873.99 crore for the previous year, calculate the year-over-year growth percentage.",
+    "gold_answer": "approximately 27.37%",
+    "is_numerical": true,
+    "expected_value": 27.37,
+    "tolerance_pct": 1.0,
+    "is_executable": true,
+    "relevant_sources": [
+      "3_Regulators/RBI/ANNUAL REPORTS/RBI_AR_2024_25.pdf"
+    ],
+    "is_adversarial": false,
+    "requires_retrieval": false,
+    "answerable": true,
+    "evidence": [],
+    "split": "test",
+    "source_type": "regulator"
+  },
+  {
+    "id": "q101",
+    "category": "numerical",
+    "question": "Using ICICI Bank's standalone profit after tax of Rs. 472.27 billion and consolidated profit after tax of Rs. 510.29 billion for fiscal 2025, by how many Rs. billion does consolidated profit after tax exceed standalone?",
+    "gold_answer": "Rs. 38.02 billion",
+    "is_numerical": true,
+    "expected_value": 38.02,
+    "tolerance_pct": 1.0,
+    "is_executable": true,
+    "relevant_sources": [
+      "1_NIFTY50_Annual_Reports/ICICIBANK/ICICIBANK_AR_2025.pdf"
+    ],
+    "is_adversarial": false,
+    "requires_retrieval": false,
+    "answerable": true,
+    "evidence": [],
+    "split": "test",
+    "source_type": "annual_report"
+  },
+  {
+    "id": "q102",
+    "category": "direct_no_retrieval",
+    "question": "In financial statements, what does the abbreviation 'PAT' stand for?",
+    "gold_answer": "Profit After Tax",
+    "is_numerical": false,
+    "expected_value": null,
+    "tolerance_pct": null,
+    "is_executable": false,
+    "relevant_sources": [],
+    "is_adversarial": false,
+    "requires_retrieval": false,
+    "answerable": true,
+    "evidence": [],
+    "answer_keys": [
+      [
+        "profit after tax"
+      ]
+    ],
+    "split": "test",
+    "source_type": "none"
+  },
+  {
+    "id": "q103",
+    "category": "direct_no_retrieval",
+    "question": "What does the financial ratio ROE stand for?",
+    "gold_answer": "Return on Equity",
+    "is_numerical": false,
+    "expected_value": null,
+    "tolerance_pct": null,
+    "is_executable": false,
+    "relevant_sources": [],
+    "is_adversarial": false,
+    "requires_retrieval": false,
+    "answerable": true,
+    "evidence": [],
+    "answer_keys": [
+      [
+        "return on equity"
+      ]
+    ],
+    "split": "test",
+    "source_type": "none"
+  }
+]

@@ -1,0 +1,169 @@
+1339 completed runs, 0 errored/missing; systems: ['bm25', 'dense', 'hybrid_rerank', 'hyde', 'raptor', 'graphrag', 'crag', 'self_rag', 'adaptive_rag', 'multi_agent_debate', 'program_of_thought', 'closed_book', 'adaptive_rag_noskip']
+clean questions: 103, adversarial variants: 0
+
+=== core: n_per_system~83
+               arch  n    acc  acc_lo  acc_hi  key_match  numeric  refusal  ev_recall  doc_recall  uniq_prec   faith  halluc  calls    tokens  cost_per_correct
+               bm25 83 65.060  54.217  74.699     56.627     67.5   18.072      0.771       0.970      0.550  97.794   0.000  1.000  6260.446             0.002
+              dense 83 61.446  50.602  72.289     53.012     65.0   27.711      0.693       0.976      0.564  96.667   3.333  1.000  6863.361             0.002
+      hybrid_rerank 83 67.470  56.627  77.108     60.241     65.0   10.843      0.801       0.982      0.629  98.649   1.351  1.000  6770.361             0.002
+               hyde 83 61.446  50.602  72.289     51.807     65.0   30.120      0.675       0.976      0.464 100.000   0.000  2.000  7298.651             0.002
+             raptor 83 46.988  36.145  57.831     42.169     62.5   34.940      0.512       0.976      0.643  97.222   1.852  1.000  5189.349             0.002
+           graphrag 83 34.940  24.096  45.783     32.530     55.0   57.831      0.392       0.735      0.208 100.000   0.000  1.000  5854.723             0.003
+               crag 83 42.169  31.325  53.012     31.325     42.5   50.602      0.536       0.669      0.460 100.000   0.000 16.325 11831.867             0.005
+           self_rag 83 54.217  43.373  65.060     51.807     62.5   31.325      0.651       0.886      0.686 100.000   0.000 17.675 14082.892             0.005
+       adaptive_rag 83 62.651  51.807  73.494     55.422     70.0   30.120      0.675       0.964      0.572  98.214   1.724  2.108  6885.988             0.002
+ multi_agent_debate 83 59.036  48.193  69.880     53.012     70.0    6.024      0.693       0.976      0.564  97.115   0.000  3.000 20924.349             0.006
+ program_of_thought 83 49.398  38.554  60.241     48.193     65.0   27.711      0.693       0.976      0.564  96.667   1.667  1.747  7084.711             0.002
+        closed_book 83  3.614   0.000   8.434      6.024      0.0    0.000      0.000       0.000        NaN     NaN  96.386  1.000   207.831             0.002
+adaptive_rag_noskip 83 61.446  50.602  72.289     51.807     65.0   30.120      0.699       0.976      0.561  98.276   1.724  2.108  7033.988             0.002
+
+=== clean: n_per_system~103
+               arch   n    acc  acc_lo  acc_hi  key_match  numeric  refusal  ev_recall  doc_recall  uniq_prec   faith  halluc  calls    tokens  cost_per_correct
+               bm25 103 69.903  61.165  78.641     58.511   73.469   22.330      0.771       0.973      0.557  98.125   0.000  1.000  6390.699             0.001
+              dense 103 62.136  52.427  71.845     54.255   65.306   34.951      0.693       0.978      0.568  97.015   2.985  1.000  6975.000             0.002
+      hybrid_rerank 103 71.845  63.107  80.583     61.702   71.429   16.505      0.801       0.984      0.623  98.837   1.163  1.000  6904.398             0.002
+               hyde 103 63.107  53.398  72.816     53.191   67.347   35.922      0.675       0.978      0.454 100.000   0.000  2.000  7366.981             0.002
+             raptor 103 50.485  40.777  60.194     44.681   63.265   40.777      0.512       0.978      0.661  95.902   1.639  1.000  5410.155             0.002
+           graphrag 103 41.748  32.039  51.456     37.234   57.143   58.252      0.392       0.761      0.211 100.000   0.000  1.000  6010.476             0.002
+               crag 103 48.544  38.835  58.252     35.106   51.020   51.456      0.536       0.690      0.479  99.000   0.000 16.563 12253.447             0.005
+           self_rag 103 55.340  45.631  65.049     53.191   61.224   38.835      0.651       0.897      0.693 100.000   0.000 17.932 14661.136             0.005
+       adaptive_rag 103 69.903  61.165  78.641     60.638   75.510   30.097      0.675       0.870      0.572  98.214   1.389  2.087  6057.689             0.001
+ multi_agent_debate 103 56.311  46.602  66.019     52.128   69.388    9.709      0.693       0.978      0.568  96.452   1.075  3.000 21336.505             0.006
+ program_of_thought 103 54.369  45.607  64.078     48.936   71.429   33.010      0.693       0.978      0.568  97.101   1.449  1.689  7179.951             0.002
+        closed_book 103 22.330  14.563  31.068      9.574   18.367    0.000      0.000       0.000        NaN     NaN  77.670  1.000   217.942             0.000
+adaptive_rag_noskip 103 62.136  52.427  71.845     53.191   65.306   36.893      0.699       0.978      0.565  98.462   1.538  2.087  7155.718             0.002
+
+=== adv: no runs
+=== SENSITIVITY: core accuracy excluding the 2 source-ambiguous questions (q62 ITC scope, q72 CCI 111/112)
+               arch  n  acc  acc_lo  acc_hi  key_match  key_recall
+               bm25 81 65.4    54.3    75.3       56.8        63.6
+              dense 81 60.5    49.4    71.6       51.9        56.2
+      hybrid_rerank 81 67.9    58.0    77.8       60.5        66.7
+               hyde 81 60.5    49.4    71.6       50.6        56.2
+             raptor 81 46.9    35.8    58.0       42.0        46.3
+           graphrag 81 33.3    23.5    43.2       30.9        32.1
+               crag 81 43.2    32.1    54.3       32.1        38.5
+           self_rag 81 53.1    42.0    64.2       50.6        52.5
+       adaptive_rag 81 61.7    50.6    71.6       54.3        58.6
+ multi_agent_debate 81 58.0    46.9    67.9       51.9        57.4
+ program_of_thought 81 48.1    37.0    59.3       46.9        52.5
+        closed_book 81  3.7     0.0     8.6        6.2         8.0
+adaptive_rag_noskip 81 60.5    49.4    71.6       50.6        55.6 
+
+=== pairwise (cluster bootstrap, Holm-corrected): 30/78 pairs significant at 0.05
+                 a                   b  diff_pp      p  p_holm
+              bm25            graphrag  30.1205 0.0002  0.0156
+program_of_thought         closed_book  45.7831 0.0002  0.0156
+multi_agent_debate         closed_book  55.4217 0.0002  0.0156
+      adaptive_rag         closed_book  59.0361 0.0002  0.0156
+      adaptive_rag  program_of_thought  13.2530 0.0002  0.0156
+          self_rag         closed_book  50.6024 0.0002  0.0156
+              crag adaptive_rag_noskip -19.2771 0.0002  0.0156
+              crag         closed_book  38.5542 0.0002  0.0156
+              crag        adaptive_rag -20.4819 0.0002  0.0156
+          graphrag adaptive_rag_noskip -26.5060 0.0002  0.0156
+          graphrag         closed_book  31.3253 0.0002  0.0156
+          graphrag  multi_agent_debate -24.0964 0.0002  0.0156
+          graphrag        adaptive_rag -27.7108 0.0002  0.0156
+program_of_thought adaptive_rag_noskip -12.0482 0.0002  0.0156
+            raptor         closed_book  43.3735 0.0002  0.0156
+              hyde                crag  19.2771 0.0002  0.0156
+              hyde            graphrag  26.5060 0.0002  0.0156
+     hybrid_rerank         closed_book  63.8554 0.0002  0.0156
+     hybrid_rerank                crag  25.3012 0.0002  0.0156
+     hybrid_rerank            graphrag  32.5301 0.0002  0.0156
+             dense         closed_book  57.8313 0.0002  0.0156
+             dense  program_of_thought  12.0482 0.0002  0.0156
+             dense                crag  19.2771 0.0002  0.0156
+             dense            graphrag  26.5060 0.0002  0.0156
+              bm25         closed_book  61.4458 0.0002  0.0156
+              bm25                crag  22.8916 0.0002  0.0156
+              hyde         closed_book  57.8313 0.0002  0.0156
+       closed_book adaptive_rag_noskip -57.8313 0.0002  0.0156
+          graphrag            self_rag -19.2771 0.0004  0.0200
+     hybrid_rerank              raptor  20.4819 0.0004  0.0200 
+
+=== core accuracy by source_type
+source_type          annual_report   brsr  regulator  review_dataset
+arch                                                                
+bm25                          46.5  100.0       76.9            87.0
+dense                         37.2  100.0       84.6            87.0
+hybrid_rerank                 46.5   75.0       92.3            91.3
+hyde                          39.5   75.0       84.6            87.0
+raptor                        34.9   75.0       69.2            52.2
+graphrag                      30.2   75.0       53.8            26.1
+crag                          20.9   25.0       53.8            78.3
+self_rag                      34.9  100.0       84.6            65.2
+adaptive_rag                  39.5  100.0       84.6            87.0
+multi_agent_debate            39.5   75.0       84.6            78.3
+program_of_thought            32.6  100.0       53.8            69.6
+closed_book                    0.0    0.0       23.1             0.0
+adaptive_rag_noskip           37.2  100.0       84.6            87.0 
+
+=== core accuracy by category
+category              brsr  corporate_review  factual  multi_hop  numerical  regulatory
+arch                                                                                   
+bm25                 100.0              85.7     68.8       40.0       42.9        72.7
+dense                100.0              85.7     31.2       40.0       52.4        81.8
+hybrid_rerank         75.0              90.5     56.2       50.0       47.6        90.9
+hyde                  75.0              85.7     43.8       40.0       47.6        81.8
+raptor                75.0              52.4     37.5       30.0       42.9        63.6
+graphrag              75.0              28.6     25.0        0.0       42.9        63.6
+crag                  25.0              81.0     31.2       10.0       23.8        54.5
+self_rag             100.0              66.7     25.0       30.0       52.4        81.8
+adaptive_rag         100.0              85.7     31.2       40.0       57.1        81.8
+multi_agent_debate    75.0              76.2     31.2       40.0       57.1        81.8
+program_of_thought   100.0              66.7     18.8       40.0       47.6        54.5
+closed_book            0.0               0.0      0.0        0.0        0.0        27.3
+adaptive_rag_noskip  100.0              85.7     31.2       40.0       52.4        81.8 
+
+=== core accuracy by split
+split                 dev  test
+arch                           
+bm25                 65.5  64.8
+dense                55.2  64.8
+hybrid_rerank        58.6  72.2
+hyde                 58.6  63.0
+raptor               51.7  44.4
+graphrag             34.5  35.2
+crag                 37.9  44.4
+self_rag             48.3  57.4
+adaptive_rag         55.2  66.7
+multi_agent_debate   55.2  61.1
+program_of_thought   27.6  61.1
+closed_book          10.3   0.0
+adaptive_rag_noskip  55.2  64.8 
+
+=== failure taxonomy (core)
+               arch  n  correct  retrieval_miss  refused_with_evidence  wrong_with_evidence
+               bm25 83     65.1            24.1                    4.8                  6.0
+              dense 83     61.4            32.5                    2.4                  3.6
+      hybrid_rerank 83     67.5            20.5                    2.4                  9.6
+               hyde 83     61.4            33.7                    1.2                  3.6
+             raptor 83     47.0            49.4                    0.0                  3.6
+           graphrag 83     34.9            63.9                    0.0                  1.2
+               crag 83     42.2            49.4                    4.8                  3.6
+           self_rag 83     54.2            36.1                    3.6                  6.0
+       adaptive_rag 83     62.7            31.3                    2.4                  3.6
+ multi_agent_debate 83     59.0            31.3                    1.2                  8.4
+ program_of_thought 83     49.4            32.5                    6.0                 12.0
+        closed_book 83      3.6            96.4                    0.0                  0.0
+adaptive_rag_noskip 83     61.4            32.5                    2.4                  3.6 
+
+=== judge vs deterministic key-match agreement: overall 92.2% kappa=0.845 (n=1222)
+               arch  n  agree  kappa  judge_yes_key_no  judge_no_key_yes
+       adaptive_rag 94 93.617  0.862             6.383             0.000
+adaptive_rag_noskip 94 91.489  0.827             8.511             0.000
+               bm25 94 89.362  0.774             9.574             1.064
+        closed_book 94 90.426  0.557             7.447             2.128
+               crag 94 90.426  0.802             9.574             0.000
+              dense 94 92.553  0.848             7.447             0.000
+           graphrag 94 97.872  0.955             2.128             0.000
+      hybrid_rerank 94 86.170  0.696            10.638             3.191
+               hyde 94 89.362  0.784             9.574             1.064
+ multi_agent_debate 94 89.362  0.786             7.447             3.191
+ program_of_thought 94 96.809  0.936             2.128             1.064
+             raptor 94 95.745  0.915             4.255             0.000
+           self_rag 94 95.745  0.914             3.191             1.064 
+
+assets written to C:\Users\shami\Downloads\Capstone\data\paper_assets\gptoss

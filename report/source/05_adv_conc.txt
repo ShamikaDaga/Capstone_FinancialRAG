@@ -1,0 +1,66 @@
+# Chapter 5|Advantages, Limitations and Applications
+
+This chapter sets out the advantages of the approach and the system (5.1), its limitations, so that the results are read with the right caution (5.2), and where the system and findings apply (5.3).
+
+## 5.1 Advantages
+
+1) **A fair comparison.** The corpus, chunks, indexes, scoping layer, generator, prompt and number of passages are shared, so differences can be attributed to architecture; the first protocol showed how easily an uncontrolled comparison misleads.
+2) **Answers that can be checked.** Every answer cites the source paths of its passages and every run record stores them, so a user can open the cited report and verify a figure.
+3) **Low cost per answer.** The recommended hybrid answered a core question correctly for about 0.9 US cents at list prices and the best variant for about 1.6 cents; all experiments together cost about US$57 in model calls.
+4) **Runs on ordinary hardware.** Indexes, embedder and cross-encoder run on a CPU-only laptop with 15.5 GB of RAM; only the language models are cloud services, swappable through one wrapper.
+5) **Explicit abstention.** One refusal rule for all systems keeps unsupported answers rare (faithfulness 94.5% to 100%) and refusal rates comparable.
+6) **Entity and year scoping** prevents the commonest failure on repetitive filings, the right table from the wrong company or year, for every architecture at no extra model cost.
+7) **Trustworthy evaluation.** Confidence intervals, corrected tests, an independent judge paired with a judge-free metric and blind human labels, with post-hoc corrections deterministic, applied to all systems and reported beside the raw figures.
+8) **Safe, reproducible and usable engineering.** A hard spending cap, rate pacing, resumable append-only records and pinned versions prevent overspending and allow resumption and reproduction, and the web chat interface lets a user query any architecture with cost safeguards built in.
+9) **Reusable benchmark.** The verified question sets, adversarial generator, alias table and analysis scripts can test any new RAG design on Indian disclosures.
+
+## 5.2 Limitations
+
+1) **Small question sets:** 83 core questions (134 with the extension), so differences under about ten points between neighbouring systems are not resolved.
+2) **One main generator:** the second-generator run repeated only the clean questions, the generator is a preview model that may be withdrawn, and temperature 0 with a fixed seed reduces but does not remove run-to-run variation.
+3) **Oracle coverage for GraphRAG:** its graph covers gold-referenced documents plus a sample, so it is not ranked against full-corpus systems, and RAPTOR summaries come from a different model from the generator.
+4) **Hand-built scoping:** the alias table was written for this corpus and must be extended for other companies.
+5) **Simplified document processing:** tables flattened to text, images and charts ignored, a small embedder, and a duplicate spreadsheet stub passage left in the index.
+6) **Cost and latency estimates:** costs are list-price estimates from token counts, not invoices, and latency was measured on a CPU-only machine.
+7) **Human validation:** the adjusted metric was calibrated on the first audit and validated on one blind sample, both labelled by one annotator, so inter-annotator agreement is unknown; judge-free matching is lenient towards answers listing several alternatives.
+8) **Extension skew:** the held-out extension leans towards lexical matching and has no adversarial variants.
+9) **Re-implemented architectures:** Self-RAG, Adaptive-RAG and CRAG were re-implemented by prompting rather than with their trained components, so results describe them as implemented under shared controls.
+10) **Variant caveats:** the LLM re-ranker shares a model family with the judge and its prompt was designed after the failure analysis; the Self-RAG and prompt v2.1 interaction is reported but not repaired.
+11) **Redistribution:** the source documents are third-party publications, so the release holds code, question sets and run records but not the corpus.
+
+## 5.3 Applications
+
+1) **Equity research and investment analysis:** reported figures across years (revenue, margins, capital ratios, segments) with citations to the exact annual report instead of manual search.
+2) **ESG and BRSR analysis:** emissions, energy, water, waste and workforce disclosures across NIFTY-50 BRSR reports, compared across companies or years.
+3) **Regulatory and supervisory work:** statistics and statements from RBI, SEBI and CCI reports, such as banking capital ratios or combinations filed, with the source attached.
+4) **Audit and internal control:** checking figures in a draft against filed reports, with a refusal signalling a figure the documents do not support.
+5) **Banking and credit appraisal:** borrower disclosures across several years, with year scoping preventing mix-ups between fiscal years.
+6) **Financial journalism and education:** plain-language exploration of company and regulator disclosures, also as a teaching aid in finance and data science.
+7) **Employer and workforce analytics:** AmbitionBox review and layoff data queried together with company filings.
+8) **Benchmarking new RAG systems:** the benchmark, adversarial generator and protocol for testing new architectures, re-rankers or models on Indian financial documents before deployment.
+9) **Design guidance for financial AI products:** start with hybrid retrieval, a strong re-ranker and entity scoping, fix the abstention policy first, measure passage-level evidence recall, and test self-checking components on compound requests.
+
+**Summary.** The approach gives a fair, low-cost and verifiable way to answer questions over Indian disclosures and to compare RAG designs; its main limits are the question-set size, one main generator, the oracle GraphRAG index and single-annotator validation; and it applies to research, ESG analysis, regulation, audit, credit appraisal, education and financial AI design.
+
+# Chapter 6|Conclusion and Future Scope
+
+This chapter draws the conclusion of the project from Chapter 4 and states the scope for future work.
+
+## 6.1 Conclusion
+
+The project asked whether the choice of RAG or agentic architecture changes how well questions about Indian financial disclosures are answered once everything else is held fixed. A corpus of 481 documents and 141,606 passages was built from NIFTY-50 annual and BRSR reports, RBI, SEBI and CCI publications and three review datasets, and eleven architectures and two controls sharing the corpus, indexes, scoping layer, generator, prompt and number of passages were evaluated on 103 verified questions, 356 answer-preserving adversarial variants and 58 held-out questions, with confidence intervals, corrected tests and human validation of the grading.
+
+The architecture mattered less than the retrieval beneath it. A hybrid lexical and dense retriever with a cross-encoder answered 74.7% of core questions correctly at one of the lowest costs per correct answer, while no corrective, self-reflective, adaptive or debate design improved on the dense retriever it wraps, mainly because their critics refused answerable questions. Accuracy tracked whether the answer-bearing passage reached the generator (r = 0.98 with passage-level evidence recall), not whether the right document did (r = 0.67), and extra calls raised cost and latency without raising accuracy. Robustness was also a property of retrieval: only BM25 showed a significant drop among the original systems. Measuring it required correcting the evaluation, because the LLM judge penalised correct answers to compound questions, while a judge-free rule agreed with 98.3% of blind human labels. A pre-registered prompt revision removed most off-topic text for ten systems and broke one whose support critic rejected the new behaviour. The conclusions held with a second generator and on held-out questions; the remaining errors lay in ordering already-retrieved numeric evidence in annual reports, and one extra LLM re-ranking call (a labelled variant) raised accuracy to 85.5% on the original core questions and 83.6% on the combined set. For systems over long, repetitive financial disclosures, the practical conclusion is to invest in passage selection and ranking, fix the abstention policy before comparing systems, and validate automatic grading against human labels.
+
+## 6.2 Future Scope
+
+1) **Larger, multiply annotated question sets** to narrow the intervals, resolve the leading systems and estimate inter-annotator agreement.
+2) **Better document processing:** structure-aware table parsing, chart and figure content, and OCR for scanned documents.
+3) **Stronger retrieval components:** larger or finance-adapted embedders and re-rankers trained on what the generator uses [@dong2025], for the stage found decisive here.
+4) **More generators and the full adversarial set,** including locally run open models, to test how far the conclusions travel.
+5) **Automatic scoping:** entity linking learned from the corpus in place of the hand-built alias table, extending scoping to all listed companies.
+6) **Multilingual disclosures:** Hindi and other Indian-language disclosures, where lexical and dense retrieval behave differently.
+7) **Security and privacy** of RAG over non-public financial collections, including knowledge-extraction attacks [@qi2026], before deployment on confidential data.
+8) **A deployable assistant:** the web chat interface and API can grow into an assistant for analysts with user accounts, hosted deployment and export of cited answers.
+
+**Summary.** On long, repetitive Indian financial disclosures, choosing the right passages explained more of the variation in accuracy than the reasoning built around them; future work should enlarge the benchmark, improve table handling and ranking, test more generators, automate scoping, cover regional languages and study security.

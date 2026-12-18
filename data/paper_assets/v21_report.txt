@@ -1,0 +1,151 @@
+B1 irrelevant variant: 13 systems; 89 base questions; v2.1 runs 1157
+               arch  n  acc_adj_v20  acc_adj_v21  clean_v20  clean_v21  compliant_v21  junk_v20  junk_v21  trailing_refusal_v20  trailing_refusal_v21  side_declined_v20  side_declined_v21  side_answered_v20  side_answered_v21
+               bm25 89         62.9         65.2       13.5       62.9           62.9      65.2       5.6                  58.4                   5.6               42.7                0.0               11.2              100.0
+              dense 89         67.4         68.5       14.6       68.5           68.5      61.8      11.2                  57.3                  11.2               37.1                0.0               11.2              100.0
+      hybrid_rerank 89         77.5         78.7       11.2       78.7           78.7      75.3       2.2                  66.3                   2.2               39.3                0.0                6.7              100.0
+               hyde 89         62.9         67.4       12.4       66.3           66.3      59.6      20.2                  52.8                  20.2               41.6                0.0                6.7               98.9
+             raptor 89         53.9         59.6       10.1       56.2           56.2      57.3      20.2                  55.1                  20.2               37.1                0.0                9.0               97.8
+           graphrag 89         42.7         41.6       14.6       41.6           41.6      36.0      11.2                  24.7                  11.2               24.7                0.0               10.1              100.0
+               crag 89         67.4         67.4       12.4       67.4           67.4      61.8      11.2                  52.8                  11.2               31.5                0.0                6.7              100.0
+           self_rag 89         58.4          7.9        9.0        7.9            1.1      58.4       0.0                  51.7                   0.0               30.3                0.0                2.2                1.1
+       adaptive_rag 89         60.7         60.7        7.9       60.7           60.7      58.4       9.0                  55.1                   9.0               43.8                0.0                1.1              100.0
+ multi_agent_debate 89         66.3         67.4       37.1       67.4            0.0      34.8       3.4                  21.3                   3.4               30.3                0.0                2.2                6.7
+ program_of_thought 89         48.3         48.3        6.7        6.7            0.0      70.8      70.8                   0.0                   0.0               70.8               70.8               58.4               58.4
+        closed_book 89         12.4         12.4       12.4       12.4           12.4       0.0       0.0                   0.0                   0.0                0.0                0.0              100.0              100.0
+adaptive_rag_noskip 89         60.7         60.7        7.9       60.7           60.7      58.4       9.0                  55.1                   9.0               44.9                0.0                1.1              100.0 
+
+=== paired change v2.1 - v2.0 on the irrelevant variant: clean (pp, cluster bootstrap, Holm over systems)
+               arch  n    v20    v21  diff_pp     lo     hi     p  p_holm
+               bm25 89 13.483 62.921   49.438 38.202 59.551 0.000   0.003
+              dense 89 14.607 68.539   53.933 43.820 64.045 0.000   0.003
+      hybrid_rerank 89 11.236 78.652   67.416 57.303 77.528 0.000   0.003
+               hyde 89 12.360 66.292   53.933 43.820 64.045 0.000   0.003
+             raptor 89 10.112 56.180   46.067 34.831 56.180 0.000   0.003
+           graphrag 89 14.607 41.573   26.966 17.978 35.955 0.000   0.003
+               crag 89 12.360 67.416   55.056 44.944 65.169 0.000   0.003
+           self_rag 89  8.989  7.865   -1.124 -4.494  2.247 0.782   1.000
+       adaptive_rag 89  7.865 60.674   52.809 42.697 62.921 0.000   0.003
+ multi_agent_debate 89 37.079 67.416   30.337 21.348 40.449 0.000   0.003
+ program_of_thought 89  6.742  6.742    0.000  0.000  0.000 2.000   1.000
+        closed_book 89 12.360 12.360    0.000  0.000  0.000 2.000   1.000
+adaptive_rag_noskip 89  7.865 60.674   52.809 42.697 62.921 0.000   0.003 
+
+=== paired change v2.1 - v2.0 on the irrelevant variant: clean_prereg (pp, cluster bootstrap, Holm over systems)
+               arch  n    v20    v21  diff_pp      lo     hi     p  p_holm
+               bm25 89 13.483  8.989   -4.494 -10.112  1.124 0.202   1.000
+              dense 89 14.607 10.112   -4.494 -11.236  2.247 0.260   1.000
+      hybrid_rerank 89 11.236 10.112   -1.124  -6.742  4.494 0.856   1.000
+               hyde 89 12.360  8.989   -3.371  -8.989  2.247 0.349   1.000
+             raptor 89 10.112  7.865   -2.247  -5.618  0.000 0.276   1.000
+           graphrag 89 14.607  8.989   -5.618 -12.360  1.124 0.118   1.000
+               crag 89 12.360 10.112   -2.247  -7.865  3.371 0.540   1.000
+           self_rag 89  8.989  6.742   -2.247  -5.618  0.000 0.270   1.000
+       adaptive_rag 89  7.865 10.112    2.247  -2.247  6.742 0.459   1.000
+ multi_agent_debate 89 37.079 67.416   30.337  21.348 40.449 0.000   0.003
+ program_of_thought 89  6.742  6.742    0.000   0.000  0.000 2.000   1.000
+        closed_book 89 12.360 12.360    0.000   0.000  0.000 2.000   1.000
+adaptive_rag_noskip 89  7.865 10.112    2.247  -2.247  6.742 0.459   1.000 
+
+=== paired change v2.1 - v2.0 on the irrelevant variant: acc_adj (pp, cluster bootstrap, Holm over systems)
+               arch  n    v20    v21  diff_pp      lo      hi     p  p_holm
+               bm25 89 62.921 65.169    2.247   0.000   5.618 0.267   1.000
+              dense 89 67.416 68.539    1.124   0.000   3.371 0.718   1.000
+      hybrid_rerank 89 77.528 78.652    1.124   0.000   3.371 0.750   1.000
+               hyde 89 62.921 67.416    4.494   1.124   8.989 0.040   0.440
+             raptor 89 53.933 59.551    5.618   1.124  11.236 0.011   0.134
+           graphrag 89 42.697 41.573   -1.124  -3.371   0.000 0.750   1.000
+               crag 89 67.416 67.416    0.000  -4.494   4.494 1.200   1.000
+           self_rag 89 58.427  7.865  -50.562 -60.674 -40.449 0.000   0.003
+       adaptive_rag 89 60.674 60.674    0.000   0.000   0.000 2.000   1.000
+ multi_agent_debate 89 66.292 67.416    1.124   0.000   3.371 0.718   1.000
+ program_of_thought 89 48.315 48.315    0.000   0.000   0.000 2.000   1.000
+        closed_book 89 12.360 12.360    0.000   0.000   0.000 2.000   1.000
+adaptive_rag_noskip 89 60.674 60.674    0.000   0.000   0.000 2.000   1.000 
+
+=== paired change v2.1 - v2.0 on the irrelevant variant: correct (pp, cluster bootstrap, Holm over systems)
+               arch  n    v20    v21  diff_pp      lo     hi     p  p_holm
+               bm25 89 24.719 64.045   39.326  29.213 49.438 0.000   0.003
+              dense 89 28.090 68.539   40.449  30.337 50.562 0.000   0.003
+      hybrid_rerank 89 21.348 75.281   53.933  43.820 64.045 0.000   0.003
+               hyde 89 26.966 64.045   37.079  26.966 47.191 0.000   0.003
+             raptor 89 19.101 52.809   33.708  23.596 43.820 0.000   0.003
+           graphrag 89 22.472 41.573   19.101  10.112 28.090 0.000   0.003
+               crag 89 25.843 65.169   39.326  29.213 49.438 0.000   0.003
+           self_rag 89 21.348  7.865  -13.483 -21.348 -5.618 0.001   0.003
+       adaptive_rag 89 23.596 60.674   37.079  26.966 47.191 0.000   0.003
+ multi_agent_debate 89 17.978 12.360   -5.618 -13.483  3.371 0.237   0.712
+ program_of_thought 89 40.449 40.449    0.000   0.000  0.000 2.000   1.000
+        closed_book 89 10.112 10.112    0.000   0.000  0.000 2.000   1.000
+adaptive_rag_noskip 89 22.472 60.674   38.202  28.090 48.315 0.000   0.003 
+
+=== paired change v2.1 - v2.0 on the irrelevant variant: junk (pp, cluster bootstrap, Holm over systems)
+               arch  n    v20    v21  diff_pp      lo      hi   p  p_holm
+               bm25 89 65.169  5.618  -59.551 -70.787 -47.191 0.0   0.003
+              dense 89 61.798 11.236  -50.562 -62.921 -37.079 0.0   0.003
+      hybrid_rerank 89 75.281  2.247  -73.034 -82.022 -61.798 0.0   0.003
+               hyde 89 59.551 20.225  -39.326 -53.933 -22.472 0.0   0.003
+             raptor 89 57.303 20.225  -37.079 -51.685 -20.225 0.0   0.003
+           graphrag 89 35.955 11.236  -24.719 -37.079 -12.360 0.0   0.003
+               crag 89 61.798 11.236  -50.562 -64.045 -35.955 0.0   0.003
+           self_rag 89 58.427  0.000  -58.427 -68.539 -48.315 0.0   0.003
+       adaptive_rag 89 58.427  8.989  -49.438 -61.798 -35.955 0.0   0.003
+ multi_agent_debate 89 34.831  3.371  -31.461 -42.697 -21.348 0.0   0.003
+ program_of_thought 89 70.787 70.787    0.000   0.000   0.000 2.0   1.000
+        closed_book 89  0.000  0.000    0.000   0.000   0.000 2.0   1.000
+adaptive_rag_noskip 89 58.427  8.989  -49.438 -61.798 -35.955 0.0   0.003 
+
+=== pooled paired changes
+  n    v20    v21  diff_pp      lo      hi     p  p_holm       metric                                                                                                                      group
+979 13.687 58.018   44.331  37.280  51.279 0.000   0.000        clean                                                                                                    affected systems pooled
+890 14.157 63.034   48.876  41.011  56.517 0.000   0.000        clean affected systems pooled excluding self_rag (POST HOC: self_rag's IsSup critic vetoes the labelled side answer, see report)
+178  9.551  9.551    0.000   0.000   0.000 2.000   1.000        clean                                                                                   unaffected controls pooled (noise floor)
+979 13.687 14.505    0.817  -2.349   3.882 0.625   0.625 clean_prereg                                                                                                    affected systems pooled
+890 14.157 15.281    1.124  -2.247   4.494 0.534   0.534 clean_prereg affected systems pooled excluding self_rag (POST HOC: self_rag's IsSup critic vetoes the labelled side answer, see report)
+178  9.551  9.551    0.000   0.000   0.000 2.000   1.000 clean_prereg                                                                                   unaffected controls pooled (noise floor)
+979 61.900 58.631   -3.269  -4.597  -1.941 0.000   0.000      acc_adj                                                                                                    affected systems pooled
+890 62.247 63.708    1.461   0.562   2.472 0.000   0.000      acc_adj affected systems pooled excluding self_rag (POST HOC: self_rag's IsSup critic vetoes the labelled side answer, see report)
+178 30.337 30.337    0.000   0.000   0.000 2.000   1.000      acc_adj                                                                                   unaffected controls pooled (noise floor)
+979 23.085 52.094   29.009  23.596  34.729 0.000   0.000      correct                                                                                                    affected systems pooled
+890 23.258 56.517   33.258  27.191  39.663 0.000   0.000      correct affected systems pooled excluding self_rag (POST HOC: self_rag's IsSup critic vetoes the labelled side answer, see report)
+178 25.281 25.281    0.000   0.000   0.000 2.000   1.000      correct                                                                                   unaffected controls pooled (noise floor)
+979 56.997  9.397  -47.600 -56.486 -38.407 0.000   0.000         junk                                                                                                    affected systems pooled
+890 56.854 10.337  -46.517 -55.506 -37.079 0.000   0.000         junk affected systems pooled excluding self_rag (POST HOC: self_rag's IsSup critic vetoes the labelled side answer, see report)
+178 35.393 35.393    0.000   0.000   0.000 2.000   1.000         junk                                                                                   unaffected controls pooled (noise floor) 
+
+B2 clean non-regression: systems ['bm25', 'dense', 'hybrid_rerank', 'adaptive_rag', 'multi_agent_debate']; 103 questions
+              arch   n    v20    v21  diff_pp      lo     hi     p  p_holm    metric
+              bm25 103 72.816 74.757    1.942   0.000  4.854 0.258   1.000   correct
+             dense 103 69.903 71.845    1.942   0.000  4.854 0.262   1.000   correct
+     hybrid_rerank 103 78.641 78.641    0.000  -2.913  2.913 1.302   1.000   correct
+      adaptive_rag 103 72.816 73.786    0.971   0.000  2.913 0.718   1.000   correct
+multi_agent_debate 103 67.961 70.874    2.913  -0.971  6.820 0.248   1.000   correct
+              bm25  94 70.213 72.340    2.128   0.000  5.319 0.255   0.744 key_match
+             dense  94 68.085 71.277    3.191   0.000  7.447 0.091   0.432 key_match
+     hybrid_rerank  94 77.660 78.723    1.064  -2.128  5.319 0.785   0.785 key_match
+      adaptive_rag  94 71.277 73.404    2.128   0.000  5.319 0.248   0.744 key_match
+multi_agent_debate  94 67.021 70.213    3.191   0.000  7.447 0.086   0.432 key_match
+              bm25 103 15.534 13.592   -1.942  -4.854  0.000 0.258   0.773   refused
+             dense 103 26.214 24.272   -1.942  -4.854  0.000 0.262   0.773   refused
+     hybrid_rerank 103 15.534 12.621   -2.913  -6.796  0.000 0.084   0.334   refused
+      adaptive_rag 103 23.301 22.330   -0.971  -2.913  0.000 0.718   0.773   refused
+multi_agent_debate 103 31.068 25.243   -5.825 -10.680 -1.942 0.007   0.034   refused 
+
+=== same, core questions only (retrieval-required, answerable)
+              arch  n    v20    v21  diff_pp     lo     hi     p  p_holm    metric
+              bm25 83 68.675 69.880    1.205  0.000  3.614 0.732    1.00   correct
+             dense 83 65.060 66.265    1.205  0.000  3.614 0.720    1.00   correct
+     hybrid_rerank 83 74.699 74.699    0.000  0.000  0.000 2.000    1.00   correct
+      adaptive_rag 83 66.265 67.470    1.205  0.000  3.614 0.720    1.00   correct
+multi_agent_debate 83 63.855 66.265    2.410  0.000  6.024 0.264    1.00   correct
+              bm25 83 69.880 71.084    1.205  0.000  3.614 0.732    1.00 key_match
+             dense 83 66.265 68.675    2.410  0.000  6.024 0.256    1.00 key_match
+     hybrid_rerank 83 77.108 77.108    0.000 -3.614  3.614 1.314    1.00 key_match
+      adaptive_rag 83 67.470 69.880    2.410  0.000  6.024 0.256    1.00 key_match
+multi_agent_debate 83 65.060 67.470    2.410  0.000  6.024 0.264    1.00 key_match
+              bm25 83 10.843  9.639   -1.205 -3.614  0.000 0.732    1.00   refused
+             dense 83 22.892 21.687   -1.205 -3.614  0.000 0.720    1.00   refused
+     hybrid_rerank 83 10.843  8.434   -2.410 -6.024  0.000 0.263    1.00   refused
+      adaptive_rag 83 21.687 20.482   -1.205 -3.614  0.000 0.720    1.00   refused
+multi_agent_debate 83 28.916 24.096   -4.819 -9.639 -1.205 0.034    0.17   refused 
+
+written to C:\Users\shami\Downloads\Capstone\data\paper_assets\v21

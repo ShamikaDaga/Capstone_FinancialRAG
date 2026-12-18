@@ -1,0 +1,24 @@
+\begin{table}[t]
+\centering
+\caption{Benchmark comparison of 11 RAG/Agentic architectures on the Indian financial QA set.}
+\label{tab:benchmark_results}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lccccccccccccc}
+\toprule
+Architecture & Recall@K & Precision@K & MRR & Ans.\ Acc.\% & Num.\ Acc.\% & Exec.\ Acc.\% & Faithfulness\% & Relevance\% & Halluc.\% & Latency (s) & Tokens & \$/Correct & Adv.\ Acc.\% \\
+\midrule
+bm25 & 0.63 & 0.09 & 0.45 & \underline{37.50} & 51.30 & 56.67 & 82.45 & 47.65 & 18.00 & 39.58 & 7048.99 & \underline{0.06} & 31.88 \\
+dense & 0.71 & 0.10 & 0.58 & 25.50 & 39.13 & 33.33 & 85.86 & 34.45 & 14.00 & 1.95 & 8542.60 & 0.10 & 21.25 \\
+hybrid\_rerank & \textbf{0.79} & 0.11 & \textbf{0.70} & 32.00 & 52.17 & 56.67 & 82.58 & 48.90 & 16.50 & 5.09 & 7946.19 & 0.08 & 26.88 \\
+hyde & \underline{0.74} & 0.10 & \underline{0.63} & 32.00 & 42.61 & 60.00 & 90.50 & 42.25 & 10.00 & 2.00 & 8692.26 & 0.09 & 30.62 \\
+raptor & 0.66 & 0.09 & 0.35 & 27.00 & 35.65 & 30.00 & 88.08 & 38.15 & 13.00 & 2.40 & 8425.34 & 0.10 & 24.38 \\
+graphrag & 0.54 & 0.07 & 0.13 & 25.50 & 32.17 & 36.67 & \underline{90.60} & 32.65 & \underline{9.00} & \textbf{1.14} & \textbf{5465.07} & 0.07 & 23.75 \\
+crag & 0.66 & \textbf{0.34} & 0.60 & 33.50 & 44.35 & 60.00 & \textbf{91.70} & 43.30 & \textbf{3.50} & 11.20 & 11470.89 & 0.11 & 30.62 \\
+self\_rag & 0.66 & \underline{0.25} & 0.54 & 32.50 & 41.74 & 43.33 & 87.75 & 40.60 & 9.00 & 5.96 & 16906.76 & 0.16 & 29.38 \\
+adaptive\_rag & 0.62 & 0.11 & 0.47 & \textbf{46.00} & \underline{56.52} & \textbf{100.00} & 86.85 & \textbf{54.45} & 12.00 & \underline{1.42} & \underline{6607.90} & \textbf{0.05} & \textbf{43.12} \\
+multi\_agent\_debate & 0.71 & 0.10 & 0.58 & 34.50 & 55.65 & 60.00 & 74.85 & \underline{50.30} & 25.50 & 6.40 & 26064.96 & 0.24 & 31.25 \\
+program\_of\_thought & 0.71 & 0.10 & 0.58 & 36.00 & \textbf{62.61} & \underline{96.67} & 75.25 & 48.75 & 17.50 & 2.25 & 8767.35 & 0.08 & \underline{34.38} \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}

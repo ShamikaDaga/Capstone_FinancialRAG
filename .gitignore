@@ -1,0 +1,47 @@
+# secrets
+.env
+
+# raw documents (5 GB of public PDFs) - see docs/corpus_file_list.tsv
+India_Financial_Corpus/
+
+# index cache, rebuilt automatically on first run (about 3 GB)
+data/cache/
+
+# release bundle (copy of files already in the repo)
+release/india_fin_rag_release.zip
+release/MANIFEST.json
+
+# personal working notes
+NEW_CHAT_PROMPT.md
+PROGRESS.md
+PROGRESS_v2.md
+PROJECT_STATE_AND_MEMORY.md
+PROJECT_STATE_AND_MEMORY_v2.md
+.devconfig/
+
+# logs and temp files
+logs/
+*.log
+*.tmp
+*.err
+*.out
+
+# python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# editor / OS files
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+desktop.ini
+~$*
+
+# unpublished research paper
+paper/
+ppt_work/paper.txt

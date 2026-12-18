@@ -1,0 +1,84 @@
+@TITLE Does the Architecture Matter? A Controlled Comparison of Retrieval-Augmented and Agentic Question Answering over Indian Financial Disclosures
+@PROGRAM B.Tech Integrated Data Science
+@STREAM Data Science
+@YEAR 2026-27
+@STUDENT1 Ojas Sharma|E004|70382100032|ojas.sharma1204@gmail.com
+@STUDENT2 Shamika Daga|E024|70382100022|shamikadaga1@gmail.com
+@STUDENT3 Tanusha Daga|E025|70382100026|tanushadaga1@gmail.com
+@MENTOR Dr. Siba Panda
+@MENTOR_DESIG Head of Department
+@HOD Dr. Siba Panda
+
+@ACK
+We would like to express our sincere gratitude to our faculty mentor, Dr. Siba Panda, Head of the Department of Data Science, MPSTME, for guiding us throughout this capstone project. The regular review meetings, the questions raised about our evaluation design and the insistence that every reported number be traceable to a result file shaped the way this work was carried out and written up.
+
+We are also thankful to him, as Head of the Department, for the support and encouragement given to us during the project and for the facilities and academic environment provided by the department.
+
+We also thank the Dean and the management of SVKM's NMIMS Mukesh Patel School of Technology Management & Engineering, Mumbai, for including the capstone project in the curriculum and giving us the opportunity to work on a problem of practical and research value. We thank the faculty members who served on our review panels for their comments at each review, which helped us to sharpen the problem statement and the presentation of the results.
+
+We acknowledge the public availability of the annual reports and Business Responsibility and Sustainability Reports of the NIFTY-50 companies, the publications of the Reserve Bank of India, the Securities and Exchange Board of India and the Competition Commission of India, and the open-source models and libraries on which this project is built.
+
+Finally, we thank our families and friends for their patience and support throughout the year.
+@END
+
+@ABSTRACT
+Listed companies and regulators in India publish long, repetitive documents every year: annual reports, Business Responsibility and Sustainability Reports (BRSR), and RBI, SEBI and CCI reports. Retrieval-augmented generation (RAG) lets language models answer from such documents, and many RAG designs exist, from retrieve-and-read pipelines to corrective, self-reflective, adaptive and multi-agent systems, but published comparisons change the retriever, prompt, model and grader together, so the contribution of the architecture itself is unclear.
+
+This project builds a controlled benchmark for Indian financial disclosures. A corpus of 481 documents (141,606 passages) was assembled from NIFTY-50 annual and BRSR reports, regulator publications and three company-review datasets. Eleven RAG and agentic architectures and two controls were implemented in Python on a common code base in which only the architecture varies, sharing the parsing, chunking, embedding model, generator, grounding and abstention prompt, number of passages and an entity-scoped retrieval layer. They were tested on 103 verified questions (83 needing retrieval), 356 answer-preserving adversarial variants and 58 held-out questions, scored with an independent LLM judge, a judge-free key-fact match and passage-level evidence recall with cluster-bootstrap intervals and Holm-corrected tests, and checked against two samples of human labels. A REST API, a web chat interface and a dashboard make the systems usable.
+
+A hybrid lexical and dense retriever with a cross-encoder answered 74.7% of the core questions correctly at the lowest cost per correct answer, while corrective, self-reflective, adaptive and debate pipelines making two to eighteen model calls per query reached only 59.0% to 66.3%. Accuracy followed passage-level evidence recall closely (r = 0.98) and document-level recall loosely (r = 0.67). The LLM judge under-credited correct answers to compound questions, while a judge-free rule agreed with 98.3% of a blind human sample, and one added LLM re-ranking call raised accuracy to 85.5%. For long, repetitive disclosures, choosing the right passages matters more than adding reasoning steps after retrieval.
+
+**Keywords:** Retrieval-augmented generation; Agentic AI; Financial question answering; Indian corporate disclosures; BRSR; LLM evaluation; Benchmarking
+@END
+
+@ABBREV
+AI|Artificial Intelligence
+API|Application Programming Interface
+AR|Annual Report
+ARES|Automated RAG Evaluation System
+BEIR|Benchmarking Information Retrieval (heterogeneous zero-shot benchmark)
+BM25|Best Matching 25 (Okapi ranking function)
+BRSR|Business Responsibility and Sustainability Report
+CCI|Competition Commission of India
+CI|Confidence Interval
+CPU|Central Processing Unit
+CRAG|Corrective Retrieval-Augmented Generation
+CSS|Cascading Style Sheets
+CSV|Comma-Separated Values
+DPR|Dense Passage Retrieval
+DR|Document-level Recall
+ER|Evidence Recall (passage level)
+FSR|Financial Stability Report
+FY|Fiscal Year
+GMM|Gaussian Mixture Model
+GPU|Graphics Processing Unit
+HoD|Head of Department
+HTML|HyperText Markup Language
+HyDE|Hypothetical Document Embeddings
+IDF|Inverse Document Frequency
+IEEE|Institute of Electrical and Electronics Engineers
+ISO|International Organization for Standardization
+JSON|JavaScript Object Notation
+JSONL|JSON Lines (one JSON record per line)
+KM|Key-Match (judge-free correctness)
+LLM|Large Language Model
+LPU|Language Processing Unit
+MPSTME|Mukesh Patel School of Technology Management & Engineering
+NIFTY-50|Benchmark index of 50 large companies listed on the National Stock Exchange of India
+NLP|Natural Language Processing
+PCA|Principal Component Analysis
+PDF|Portable Document Format
+PoT|Program-of-Thought
+pp|Percentage points
+QA|Question Answering
+RAG|Retrieval-Augmented Generation
+RAM|Random Access Memory
+RAPTOR|Recursive Abstractive Processing for Tree-Organized Retrieval
+RBI|Reserve Bank of India
+REST|Representational State Transfer
+RQ|Research Question
+RRF|Reciprocal Rank Fusion
+SEBI|Securities and Exchange Board of India
+TPM|Tokens Per Minute
+V&V|Verification and Validation
+@END
